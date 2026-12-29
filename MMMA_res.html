@@ -332,13 +332,23 @@ a.res-item:hover .res-title{text-decoration:underline;text-decoration-thickness:
 .amu-leaflet a{display:block;border:1px solid var(--line)}
 .amu-leaflet a:hover{border-color:#000}
 .amu-leaflet img{display:block;width:100%;height:auto}
-@media(max-width:640px){.amu-sign{flex-wrap:wrap}.amu-sign a{flex:1 1 28%}.amu-sign a:nth-child(2){flex:0 0 100%;order:1}.amu-leaflet{grid-template-columns:minmax(0,1fr)}}
+.amu-goods{display:flex;gap:1rem;margin-top:1rem}
+.amu-goods a{flex:var(--r) 1 0;min-width:0}
+.amu-goods a:hover{opacity:.85}
+.amu-goods img{display:block;width:100%;height:auto}
+@media(max-width:640px){.amu-goods{flex-wrap:wrap}.amu-goods a{flex-basis:30%}.amu-goods a:first-child{flex:0 0 100%}.amu-sign{flex-wrap:wrap}.amu-sign a{flex:1 1 28%}.amu-sign a:nth-child(2){flex:0 0 100%;order:1}.amu-leaflet{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.amu-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .arc-poster{display:block;max-width:420px;margin-top:.6rem;border:1px solid var(--line)}
 .arc-poster img,.arc-cards img{display:block;width:100%;height:auto}
 .arc-cards{display:flex;margin-top:.6rem;overflow-x:auto;scroll-snap-type:x mandatory}
 .arc-cards a{flex:0 0 20%;scroll-snap-align:start}
 @media(max-width:900px){.arc-cards a{flex-basis:78%}}
+.arc-versus{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:.6rem}
+.arc-versus figure{margin:0}
+.arc-msg{display:block;width:100%;max-width:420px;height:auto;margin:3rem auto 0}
+.arc-versus img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.arc-versus figcaption{font-size:.95rem;color:var(--gray);line-height:1.6;margin-top:.7rem}
+@media(max-width:640px){.arc-versus{grid-template-columns:minmax(0,1fr)}}
 .arc-cite{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:1.5rem 2.5rem;margin-top:.6rem}
 .arc-cite+.arc-cite{border-top:1px solid var(--line);margin-top:2.5rem;padding-top:2.5rem}
 .arc-cite .arc-link{display:inline-block;margin-top:1.2rem;margin-right:1.2rem}
@@ -548,6 +558,7 @@ html[lang="en"] .arch-head .arch-en{display:none}
             <h4 class="arc-date" data-ko="인포데스크" data-en="Information Desk">인포데스크</h4>
             <div class="arc-plans">
               <a href="MMMAimg/design-20.png" target="_blank" rel="noopener"><img src="MMMAimg/design-20.png" width="2200" height="1556" alt="인포데스크 도면 1 (누르면 크게 보기)" loading="lazy"></a>
+              <a href="MMMAimg/design-21.jpg" target="_blank" rel="noopener"><img src="MMMAimg/design-21.jpg" width="1512" height="1770" alt="인포데스크와 벽체의 3D 모델 화면 (누르면 크게 보기)" loading="lazy"></a>
             </div>
         </div>
       </details></li>
@@ -564,6 +575,11 @@ html[lang="en"] .arch-head .arch-en{display:none}
             <img src="MMMAimg/exhibit-detail-24.jpg" width="1200" height="1599" alt="벽에 붙인 물품보관함 이용안내" loading="lazy">
             <img src="MMMAimg/exhibit-detail-01.jpg" width="1200" height="1599" alt="리플렛 꽂이에 꽂힌 메스매스 뮤지엄 리플렛" loading="lazy">
           </div>
+          <div class="amu-goods">
+            <a href="MMMAimg/signage-photo-1.jpg" target="_blank" rel="noopener" style="--r:1.3333"><img src="MMMAimg/signage-photo-1.jpg" width="1600" height="1200" alt="전시장에 설치된 사이니지: 전시가 이어집니다 (누르면 크게 보기)" loading="lazy"></a>
+            <a href="MMMAimg/signage-photo-2.jpg" target="_blank" rel="noopener" style="--r:0.7500"><img src="MMMAimg/signage-photo-2.jpg" width="1200" height="1600" alt="전시장에 설치된 사이니지: 화살표 안내판 (누르면 크게 보기)" loading="lazy"></a>
+            <a href="MMMAimg/signage-photo-3.jpg" target="_blank" rel="noopener" style="--r:0.7500"><img src="MMMAimg/signage-photo-3.jpg" width="1200" height="1600" alt="전시장에 설치된 사이니지: 눈으로만 보세요 (누르면 크게 보기)" loading="lazy"></a>
+          </div>
           <div class="amu-sign">
             <a href="MMMAimg/signage-1.png" target="_blank" rel="noopener" style="--r:0.7067"><img src="MMMAimg/signage-1.png" width="1696" height="2400" alt="사이니지 디자인 원본 1: 4층 안내도와 피난구, 눈으로만 보세요 표지 (누르면 크게 보기)" loading="lazy"></a>
             <a href="MMMAimg/signage-2.png" target="_blank" rel="noopener" style="--r:1.4151"><img src="MMMAimg/signage-2.png" width="2400" height="1696" alt="사이니지 디자인 원본 2: 메스매스 뮤지엄 이용 안내와 층 안내도 범례 (누르면 크게 보기)" loading="lazy"></a>
@@ -573,6 +589,11 @@ html[lang="en"] .arch-head .arch-en{display:none}
           <div class="amu-leaflet">
             <a href="MMMAimg/leaflet-1.jpg" target="_blank" rel="noopener"><img src="MMMAimg/leaflet-1.jpg" width="2800" height="2017" alt="메스매스 뮤지엄 리플렛 앞면 (누르면 크게 보기)" loading="lazy"></a>
             <a href="MMMAimg/leaflet-2.jpg" target="_blank" rel="noopener"><img src="MMMAimg/leaflet-2.jpg" width="2800" height="2017" alt="메스매스 뮤지엄 리플렛 뒷면 (누르면 크게 보기)" loading="lazy"></a>
+          </div>
+          <div class="amu-goods">
+            <a href="MMMAimg/shop-masking-tape.jpg" target="_blank" rel="noopener" style="--r:1.7167"><img src="MMMAimg/shop-masking-tape.jpg" width="1600" height="932" alt="굿즈 디자인: MMMA 마스킹 테이프 (누르면 크게 보기)" loading="lazy"></a>
+            <a href="MMMAimg/shop-sticker-sheet.jpg" target="_blank" rel="noopener" style="--r:0.7500"><img src="MMMAimg/shop-sticker-sheet.jpg" width="864" height="1152" alt="굿즈 디자인: MMMA 로고 투명 스티커 (누르면 크게 보기)" loading="lazy"></a>
+            <a href="MMMAimg/shop-sticker-set.jpg" target="_blank" rel="noopener" style="--r:0.7075"><img src="MMMAimg/shop-sticker-set.jpg" width="832" height="1176" alt="굿즈 디자인: MMMA 로고 스티커 3종 set (누르면 크게 보기)" loading="lazy"></a>
           </div>
         </div>
       </details></li>
@@ -719,9 +740,13 @@ html[lang="en"] .arch-head .arch-en{display:none}
         </div>
       </details></li>
       <li class="arc-item"><details>
-        <summary><h3 data-ko="상가 건물 · 4층 사진" data-en="Photographs of the Commercial Building and Its 4th Floor">상가 건물 · 4층 사진</h3><span class="arc-icon" aria-hidden="true"></span></summary>
+        <summary><h3 data-ko="조감도 · 실물" data-en="Rendering · Reality">조감도 · 실물</h3><span class="arc-icon" aria-hidden="true"></span></summary>
         <div class="arc-panel">
-          <p class="arc-state" data-ko="자료 정리 중" data-en="In preparation">자료 정리 중</p>
+          <div class="arc-versus">
+            <figure><a href="MMMAimg/arch-courtyard.jpg" target="_blank" rel="noopener"><img src="MMMAimg/arch-courtyard.jpg" width="2400" height="1077" alt="AI로 만든 메스매스 뮤지엄 외관 (누르면 크게 보기)" loading="lazy" style="object-position:61% 50%"></a><figcaption data-ko="AI 이미지" data-en="AI-generated image">AI 이미지</figcaption></figure>
+            <figure><a href="MMMAimg/building-exterior.jpg" target="_blank" rel="noopener"><img src="MMMAimg/building-exterior.jpg" width="1248" height="832" alt="메스매스가 있는 실제 상가 건물 외관 (누르면 크게 보기)" loading="lazy"></a><figcaption data-ko="실제 건물" data-en="Actual building">실제 건물</figcaption></figure>
+          </div>
+          <img class="arc-msg" src="MMMAimg/building-message.jpg" width="751" height="908" alt="AI 외관 이미지와 함께 온 메시지: 주소 찾아갔는데 이런건물 없던데요 / 진짜 개관한 거 맞아요?" loading="lazy">
         </div>
       </details></li>
       <li class="arc-item"><details>
