@@ -307,7 +307,7 @@ body{overflow-x:hidden;word-break:keep-all;overflow-wrap:break-word}
 .about-body .res-no,.about-body .res-by{font-size:.9rem;color:var(--gray);font-weight:500;line-height:1.6;padding-top:.45rem}
 .res-list li:last-child .res-item{border-bottom:none;padding-bottom:0}
 .res-title{font-size:clamp(1.4rem,2.6vw,2.2rem);font-weight:500;letter-spacing:-.025em;line-height:1.3}
-.res-item:hover .res-title{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+a.res-item:hover .res-title{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
 .res-item:focus-visible{outline:2px solid #000;outline-offset:4px}
 .about-body .res-excerpt{font-size:1.05rem;line-height:1.75;color:#222;margin-top:1.1rem}
 .res-more{display:block;font-size:.95rem;font-weight:500;margin-top:1.4rem}
@@ -322,11 +322,30 @@ body{overflow-x:hidden;word-break:keep-all;overflow-wrap:break-word}
 .arc-item details[open] .arc-icon::after{transform:rotate(0)}
 .arc-panel{display:grid;grid-template-columns:minmax(0,1fr);padding-bottom:2.5rem}
 .arc-panel>:first-child{margin-top:.3rem}
+.amu-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin-top:1rem}
+.amu-grid img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;background:var(--bg2)}
+@media(max-width:640px){.amu-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .arc-plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:.6rem}
 .arc-plans a{display:flex;align-items:center;border:1px solid var(--line);background:#fff}
 .arc-plans a:hover{border-color:#000}
 .arc-plans img{width:100%;height:auto;display:block}
 .about-body .arc-state{font-size:.95rem;color:var(--gray);font-weight:500}
+.aud summary{cursor:pointer;list-style:none}
+.aud summary::-webkit-details-marker{display:none}
+.aud summary:hover .res-title{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+.aud .aud-close,.aud[open] .aud-open{display:none}
+.aud[open] .aud-close{display:inline-block}
+.aud-panel{padding-top:3.5rem}
+.aud-poster{display:block;max-width:760px;margin:0 auto;border:1px solid var(--line)}
+.aud-poster img{display:block;width:100%;height:auto}
+.aud-notes{display:grid;grid-template-columns:1fr 1fr;gap:5rem 4rem;align-items:center;max-width:1160px;margin:5rem auto 0}
+.aud-notes img{display:block;width:100%;height:auto}
+.aud-notes img.small{width:45%}
+.aud-posts{columns:2;column-gap:4rem;max-width:1160px;margin:5rem auto 0}
+.aud-posts img{display:block;width:100%;height:auto;margin-bottom:3rem;break-inside:avoid}
+.aud-posts img.msg{max-width:420px}
+@media(max-width:900px){.aud-posts{columns:1;margin-top:3.5rem}}
+@media(max-width:900px){.aud-panel{padding-top:2.2rem}.aud-notes{grid-template-columns:minmax(0,1fr);gap:3.5rem;margin-top:3.5rem}}
 .arc-item h3{font-size:1.25rem;font-weight:500;letter-spacing:-.02em;line-height:1.35}
 /* 사진은 자르지 않고 한 줄의 높이를 맞춤. --r = 가로/세로 */
 .buy{grid-column:1/-1;margin:1rem 0 .5rem}
@@ -429,6 +448,32 @@ html[lang="en"] .arch-head .arch-en{display:none}
         </div>
         <p class="res-by" data-ko="김민관 · [ARTSCENE:티스토리] · 2026. 04. 10" data-en="Kim Min-kwan · [ARTSCENE:Tistory] · 2026. 04. 10">김민관 · [ARTSCENE:티스토리] · 2026. 04. 10</p>
       </a></li>
+      <li id="audience"><details class="aud">
+        <summary class="res-item">
+          <p class="res-no" data-ko="리뷰" data-en="Review">리뷰</p>
+          <div>
+            <h3 class="res-title" data-ko="관객 리뷰" data-en="Visitor Reviews">관객 리뷰</h3>
+            <span class="res-more aud-open" data-ko="리뷰 보기 ↓" data-en="Read reviews ↓">리뷰 보기 ↓</span>
+            <span class="res-more aud-close" data-ko="접기 ↑" data-en="Close ↑">접기 ↑</span>
+          </div>
+        </summary>
+        <div class="aud-panel">
+          <a class="aud-poster" href="MMMAimg/audience-poster.jpg" target="_blank" rel="noopener"><img src="MMMAimg/audience-poster.jpg" width="1400" height="1980" alt="관객들이 글과 그림을 남긴 《메스매스 뮤지엄》 포스터" loading="lazy" decoding="async"></a>
+          <div class="aud-notes">
+            <img src="MMMAimg/audience-note-1.png" width="1100" height="738" alt="동네 뮤지엄 소식을 접하고 ‘왜 몰랐을까?’ 의문스러웠는데 정말 제대로 낚이고 헛웃음 빵 터지고 갑니다 ㅋㅋㅋ 그래도 반가웠어요~" loading="lazy" decoding="async">
+            <img src="MMMAimg/audience-note-2.png" width="1100" height="703" alt="어…에서 아…!가 되는 전시였어요. 미니멀한 분위기가 좋았고 온전히 이 공간을 저만 즐기다 갈 수 있어 만족스러웠습니다.. 여기서 한숨 자고 싶네요. (물론 그러지 않았습니다.) 천재 건축가 진이님 멋진 예술가 박정아님 승승장구하시기를요! - 채영" loading="lazy" decoding="async">
+            <img src="MMMAimg/audience-note-3.png" width="1005" height="624" alt="박물관학 공부할 시간에 박물관 1번 더 가세요. 이왕이면 메스메스 미술관이 좋겠네요. P.S 실수로 사진을 찍었습니다 신속히 지우겠습니다. - 리원" loading="lazy" decoding="async">
+            <img src="MMMAimg/audience-note-4.png" width="937" height="356" alt="잘 보고 갑니다. 곧 뜰 거 같네요." loading="lazy" decoding="async">
+            <img src="MMMAimg/audience-note-5.png?v=2" width="1100" height="597" alt="거짓말하고 살지 맙시다 사기꾼과 뭐가 다른가? ↓ 토달지 말고 그냥 즐겨 / 전시 잘 보고 갑니다" loading="lazy" decoding="async">
+            <img class="small" src="MMMAimg/audience-note-6.png?v=2" width="700" height="259" alt="멋진 작품!!" loading="lazy" decoding="async">
+          </div>
+          <!-- 캡처 추가: 아래 img 한 줄을 복사해 파일명, 크기, alt를 바꾸세요 -->
+          <div class="aud-posts">
+            <img class="msg" src="MMMAimg/audience-message-1.png" width="778" height="1174" alt="사후 설명 감사합니다. 황당하고도 독특한 경험하고 갑니다. 기존 미술관 고정관념 뒤집기 같은? 그 과정속에 제가 퍼포머가 된 느낌입니다. 기념으로 포스터 한장 들고갑니다. 현 젊은 예술가들의 기발한 시도들에 또다른 새로운 관점을 보았습니다. / 김범 작가의 블랙유머처럼 이해해보니 나름 재미있는 체험이었습니다. / 혹 '이정수'가 마트 사장님성함일까요?" loading="lazy" decoding="async">
+            <img src="MMMAimg/audience-post-1.jpg" width="1170" height="1108" alt="벙벙이 @TZOTZP: (재업) 메스매스 뮤지엄 후기 도봉산 맑은 정기 숨쉬는곳에서 아방가르드 예술의 끝을 보고오다 ; 건축계의 거장 JINI KIM님 친필싸인까지.. 사진금지라서 많이 못찍어온게 아쉬운 ㅠ 누군가 간다고 한다면 무조건 추천 1층이 가장 유명작품과 볼거리가 많아서 시간가는줄 모르고 봄" loading="lazy" decoding="async">
+          </div>
+        </div>
+      </details></li>
     </ul>
   </div>
 </section>
@@ -483,9 +528,18 @@ html[lang="en"] .arch-head .arch-en{display:none}
         </div>
       </details></li>
       <li class="arc-item"><details>
-        <summary><h3 data-ko="MI, AMU DESIGN" data-en="MI, AMU DESIGN">MI, AMU DESIGN</h3><span class="arc-icon" aria-hidden="true"></span></summary>
+        <summary><h3 data-ko="MI · AMU DESIGN" data-en="MI · AMU DESIGN">MI · AMU DESIGN</h3><span class="arc-icon" aria-hidden="true"></span></summary>
         <div class="arc-panel">
-          <p class="arc-state" data-ko="자료 정리 중" data-en="In preparation">자료 정리 중</p>
+          <div class="mi-pair">
+            <div class="mi-tile"><img src="MMMAimg/logo.png" alt="MESSMASS Museum of Art 로고"></div>
+            <div class="mi-tile dark"><img src="MMMAimg/logo-white.png" alt="MESSMASS Museum of Art 로고 (반전)"></div>
+          </div>
+          <div class="amu-grid">
+            <img src="MMMAimg/exhibit-detail-03.jpg" width="1501" height="2000" alt="매표소와 안내데스크, 아트샵을 알리는 인포데스크의 사이니지" loading="lazy">
+            <img src="MMMAimg/exhibit-detail-13.jpg" width="1200" height="1599" alt="벽에 붙인 4층 안내도" loading="lazy">
+            <img src="MMMAimg/exhibit-detail-24.jpg" width="1200" height="1599" alt="벽에 붙인 물품보관함 이용안내" loading="lazy">
+            <img src="MMMAimg/exhibit-detail-01.jpg" width="1200" height="1599" alt="리플렛 꽂이에 꽂힌 메스매스 뮤지엄 리플렛" loading="lazy">
+          </div>
         </div>
       </details></li>
       <li class="arc-item"><details>
@@ -521,9 +575,9 @@ html[lang="en"] .arch-head .arch-en{display:none}
             <tr><td class="b-img"><img src="MMMAimg/purchase-handrail.jpg?v=2" width="720" height="480" alt="경사로 옆 벽에 설치된 안전 손잡이" loading="lazy"></td><td class="b-name" data-ko="안전 손잡이" data-en="Safety handrail">안전 손잡이</td><td class="b-src" data-ko="인터넷" data-en="Online">인터넷</td><td class="b-price">₩ 10,800</td></tr>
             <tr><td class="b-img"><img src="MMMAimg/purchase-blackout-curtain.jpg" width="1200" height="1599" alt="벽 사이 통로에 걸린 검은 암막" loading="lazy"></td><td class="b-name" data-ko="암막" data-en="Blackout curtain">암막</td><td class="b-src" data-ko="박정아 개인 소장품" data-en="From Bahc Jung A’s own belongings">박정아 개인 소장품</td><td class="b-price" data-ko="박정아 개인 소장품" data-en="From Bahc Jung A’s own belongings">박정아 개인 소장품</td></tr>
             <tr><td class="b-img"><img src="MMMAimg/purchase-drink-holder.jpg" width="900" height="462" alt="음료보관대 당근마켓 거래 내역 캡처" loading="lazy"></td><td class="b-name" data-ko="음료보관대" data-en="Drink holder">음료보관대</td><td class="b-src" data-ko="당근마켓" data-en="Karrot (Danggeun Market)">당근마켓</td><td class="b-price">₩ 43,000</td></tr>
-            <tr><td class="b-img"></td><td class="b-name" data-ko="자재 (mdf, 투바이 등)" data-en="Building materials (MDF, two-by lumber, etc.)">자재 (mdf, 투바이 등)</td><td class="b-src" data-ko="메스매스 후원" data-en="Sponsored by Messmass">메스매스 후원</td><td class="b-price" data-ko="메스매스 후원" data-en="Sponsored by Messmass">메스매스 후원</td></tr>
-            <tr><td class="b-img"><img src="MMMAimg/purchase-water-dispenser.jpg" width="900" height="467" alt="정수기+생수통 2개 당근마켓 거래 내역 캡처" loading="lazy"></td><td class="b-name" data-ko="정수기+생수통 2개" data-en="Water dispenser + 2 water bottles">정수기+생수통 2개</td><td class="b-src" data-ko="당근마켓" data-en="Karrot (Danggeun Market)">당근마켓</td><td class="b-price">₩ 32,000</td></tr>
-            <tr><td class="b-img"><img src="MMMAimg/purchase-plinth.jpg?v=2" width="951" height="1416" alt="작업실에 세워 둔 흰색 좌대 두 개" loading="lazy"><img src="MMMAimg/purchase-info-desk.jpg" width="1400" height="831" alt="좌대로 만든 인포데스크" loading="lazy"></td><td class="b-name" data-ko="좌대 2개(인포데스크)" data-en="2 plinths (information desk)">좌대 2개(인포데스크)</td><td class="b-src" data-ko="서주이" data-en="Seo Ju-i">서주이</td><td class="b-price">₩ 60,000</td></tr>
+            <tr><td class="b-img"><img src="MMMAimg/purchase-materials.jpg" width="711" height="948" alt="벽에 기대어 둔 mdf 판재와 투바이 각재" loading="lazy"></td><td class="b-name" data-ko="자재 (mdf, 투바이 등)" data-en="Building materials (MDF, two-by lumber, etc.)">자재 (mdf, 투바이 등)</td><td class="b-src" data-ko="메스매스 후원" data-en="Sponsored by Messmass">메스매스 후원</td><td class="b-price" data-ko="메스매스 후원" data-en="Sponsored by Messmass">메스매스 후원</td></tr>
+            <tr><td class="b-img"><img src="MMMAimg/purchase-water-dispenser.jpg" width="900" height="467" alt="정수기+생수통 2개 당근마켓 거래 내역 캡처" loading="lazy"><img src="MMMAimg/purchase-water-dispenser-2.jpg" width="1080" height="1440" alt="트럭에 실은 정수기와 생수통 두 개" loading="lazy"></td><td class="b-name" data-ko="정수기+생수통 2개" data-en="Water dispenser + 2 water bottles">정수기+생수통 2개</td><td class="b-src" data-ko="당근마켓" data-en="Karrot (Danggeun Market)">당근마켓</td><td class="b-price">₩ 32,000</td></tr>
+            <tr><td class="b-img"><img src="MMMAimg/purchase-plinth.jpg?v=4" width="800" height="600" alt="벽 앞 바닥에 놓인 흰색 좌대 두 개" loading="lazy"><img src="MMMAimg/purchase-info-desk.jpg" width="1400" height="831" alt="좌대로 만든 인포데스크" loading="lazy"></td><td class="b-name" data-ko="좌대 2개(인포데스크)" data-en="2 plinths (information desk)">좌대 2개(인포데스크)</td><td class="b-src" data-ko="서주이" data-en="Seo Ju-i">서주이</td><td class="b-price">₩ 60,000</td></tr>
             <tr><td class="b-img"><img src="MMMAimg/purchase-attendant-water.jpg" width="1040" height="991" alt="전시장 바닥에 놓인 삼다수 500ml" loading="lazy"></td><td class="b-name" data-ko="지킴이 물 (삼다수 500ml)" data-en="Gallery attendant’s water (Samdasoo, 500 ml)">지킴이 물 (삼다수 500ml)</td><td class="b-src" data-ko="편의점" data-en="Convenience store">편의점</td><td class="b-price">₩ 1,300</td></tr>
             <tr><td class="b-img"><img src="MMMAimg/purchase-attendant-chair.jpg" width="1200" height="1200" alt="조명 아래 놓인 지킴이 의자와 생수병" loading="lazy"></td><td class="b-name" data-ko="지킴이 의자" data-en="Gallery attendant’s chair">지킴이 의자</td><td class="b-src" data-ko="메스매스 제공" data-en="Provided by Messmass">메스매스 제공</td><td class="b-price" data-ko="메스매스 제공" data-en="Provided by Messmass">메스매스 제공</td></tr>
             <tr><td class="b-img"><img src="MMMAimg/purchase-attendant-book.jpg" width="510" height="340" alt="지킴이 의자 위에 놓인 책 무대" loading="lazy"></td><td class="b-name" data-ko="지킴이 책 (무대, 필립 라쿠-라바르트, 장-뤽 낭시, 조만수 옮김, 문학과지성사)" data-en="Gallery attendant’s book (Scène, Philippe Lacoue-Labarthe and Jean-Luc Nancy, translated by Jo Man-su, Moonji)">지킴이 책 (무대, 필립 라쿠-라바르트, 장-뤽 낭시, 조만수 옮김, 문학과지성사)</td><td class="b-src" data-ko="박정아 개인 소장품" data-en="From Bahc Jung A’s own belongings">박정아 개인 소장품</td><td class="b-price" data-ko="박정아 개인 소장품" data-en="From Bahc Jung A’s own belongings">박정아 개인 소장품</td></tr>
@@ -622,6 +676,9 @@ html[lang="en"] .arch-head .arch-en{display:none}
           <img src="MMMAimg/demolition-07.jpg" width="1050" height="1400" style="--r:0.750" alt="쓰러진 가벽 골조와 안내데스크" loading="lazy">
           <img src="MMMAimg/demolition-08.jpg" width="1050" height="1400" style="--r:0.750" alt="쓰러진 가벽 골조 옆의 작업자" loading="lazy">
           <img src="MMMAimg/demolition-09.jpg" width="1050" height="1400" style="--r:0.750" alt="해체한 골조와 공구" loading="lazy">
+          <img src="MMMAimg/demolition-11.jpg" width="1800" height="1350" style="--r:1.333" alt="철거 뒤 벽 앞에 쌓아 둔 각목과 남은 안내데스크" loading="lazy">
+          <img src="MMMAimg/demolition-12.jpg" width="1050" height="1400" style="--r:0.750" alt="벽에 기대어 둔 합판과 쌓아 둔 각목" loading="lazy">
+          <img src="MMMAimg/demolition-13.jpg" width="721" height="961" style="--r:0.750" alt="바닥에 늘어놓은 철거 공구" loading="lazy">
         </div>
         <h4 class="arc-date" data-ko="철거 영상" data-en="Demolition video">철거 영상</h4>
         <div class="arc-video"><iframe src="https://www.youtube-nocookie.com/embed/h0E6wggATIE" title="메스매스 뮤지엄 철거 영상" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
