@@ -7,8 +7,7 @@
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html{background:#fff}
-body{background:#fff;min-height:100vh;min-height:100svh;display:flex;align-items:center;justify-content:center;transition:opacity 1.2s ease}
-body.out{opacity:0}
+body{background:#fff;min-height:100vh;min-height:100svh;display:flex;align-items:center;justify-content:center}
 #cookie{display:block;width:min(70vw,70vh,520px);aspect-ratio:1;border:0;background:none;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none}
 #cookie img{display:block;width:100%;height:100%;pointer-events:none}
 #cookie img[hidden]{display:none}
@@ -32,8 +31,8 @@ cookie.addEventListener('click',function(){
   bites++;
   if(bites<3){imgs[bites].hidden=false;return;}
   cookie.style.cursor='default';
-  setTimeout(function(){document.body.classList.add('out');},500);
-  setTimeout(function(){location.replace('MMMA.html');},1750);
+  try{sessionStorage.setItem('mmma-from-cookie','1');}catch(e){}
+  setTimeout(function(){location.replace('MMMA.html');},900);
 });
 </script>
 </body>

@@ -352,7 +352,24 @@ body{word-break:keep-all;overflow-wrap:break-word}
 .db-imgs img{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover}
 @media(max-width:760px){.docent-banner{grid-template-columns:minmax(0,1fr);gap:2rem;padding:2.5rem 1.2rem}.db-imgs{gap:.6rem;order:0}.db-more{margin-top:0;padding-top:1.4rem}}
 .acc-inner>.docent-banner{margin-top:2.5rem}
+/* 쿠키 페이지에서 넘어올 때: 흰 화면이 서서히 걷힘 */
+html.from-cookie::after{content:"";position:fixed;inset:0;z-index:99999;background:#fff;transition:opacity 2.4s ease-in-out}
+html.from-cookie.reveal::after{opacity:0;pointer-events:none}
 </style>
+<script>
+(function(){
+  var h=document.documentElement,done=false;
+  try{if(sessionStorage.getItem('mmma-from-cookie')!=='1')return;sessionStorage.removeItem('mmma-from-cookie');}catch(e){return;}
+  h.classList.add('from-cookie');
+  function reveal(){
+    if(done)return;done=true;
+    setTimeout(function(){h.classList.add('reveal');},150);
+    setTimeout(function(){h.classList.remove('from-cookie','reveal');},2800);
+  }
+  window.addEventListener('load',reveal);
+  setTimeout(reveal,3000);
+})();
+</script>
 </head>
 <body>
 
