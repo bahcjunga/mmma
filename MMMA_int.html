@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-ko="창작자 인터뷰 : MESSMASS Museum of Art" data-en="Creator Interviews : MESSMASS Museum of Art">창작자 인터뷰 : MESSMASS Museum of Art</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--black:#000;--white:#fff;--gray:#6b6b6b;--line:#dcdcdc;--bg2:#f4f4f2;--serif:'Inter','Noto Sans KR',sans-serif;--sans:'Inter','Noto Sans KR',sans-serif;--hh:70vh}
+html{font-size:16px;scroll-behavior:smooth}
+body{background:#fff;color:#000;font-family:var(--sans);font-weight:400;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+/* top bar */
+.top-bar{background:#fff;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:.35rem 2rem;font-size:.75rem}
+.top-bar-links{display:flex}
+.top-bar-item>a,.top-bar-right a{display:block;padding:.3rem .9rem .3rem 0;margin-right:.9rem;color:var(--gray);text-decoration:none;font-size:.75rem}
+.top-bar-right a{padding:0;margin:0}
+.top-bar-item>a:hover,.top-bar-right a:hover{color:#000;text-decoration:underline}
+.top-bar-right{display:flex;gap:1rem;align-items:center}
+.lang-btn{background:none;border:none;color:var(--gray);font-size:.75rem;cursor:pointer;font-family:var(--sans);padding:0}
+.lang-btn.active{color:#000;text-decoration:underline;text-underline-offset:3px}
+.lang-sep{color:var(--line);font-size:.7rem}
+/* header */
+header{background:#fff;border-bottom:1px solid #000;position:sticky;top:0;z-index:100}
+.nav-main{display:flex;align-items:center;padding:0 2rem;height:76px;gap:3rem}
+.logo{display:flex;align-items:center;text-decoration:none;flex-shrink:0}
+.logo img{height:34px;width:auto;display:block}
+nav ul{display:flex;list-style:none;gap:.4rem}
+nav ul li a{display:flex;align-items:center;height:76px;padding:0 .9rem;font-size:1rem;font-weight:500;color:#000;text-decoration:none;border-bottom:3px solid transparent;transition:border-color .15s}
+nav ul li a:hover{border-bottom-color:#000}
+.nav-right{display:flex;margin-left:auto;flex-shrink:0}
+.btn-ticket{background:#000;color:#fff;font-size:.95rem;font-weight:500;padding:.75rem 1.8rem;text-decoration:none;transition:background .15s;white-space:nowrap}
+.btn-ticket:hover{background:#333}
+.hamburger{display:none;flex-direction:column;gap:6px;cursor:pointer;padding:.5rem;margin-left:auto;background:none;border:none}
+.hamburger span{display:block;width:24px;height:2px;background:#000}
+.mobile-menu{display:none;flex-direction:column;background:#fff;border-top:1px solid var(--line)}
+.mobile-menu.open{display:flex}
+.mobile-menu>a{padding:1rem 1.5rem;font-size:1.1rem;font-weight:500;color:#000;text-decoration:none;border-bottom:1px solid var(--line)}
+.mobile-divider{height:8px;background:var(--bg2)}
+.mobile-menu>.mobile-util{color:var(--gray);font-size:.9rem;font-weight:400}
+/* hero: image on top, big type below */
+.hero-banner{position:relative;background:#fff;display:block;overflow:visible}
+.hero-slides{position:relative;height:var(--hh);background:#111}
+.hero-slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1s ease}
+.hero-slide.active{opacity:1}
+.hero-slide-dots{position:absolute;top:calc(var(--hh) - 2rem);right:2rem;display:flex;gap:.5rem;z-index:2}
+.hero-dot{width:28px;height:3px;background:rgba(255,255,255,.5);border:none;cursor:pointer;padding:0}
+.hero-dot.active{background:#fff}
+.hero-content{position:static;padding:2.5rem 2rem 4rem;color:#000;max-width:none;display:grid;grid-template-columns:1.3fr 1fr;gap:1rem 4rem;align-items:end}
+.hero-tag{grid-column:1/-1;font-size:.85rem;color:var(--gray);font-weight:500}
+.hero-title{font-size:clamp(2.6rem,7vw,6.5rem);font-weight:500;line-height:.98;letter-spacing:-.035em}
+.hero-sub{font-size:1.05rem;color:#222;line-height:1.6;max-width:none}
+.btn-more{display:inline-block;grid-column:2;justify-self:start;background:#000;color:#fff;font-size:.95rem;font-weight:500;padding:.8rem 1.8rem;text-decoration:none}
+.btn-more:hover{background:#333}
+/* architecture */
+#architecture{background:#fff;color:#000;border-top:1px solid #000}
+.arch-overlay{position:relative}
+.arch-hero-img{width:100%;height:70vh;object-fit:cover;display:block}
+.arch-overlay-text{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.55),transparent 60%);display:flex;align-items:flex-end;padding:2.5rem 2rem}
+.arch-overlay-text .arch-label{color:rgba(255,255,255,.8)}
+.arch-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;padding:5rem 2rem}
+.arch-col{padding:0}
+.arch-label{font-size:.85rem;font-weight:500;color:var(--gray);margin-bottom:1rem}
+.arch-heading{font-size:clamp(1.6rem,2.6vw,2.4rem);font-weight:500;line-height:1.2;letter-spacing:-.02em;margin-bottom:1.5rem}
+.arch-body{font-size:1rem;line-height:1.75;color:#222}
+.arch-body+.arch-body{margin-top:1rem}
+.arch-interior-img{width:100%;height:60vh;object-fit:cover;display:block}
+/* sections */
+.section{padding:5rem 2rem}
+.section-header{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid #000;padding-bottom:1rem;margin-bottom:2.5rem}
+.section-title{font-size:clamp(1.8rem,3.5vw,3rem);font-weight:500;letter-spacing:-.03em;line-height:1}
+.section-more{font-size:.95rem;font-weight:500;color:#000;text-decoration:underline;text-underline-offset:4px}
+.section-more:hover{text-decoration-thickness:2px}
+.exhibit-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:3rem 2rem}
+.exhibit-card{text-decoration:none;color:#000;display:block}
+.exhibit-thumb{aspect-ratio:3/2;background:var(--bg2);margin-bottom:1.2rem;overflow:hidden}
+.exhibit-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;display:block}
+.exhibit-card:hover .exhibit-thumb img{transform:scale(1.03)}
+.exhibit-status{font-size:.8rem;font-weight:500;color:var(--gray);margin-bottom:.4rem}
+.exhibit-status.on{color:#000}
+.exhibit-status.on::before{content:'';display:inline-block;width:8px;height:8px;border-radius:50%;background:#000;margin-right:.5rem}
+.exhibit-title{font-size:clamp(1.3rem,2vw,1.8rem);font-weight:500;line-height:1.2;letter-spacing:-.02em;margin-bottom:.5rem}
+.exhibit-card:hover .exhibit-title{text-decoration:underline;text-underline-offset:4px}
+.exhibit-date{font-size:.95rem;color:var(--gray)}
+/* info */
+.info-banner{background:#fff;color:#000;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #000;border-bottom:1px solid #000}
+.info-item{padding:2.5rem 2rem;border-right:1px solid var(--line)}
+.info-item:last-child{border-right:none}
+.info-item-label{font-size:.85rem;font-weight:500;color:var(--gray);margin-bottom:.8rem}
+.info-item-value{font-size:1.4rem;line-height:1.3;font-weight:500;letter-spacing:-.02em}
+.info-item-note{font-size:.85rem;color:var(--gray);margin-top:.7rem}
+/* floor */
+.floor-section{background:var(--bg2);padding:5rem 2rem}
+.floor-grid{display:grid;grid-template-columns:260px 1fr;gap:4rem;margin-top:2.5rem}
+.floor-nav{display:flex;flex-direction:column;border-top:1px solid #000}
+.floor-btn{padding:1rem;font-size:1rem;border:none;border-bottom:1px solid var(--line);background:transparent;text-align:left;cursor:pointer;font-family:var(--sans);font-weight:500;display:flex;gap:1rem;color:#000}
+.floor-btn:hover{background:rgba(0,0,0,.05)}
+.floor-btn.active{background:#000;color:#fff}
+.floor-num{min-width:2.2rem}
+.floor-content{display:none}
+.floor-content.active{display:block}
+.floor-content-title{font-size:clamp(1.6rem,2.6vw,2.4rem);font-weight:500;letter-spacing:-.02em;margin-bottom:1.2rem;line-height:1.2}
+.floor-content-desc{font-size:1.05rem;line-height:1.7;color:#222;max-width:560px}
+/* collection */
+.collection-banner{background:#fff;color:#000;padding:6rem 2rem;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.collection-banner>div:last-child{color:#000!important;opacity:.07!important}
+.collection-label{font-size:.85rem;font-weight:500;color:var(--gray);margin-bottom:1rem}
+.collection-title{font-size:clamp(2rem,4.5vw,4rem);font-weight:500;line-height:1.05;letter-spacing:-.035em;margin-bottom:1.5rem}
+.collection-desc{font-size:1.05rem;color:#222;line-height:1.7;margin-bottom:2rem;max-width:560px}
+.btn-white{display:inline-block;background:#000;color:#fff;font-size:.95rem;font-weight:500;padding:.8rem 1.8rem;text-decoration:none}
+.btn-white:hover{background:#333}
+/* notice */
+.notice-section{background:#fff;padding:5rem 2rem;border-top:1px solid #000}
+.notice-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;margin-top:2.5rem}
+.notice-block{display:flex;flex-direction:column;border-top:1px solid #000}
+.notice-item{display:flex;gap:1.5rem;font-size:1rem;line-height:1.7;padding:1.1rem 0;border-bottom:1px solid var(--line);color:#111}
+.notice-num{color:var(--gray);min-width:1.6rem;font-size:.85rem;font-weight:500;padding-top:.2rem}
+/* footer */
+footer{background:#000;color:rgba(255,255,255,.6);padding:4rem 2rem 2.5rem}
+.footer-logo img{height:30px;width:auto;display:block;margin-bottom:1.8rem}
+.footer-addr{font-size:.9rem;line-height:1.8}
+.footer-links{display:flex;flex-wrap:wrap;gap:.7rem 1.8rem;list-style:none;margin-top:2rem}
+.footer-links a{font-size:.95rem;font-weight:500;color:#fff;text-decoration:none}
+.footer-links a:hover,.footer-sns a:hover{text-decoration:underline;text-underline-offset:4px}
+.footer-sns{margin-top:1.1rem}
+.footer-sns a{font-size:.9rem;color:rgba(255,255,255,.6);text-decoration:none}
+.footer-bottom{display:flex;justify-content:space-between;align-items:flex-end;gap:1.5rem 2rem;margin-top:3rem;padding-top:1.8rem;border-top:1px solid #333;font-size:.8rem;line-height:1.9}
+.footer-legal strong{color:#fff;font-weight:500}
+.footer-family{position:relative;flex:0 0 auto;width:240px;font-size:.85rem;line-height:1.5}
+.footer-family summary{display:flex;justify-content:space-between;align-items:center;padding:.75rem 1rem;border:1px solid #555;color:#fff;cursor:pointer;list-style:none}
+.footer-family summary::-webkit-details-marker{display:none}
+.footer-family summary::after{content:'▾'}
+.footer-family[open] summary::after{content:'▴'}
+.footer-family ul{position:absolute;left:0;right:0;bottom:100%;list-style:none;background:#111;border:1px solid #555;border-bottom:none}
+.footer-family ul a{display:block;padding:.75rem 1rem;color:#fff;text-decoration:none}
+.footer-family ul a:hover{background:#333}
+.footer-links a:focus-visible,.footer-sns a:focus-visible,.footer-family summary:focus-visible,.footer-family ul a:focus-visible{outline:2px solid #fff;outline-offset:2px}
+@media(max-width:640px){footer{padding:3rem 1.2rem 2rem}.footer-bottom{flex-direction:column;align-items:stretch}.footer-family{width:100%}}
+/* modal */
+.modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:9999;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .2s}
+.modal-overlay.open{opacity:1;pointer-events:all}
+.modal{background:#fff;max-width:660px;width:92%;max-height:84vh;overflow-y:auto;padding:3rem;position:relative;border-top:6px solid #000}
+.modal-close{position:absolute;top:1.2rem;right:1.4rem;background:none;border:none;font-size:1.3rem;cursor:pointer;color:#000}
+.modal-title{font-size:1.7rem;font-weight:500;letter-spacing:-.02em;margin-bottom:1rem;padding-bottom:1.2rem;border-bottom:1px solid #000}
+.modal-sub{font-size:.95rem;color:var(--gray);margin-bottom:1.5rem;line-height:1.7}
+.modal-list{list-style:none;display:flex;flex-direction:column}
+.modal-list li{display:flex;gap:1.2rem;font-size:.95rem;line-height:1.7;padding:.9rem 0;border-bottom:1px solid var(--line);color:#111}
+.modal-list .n{color:var(--gray);min-width:1.4rem;font-size:.85rem;font-weight:500;padding-top:.15rem}
+/* responsive */
+@media(max-width:1024px){.collection-banner{grid-template-columns:1fr;gap:2rem}nav ul li a{padding:0 .6rem;font-size:.9rem}.hero-content{grid-template-columns:1fr}.btn-more{grid-column:1}}
+@media(max-width:900px){.info-banner{grid-template-columns:1fr 1fr}.info-item{border-bottom:1px solid var(--line)}.info-item:nth-child(odd){border-right:1px solid var(--line)}.info-item:nth-child(even){border-right:none}.floor-grid{grid-template-columns:200px 1fr;gap:2rem}.arch-grid{grid-template-columns:1fr;gap:3rem}}
+@media(max-width:640px){:root{--hh:56vh}.hamburger{display:flex}.nav-main{padding:0 1.2rem;height:64px}.logo img{height:28px}.hero-slide-dots{right:1.2rem}.hero-content{padding:1.8rem 1.2rem 3rem}.hero-sub{font-size:.95rem}.section,.floor-section,.notice-section{padding:3.5rem 1.2rem}.collection-banner{padding:4rem 1.2rem}.exhibit-grid{grid-template-columns:1fr}.info-item{padding:1.8rem 1.2rem}.info-item-value{font-size:1.15rem}.floor-grid{grid-template-columns:1fr}.floor-nav{flex-direction:row;flex-wrap:wrap;gap:.4rem;border-top:none;margin-bottom:1.5rem}.floor-btn{border:1px solid var(--line);font-size:.85rem;padding:.5rem .8rem}.notice-grid{grid-template-columns:1fr;gap:0}.notice-block+.notice-block{border-top:none}.arch-grid{padding:3rem 1.2rem}.arch-overlay-text{padding:1.5rem 1.2rem}.arch-hero-img{height:50vh}.arch-interior-img{height:40vh}.modal{padding:2.2rem 1.4rem}}
+
+/* announcement bar */
+.announce{background:#000;color:#fff;display:flex;justify-content:center;align-items:center;gap:1rem;padding:.7rem 3rem;font-size:.9rem;position:relative;text-align:center}
+.announce.hide{display:none}
+.announce strong{font-weight:600;letter-spacing:.08em;padding:.1rem .55rem;background:#fff;color:#000;font-size:.75rem}
+.announce a{color:#fff;text-underline-offset:3px;font-weight:500}
+.announce-close{position:absolute;right:1rem;top:50%;transform:translateY(-50%);background:none;border:none;color:#fff;font-size:1.1rem;cursor:pointer;padding:.3rem .5rem}
+/* cookie banner */
+.cookie{position:fixed;left:1.5rem;right:1.5rem;bottom:1.5rem;z-index:10000;background:#fff;border:1px solid #000;box-shadow:0 8px 30px rgba(0,0,0,.2);padding:1.4rem 1.8rem;display:flex;justify-content:space-between;align-items:center;gap:2rem;max-width:1100px;margin:0 auto;transform:translateY(140%);transition:transform .35s ease}
+.cookie.show{transform:none}
+.cookie-text{font-size:.9rem;line-height:1.6;color:#111}
+.cookie-text a{font-weight:500;text-underline-offset:3px}
+.cookie-btns{display:flex;gap:.6rem;flex-shrink:0}
+.cookie-btns button{font-family:var(--sans);font-size:.9rem;font-weight:500;padding:.7rem 1.5rem;cursor:pointer;border:1px solid #000}
+.cookie-accept{background:#000;color:#fff}
+.cookie-accept:hover{background:#333}
+.cookie-decline{background:#fff;color:#000}
+.cookie-decline:hover{background:var(--bg2)}
+@media(max-width:640px){.announce{padding:.7rem 2.6rem .7rem 1rem;font-size:.8rem;flex-direction:column;gap:.3rem}.cookie{left:.7rem;right:.7rem;bottom:.7rem;flex-direction:column;align-items:stretch;gap:1rem;padding:1.1rem}.cookie-btns button{flex:1}}
+
+/* hamburger-only navigation */
+.nav-main{gap:1rem}
+.nav-right{margin-left:auto}
+.hamburger{display:flex;margin-left:.4rem}
+.hamburger span{transition:transform .2s,opacity .2s}
+.hamburger.open span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+.mobile-menu{position:absolute;top:100%;left:0;right:0;height:calc(100vh - 76px);height:calc(100dvh - 76px);overflow-y:auto;padding:2.5rem 2rem;border-top:1px solid #000}
+.mobile-menu>a{font-size:clamp(1.9rem,4vw,3.2rem);font-weight:500;letter-spacing:-.03em;line-height:1.15;padding:.55rem 0;border-bottom:none}
+.mobile-menu>a:hover{text-decoration:underline;text-underline-offset:6px}
+.mobile-menu>.mobile-util{font-size:1.05rem;letter-spacing:0;padding:.4rem 0;font-weight:400}
+.mobile-divider{height:1px;background:var(--line);margin:1.5rem 0}
+.mobile-menu>div[style]{padding:1rem 0!important;border-bottom:none!important}
+@media(max-width:640px){
+  .mobile-menu{height:calc(100vh - 64px);height:calc(100dvh - 64px);padding:1.8rem 1.2rem}
+  .btn-ticket{padding:.6rem 1rem;font-size:.85rem}
+}
+
+.about-hero{padding:4rem 2rem 3rem;border-bottom:1px solid #000}
+.about-crumb{font-size:.85rem;color:var(--gray);font-weight:500;margin-bottom:1.5rem}
+.about-hero h1{font-size:clamp(2.8rem,8vw,7rem);font-weight:500;letter-spacing:-.04em;line-height:1}
+.about-note{margin-top:2.5rem;padding:1.2rem 1.5rem;border:1px solid #000;font-size:.95rem;line-height:1.7;max-width:760px}
+.about-sec{display:grid;grid-template-columns:260px 1fr;gap:3rem;padding:4.5rem 2rem;border-bottom:1px solid var(--line)}
+.about-sec>h2{font-size:1.1rem;font-weight:500}
+.about-body p{font-size:1.05rem;line-height:1.85;color:#111;max-width:780px}
+.about-body p+p{margin-top:1.3rem}
+.about-body .lead{font-size:clamp(1.35rem,2.2vw,1.85rem);line-height:1.5;letter-spacing:-.015em}
+.about-values{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-top:3rem}
+.about-values>div{border-top:2px solid #000;padding-top:1.2rem}
+.about-values h3{font-size:1.5rem;font-weight:500;letter-spacing:-.02em;margin-bottom:.3rem}
+.about-values .sub{font-size:.85rem;color:var(--gray);font-weight:500;margin-bottom:.8rem}
+.about-values p{font-size:.98rem;line-height:1.7}
+.about-mi{background:var(--bg2);display:flex;justify-content:center;align-items:center;padding:4.5rem 2rem;margin-top:2rem}
+.about-mi img{height:56px;width:auto;display:block}
+.about-imgs{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2.5rem}
+.about-imgs img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+.about-link{display:inline-block;margin-top:1.8rem;font-weight:500;text-underline-offset:4px}
+.credits{list-style:none;border-top:1px solid #000;max-width:780px}
+.credits li{display:grid;grid-template-columns:200px 1fr;gap:1.5rem;padding:1.1rem 0;border-bottom:1px solid var(--line);font-size:1rem;line-height:1.6}
+.credits .r{color:var(--gray);font-size:.9rem;font-weight:500}
+@media(max-width:900px){.about-sec{grid-template-columns:1fr;gap:1.5rem}.about-values{grid-template-columns:1fr}}
+@media(max-width:640px){.about-hero{padding:2.5rem 1.2rem 2rem}.about-sec{padding:3rem 1.2rem}.about-imgs{grid-template-columns:1fr}.credits li{grid-template-columns:1fr;gap:.2rem}.about-mi{padding:3rem 1rem}}
+
+a.ex-tab{text-decoration:none;display:inline-block}
+.about-sec[id]{scroll-margin-top:90px}
+.visit-map{width:100%;height:380px;border:0;display:block;margin-bottom:1.8rem;background:var(--bg2)}
+.faq{max-width:780px;border-top:1px solid #000}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;padding:1.15rem 0;font-weight:500;font-size:1.05rem;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';font-size:1.3rem;line-height:1}
+.faq details[open] summary::after{content:'–'}
+.faq .a{padding:0 0 1.3rem;font-size:1rem;line-height:1.8;color:#111;max-width:680px}
+.visit-p{font-size:1rem;line-height:1.8;color:#111;max-width:780px;margin-top:1.3rem}
+
+.fee-wrap{overflow-x:auto;margin-top:.8rem;max-width:780px}
+.fee-table{width:100%;border-collapse:collapse;font-size:.98rem;line-height:1.6}
+.fee-table th{text-align:left;font-weight:500;color:var(--gray);font-size:.9rem;padding:.8rem 1rem .8rem 0;border-top:2px solid #000;border-bottom:1px solid #000}
+.fee-table td{padding:1rem 1rem 1rem 0;border-bottom:1px solid var(--line);vertical-align:top;color:#111}
+.fee-table td[rowspan]{font-weight:500;width:26%;border-right:1px solid var(--line);padding-right:1rem}
+.fee-table td:not([rowspan]){padding-left:1rem}
+.fee-table td.fee{padding-left:0}
+.fee-table .fee{white-space:nowrap;font-weight:500;text-align:right;padding-right:0}
+.fee-table th:last-child{text-align:right;padding-right:0}
+.visit-list{margin:1.8rem 0 0 1.1rem;max-width:780px;font-size:1rem;line-height:1.8;color:#111}
+.visit-list li+li{margin-top:.5rem}
+@media(max-width:640px){.fee-table{font-size:.9rem;min-width:520px}}
+
+
+.fac{display:grid;grid-template-columns:1.1fr 1fr;gap:2.2rem;padding:2.2rem 0;border-top:1px solid var(--line);align-items:start;max-width:980px}
+.fac:first-child{border-top:1px solid #000}
+.fac-floor{font-size:.85rem;color:var(--gray);font-weight:500;margin-bottom:.6rem}
+.fac h3{font-size:clamp(1.3rem,2vw,1.6rem);font-weight:500;letter-spacing:-.02em;line-height:1.25;margin-bottom:.9rem}
+.fac-txt p:not(.fac-floor){font-size:1rem;line-height:1.8;color:#111;max-width:none}
+.fac-txt p+p{margin-top:1rem}
+@media(max-width:760px){.fac{grid-template-columns:1fr;gap:1.2rem}}
+
+/* floor map */
+.floor-map{margin:0 0 2.5rem;max-width:980px}
+.floor-map img{display:block;width:100%;height:auto;background:none}
+/* facility slider */
+.slider{position:relative;aspect-ratio:3/2;background:var(--bg2);overflow:hidden}
+.slides{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch;outline:none}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;height:100%;scroll-snap-align:start;position:relative}
+.slide img{width:100%;height:100%;object-fit:cover;display:block}
+.slide.ph{display:flex;align-items:center;justify-content:center;color:#b0b0b0;font-size:.8rem;font-weight:500;letter-spacing:.14em}
+.sl-btn{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border:none;background:rgba(255,255,255,.92);color:#000;font-size:1.5rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;z-index:2;font-family:var(--sans)}
+.sl-btn:hover{background:#000;color:#fff}
+.sl-btn.prev{left:.7rem}
+.sl-btn.next{right:.7rem}
+.sl-count{position:absolute;top:.7rem;right:.7rem;background:rgba(0,0,0,.72);color:#fff;font-size:.75rem;font-weight:500;padding:.2rem .6rem;z-index:2}
+.sl-dots{position:absolute;left:0;right:0;bottom:.8rem;display:flex;justify-content:center;gap:.45rem;z-index:2}
+.sl-dots button{width:7px;height:7px;border-radius:50%;border:none;padding:0;background:rgba(255,255,255,.55);cursor:pointer;box-shadow:0 0 0 1px rgba(0,0,0,.15)}
+.sl-dots button.on{background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.35)}
+.slider.single .sl-btn,.slider.single .sl-dots,.slider.single .sl-count{display:none}
+@media(max-width:640px){.sl-btn{width:36px;height:36px;font-size:1.3rem}}
+
+/* ---- 탭 버튼 ---- */
+.ex-tabs{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:2.5rem}
+a.ex-tab{display:inline-block;font-family:var(--sans);font-size:.95rem;font-weight:500;padding:.65rem 1.3rem;border:1px solid #000;background:#fff;color:#000;text-decoration:none;transition:background .15s,color .15s}
+a.ex-tab:hover{background:#000;color:#fff}
+/* ---- 반응형 보강 ---- */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.about-body,.fac>*{min-width:0}
+.fee-wrap{-webkit-overflow-scrolling:touch}
+.slides{overscroll-behavior-x:contain}
+.logo{min-width:0}
+.logo img{max-width:100%}
+.floor-map a{display:block}
+@media(max-width:900px){.about-sec{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){
+  .ex-tabs{gap:.4rem;margin-top:2rem}
+  a.ex-tab{font-size:.85rem;padding:.55rem .9rem}
+  .visit-map{height:280px}
+  .about-note{font-size:.9rem;padding:1rem 1.1rem}
+  .fac{padding:1.6rem 0}
+  .about-link{margin-top:1.4rem}
+  .faq summary{font-size:1rem}
+  .floor-map{margin-bottom:1.8rem}
+}
+@media(max-width:380px){
+  .nav-main{padding:0 .9rem}
+  .logo img{height:24px}
+  .btn-ticket{padding:.5rem .7rem;font-size:.8rem}
+  .about-hero h1{font-size:2.4rem}
+}
+
+/* review article */
+.rv-hero{padding:4rem 2rem 3rem;border-bottom:1px solid #000}
+.rv-crumb{font-size:.85rem;color:var(--gray);font-weight:500;margin-bottom:1.5rem}
+.rv-crumb a{color:inherit;text-underline-offset:3px}
+.rv-no{display:inline-block;font-size:.85rem;font-weight:500;border:1px solid #000;padding:.25rem .8rem;margin-bottom:1.5rem}
+.rv-hero h1{font-size:clamp(2.2rem,5.5vw,4.5rem);font-weight:500;letter-spacing:-.04em;line-height:1.1;max-width:1000px;word-break:keep-all}
+.rv-meta{display:flex;flex-wrap:wrap;gap:.4rem 2rem;margin-top:2rem;font-size:1rem;color:#222}
+.rv-meta span b{color:var(--gray);font-weight:500;margin-right:.6rem;font-size:.9rem}
+.rv-cover{width:100%;background:var(--bg2);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.rv-cover a{display:flex;justify-content:center;width:100%}
+.rv-cover img{display:block;width:auto;max-width:100%;height:auto;max-height:85vh;object-fit:contain;transition:opacity .2s}
+.rv-cover a:hover img{opacity:.88}
+.rv-body{padding:4.5rem 2rem;display:grid;grid-template-columns:260px minmax(0,1fr);gap:3rem;border-bottom:1px solid var(--line)}
+.rv-label{font-size:1.1rem;font-weight:500}
+.rv-text{max-width:720px;font-size:1.1rem;line-height:1.95;color:#111}
+.rv-text p+p{margin-top:1.6rem}
+.rv-text blockquote{margin:2.5rem 0;padding:0 0 0 1.5rem;border-left:2px solid #000;font-size:1.4rem;line-height:1.6;font-weight:500;letter-spacing:-.02em}
+.rv-text figure{margin:2.5rem 0}
+.rv-text figcaption{font-size:.85rem;color:var(--gray);margin-top:.7rem}
+.rv-src{margin-top:3rem;padding-top:1.2rem;border-top:1px solid var(--line);font-size:.9rem;color:var(--gray)}
+.rv-src a{color:#000;text-underline-offset:3px}
+.rv-nav{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid #000}
+.rv-nav a{display:flex;flex-direction:column;gap:.5rem;padding:2.2rem 2rem;color:#000;text-decoration:none;transition:background .15s}
+.rv-nav a:hover{background:var(--bg2)}
+.rv-nav a+a{border-left:1px solid #000;text-align:right;align-items:flex-end}
+.rv-nav small{font-size:.85rem;color:var(--gray);font-weight:500}
+.rv-nav strong{font-size:1.3rem;font-weight:500;letter-spacing:-.02em;line-height:1.4;max-width:30em;word-break:keep-all;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.rv-nav a{justify-content:center}
+.rv-nav a.has-thumb{flex-direction:row;align-items:center;justify-content:flex-start;gap:1.6rem}
+.rv-nav a.has-thumb+a.has-thumb,.rv-nav a+a.has-thumb{flex-direction:row-reverse}
+.rv-nav img{flex:none;width:180px;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--bg2)}
+.rv-nav-t{display:flex;flex-direction:column;gap:.5rem;min-width:0}
+.rv-nav a+a .rv-nav-t{align-items:flex-end}
+.rv-nav em{font-style:normal;font-size:.9rem;color:var(--gray)}
+@media(max-width:900px){.rv-nav img{width:110px}.rv-nav a.has-thumb{gap:1rem}.rv-nav strong{font-size:1.1rem;-webkit-line-clamp:4}}
+.rv-back{padding:2.5rem 2rem 4rem}
+.rv-back a{display:inline-block;background:#000;color:#fff;padding:1rem 2rem;text-decoration:none;font-weight:500;border:1px solid #000}
+.rv-back a:hover{background:#fff;color:#000}
+@media(max-width:900px){.rv-body{grid-template-columns:minmax(0,1fr);gap:1.5rem}}
+@media(max-width:640px){.rv-hero{padding:2.5rem 1.2rem 2rem}.rv-body{padding:3rem 1.2rem}.rv-text{font-size:1.02rem}.rv-text blockquote{font-size:1.2rem}.rv-nav{grid-template-columns:1fr}.rv-nav a{padding:1.6rem 1.2rem}.rv-nav a+a{border-left:none;border-top:1px solid #000}.rv-nav a+a,.rv-nav a+a .rv-nav-t{align-items:flex-start;text-align:left}.rv-nav a.has-thumb,.rv-nav a+a.has-thumb,.rv-nav a.has-thumb+a.has-thumb{flex-direction:row;align-items:center}.rv-back{padding:2rem 1.2rem 3rem}}
+/* interviews */
+.iv-intro{max-width:760px;word-break:keep-all;margin-top:2.2rem;font-size:1.05rem;line-height:1.85;color:#111}
+.iv-intro .q{font-size:clamp(1.25rem,2.2vw,1.7rem);line-height:1.5;font-weight:500;letter-spacing:-.02em;margin-bottom:1.4rem;word-break:keep-all}
+.iv-index{list-style:none;display:flex;flex-wrap:wrap;gap:.6rem;margin-top:2.2rem}
+.iv-index a{display:block;padding:.6rem 1.2rem;border:1px solid #000;font-size:.95rem;font-weight:500;color:#000;text-decoration:none;transition:background .15s,color .15s}
+.iv-index a:hover{background:#000;color:#fff}
+.iv-index a:focus-visible{outline:2px solid #000;outline-offset:3px}
+.rv-body[id]{scroll-margin-top:76px}
+.iv-who h2{font-size:1.6rem;font-weight:600;letter-spacing:-.03em;line-height:1.2}
+.iv-who p{font-size:.88rem;line-height:1.7;color:var(--gray);font-weight:500;margin-top:.6rem;word-break:keep-all}
+.iv-who dt{font-size:.8rem;color:var(--gray);font-weight:500;margin-top:1rem}
+.iv-who dd{font-size:.95rem;line-height:1.65;color:#111;font-weight:500;margin-top:.15rem;word-break:keep-all}
+.iv-video{aspect-ratio:4/3;background:#000;margin:1.4rem 0}
+.iv-video iframe{width:100%;height:100%;border:0;display:block}
+.iv-list{list-style:none;max-width:760px}
+.iv-list>li{padding:1.8rem 0;border-top:1px solid var(--line)}
+.iv-list>li:first-child{border-top:1px solid #000}
+.iv-q{font-size:1.15rem;font-weight:600;line-height:1.6;letter-spacing:-.015em;word-break:keep-all}
+.iv-sub{margin:.7rem 0 0 1.1rem;font-size:1rem;line-height:1.75;color:#333;word-break:keep-all}
+.iv-a{margin-top:1.1rem;font-size:1.05rem;line-height:1.9;color:#111}
+.iv-a+.iv-a{margin-top:1rem}
+.iv-sp{margin-top:1.1rem;font-size:.85rem;font-weight:600;color:var(--gray);line-height:1.6}
+.iv-list>li>.iv-sp:first-child{margin-top:0}
+.iv-sp+.iv-a{margin-top:.1rem}
+.iv-a small,.iv-q small{font-weight:500;letter-spacing:0;white-space:nowrap;font-size:.62em;color:var(--gray);margin-left:.15em;vertical-align:.45em;line-height:0}
+.iv-who dd a,.iv-a a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.iv-a+.iv-sub{margin-top:2rem}
+.iv-a.wait{color:var(--gray);font-size:.95rem}
+@media(max-width:640px){.rv-body[id]{scroll-margin-top:64px}.iv-q{font-size:1.08rem}.iv-index{gap:.4rem}.iv-index a{padding:.5rem .9rem;font-size:.88rem}}
+</style>
+</head>
+<body>
+<!-- HEADER -->
+<header>
+  <div class="nav-main">
+    <a href="MMMA.html" class="logo">
+      <img src="MMMAimg/logo.png" alt="MESSMASS Museum of Art">
+    </a>
+    <div class="nav-right">
+      <a href="MMMA.html#ticket" class="btn-ticket" data-ko="예매 / 예약" data-en="Tickets">예매 / 예약</a>
+    </div>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="MMMA_notice.html" onclick="closeMobileMenu()" data-ko="방문 안내" data-en="Visitor Info">방문 안내</a>
+    <a href="MMMA_real.html" onclick="closeMobileMenu()" data-ko="전시" data-en="Exhibition">전시</a>
+    <a href="MMMA_info.html" onclick="closeMobileMenu()" data-ko="미술관 소개" data-en="About Us">미술관 소개</a>
+    <a href="MMMA_edu.html" onclick="closeMobileMenu()" data-ko="교육 · 행사" data-en="Education · Events">교육 · 행사</a>
+    <a href="MMMA_res.html" onclick="closeMobileMenu()" data-ko="연구 · 아카이브" data-en="Research · Archive">연구 · 아카이브</a>
+    <a href="MMMA_shop.html" onclick="closeMobileMenu()" data-ko="MMMA 아트샵" data-en="MMMA Art shop">MMMA 아트샵</a>
+    <div class="mobile-divider"></div>
+    <a href="https://www.instagram.com/messmass2025/p/DVBBO25kraU/" target="_blank" rel="noopener" class="mobile-util" onclick="closeMobileMenu()" data-ko="보도자료" data-en="Press">보도자료</a>
+    <a href="MMMA.html#ticket" class="mobile-util" data-ko="관람료 안내" data-en="Admission">관람료 안내</a>
+    <a href="MMMA.html#guide" class="mobile-util" data-ko="예매 / 예약" data-en="Tickets">예매 / 예약</a>
+    <div style="display:flex;gap:1rem;padding:.9rem 2rem;border-bottom:1px solid var(--line);">
+      <button class="lang-btn active" onclick="setLang('ko')" style="color:var(--black)">KO</button>
+      <span style="color:#ccc;font-size:.6rem">|</span>
+      <button class="lang-btn" onclick="setLang('en')" style="color:var(--black)">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<article>
+<section class="rv-hero">
+  <p class="rv-crumb"><a href="MMMA.html" data-ko="메스매스 뮤지엄" data-en="Messmass Museum">메스매스 뮤지엄</a> / <a href="MMMA_res.html#interview" data-ko="연구 · 아카이브" data-en="Research · Archive">연구 · 아카이브</a> / <span data-ko="인터뷰" data-en="Interview">인터뷰</span></p>
+  <h1 data-ko="창작자 인터뷰" data-en="Creator Interviews">창작자 인터뷰</h1>
+  <div class="iv-intro">
+    <p class="q" data-ko="“ 한 명의 박정아를 키우기 위해서는 온 마을이 필요하다. ” by 김현승" data-en="“ It takes a whole village to raise one Bahc Jung A. ” by Kim Hyeon-seung">“ 한 명의 박정아를 키우기 위해서는 온 마을이 필요하다. ” by 김현승</p>
+    <p data-ko="밑도 끝도 없이 삭막해지고 있는 현대사회. 예술계도 마찬가지." data-en="Modern society grows endlessly bleaker. The art world is no exception.">밑도 끝도 없이 삭막해지고 있는 현대사회. 예술계도 마찬가지.</p>
+    <p data-ko="품앗이 문화가 점점 사라지고 있는 이 시대에 협업의 의미를 묻는다." data-en="In an age when the culture of helping one another is gradually disappearing, we ask what collaboration means.">품앗이 문화가 점점 사라지고 있는 이 시대에 협업의 의미를 묻는다.</p>
+    <p data-ko="기금없는 전시의 지인 착취는 어디까지 허용되고 협업의 마무리는 어떻게 지어야 바람직한가?" data-en="How far may an exhibition without funding go in exploiting friends, and how should a collaboration be brought to a good close?">기금없는 전시의 지인 착취는 어디까지 허용되고 협업의 마무리는 어떻게 지어야 바람직한가?</p>
+  </div>
+  <ul class="iv-index">
+    <li><a href="#choi" data-ko="최정화" data-en="Choi Jeong-hwa">최정화</a></li>
+    <li><a href="#park" data-ko="박주원" data-en="Park Ju-won">박주원</a></li>
+    <li><a href="#leecr" data-ko="이채린" data-en="Lee Chae-rin">이채린</a></li>
+    <li><a href="#kimhs" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</a></li>
+    <li><a href="#messmass" data-ko="메스매스" data-en="Messmass">메스매스</a></li>
+  </ul>
+</section>
+
+<section class="rv-body" id="choi">
+  <div class="iv-who">
+    <h2 data-ko="최정화" data-en="Choi Jeong-hwa">최정화</h2>
+    <dl>
+      <dt data-ko="실제 직업" data-en="Occupation">실제 직업</dt><dd data-ko="디자이너" data-en="Designer">디자이너</dd>
+      <dt data-ko="메스매스 뮤지엄에서의 역할" data-en="Role at Messmass Museum">메스매스 뮤지엄에서의 역할</dt><dd data-ko="MI · AMU 디자인" data-en="MI · AMU Design">MI · AMU 디자인</dd>
+    </dl>
+  </div>
+  <ol class="iv-list">
+    <li>
+      <p class="iv-q" data-ko="어떻게 메스매스 뮤지엄에 휘말리게 되었는지" data-en="How did you get swept up in Messmass Museum?">어떻게 메스매스 뮤지엄에 휘말리게 되었는지</p>
+      <p class="iv-a wait" data-ko="답변 정리 중" data-en="Answer in preparation">답변 정리 중</p>
+    </li>
+    <li>
+      <p class="iv-q" data-ko="AMU Design 이란?" data-en="What is AMU Design?">AMU Design 이란?</p>
+      <p class="iv-a wait" data-ko="답변 정리 중" data-en="Answer in preparation">답변 정리 중</p>
+    </li>
+    <li>
+      <p class="iv-q" data-ko="평소에 협업을 많이 하는지" data-en="Do you often collaborate?">평소에 협업을 많이 하는지</p>
+      <ul class="iv-sub">
+        <li data-ko="기존에 했던 협업들 소개" data-en="Introduce your past collaborations">기존에 했던 협업들 소개</li>
+        <li data-ko="기억에 남는 협업" data-en="A memorable collaboration">기억에 남는 협업</li>
+        <li data-ko="협업의 기준, 누구와 어떤 이유로 협업을 하게 되는지." data-en="Your criteria for collaborating: with whom, and for what reasons.">협업의 기준, 누구와 어떤 이유로 협업을 하게 되는지.</li>
+      </ul>
+      <p class="iv-a wait" data-ko="답변 정리 중" data-en="Answer in preparation">답변 정리 중</p>
+    </li>
+    <li>
+      <p class="iv-q" data-ko="평소에 착취를 많이 당하는지" data-en="Are you often exploited?">평소에 착취를 많이 당하는지</p>
+      <ul class="iv-sub">
+        <li data-ko="이번에 당한 착취에 대해." data-en="On being exploited this time.">이번에 당한 착취에 대해.</li>
+        <li data-ko="착취에 응하는 이유." data-en="Why you go along with it.">착취에 응하는 이유.</li>
+        <li data-ko="예술계 착취를 근절하기 위하여. 예술과 노동?" data-en="Toward ending exploitation in the art world. Art and labor?">예술계 착취를 근절하기 위하여. 예술과 노동?</li>
+      </ul>
+      <p class="iv-a wait" data-ko="답변 정리 중" data-en="Answer in preparation">답변 정리 중</p>
+    </li>
+    <li>
+      <p class="iv-q" data-ko="평소 디자인에 대해 어떻게 생각하는지." data-en="How do you usually think about design?">평소 디자인에 대해 어떻게 생각하는지.</p>
+      <ul class="iv-sub">
+        <li data-ko="디자인이 사회에 갖는 역할." data-en="The role design plays in society.">디자인이 사회에 갖는 역할.</li>
+        <li data-ko="예술로서의 디자인" data-en="Design as art">예술로서의 디자인</li>
+      </ul>
+      <p class="iv-a wait" data-ko="답변 정리 중" data-en="Answer in preparation">답변 정리 중</p>
+    </li>
+    <li>
+      <p class="iv-q" data-ko="메스매스 뮤지엄에서의 디자인의 역할" data-en="The role of design at Messmass Museum">메스매스 뮤지엄에서의 디자인의 역할</p>
+      <ul class="iv-sub">
+        <li data-ko="미술관과 디자인의 관계에 대해 어떻게 생각하는지 (미술관답게 만드는 디자인)" data-en="How do you see the relationship between museums and design? (Design that makes a place feel like a museum)">미술관과 디자인의 관계에 대해 어떻게 생각하는지 (미술관답게 만드는 디자인)</li>
+        <li data-ko="신경 쓴 지점" data-en="What you paid particular attention to">신경 쓴 지점</li>
+      </ul>
+      <p class="iv-a wait" data-ko="답변 정리 중" data-en="Answer in preparation">답변 정리 중</p>
+    </li>
+    <li>
+      <p class="iv-q" data-ko="AMU Designer 로서 하고싶은말 또는 착취에 대한 비판의 말." data-en="Anything you want to say as the AMU Designer, or words of criticism on exploitation.">AMU Designer 로서 하고싶은말 또는 착취에 대한 비판의 말.</p>
+      <p class="iv-a wait" data-ko="답변 정리 중" data-en="Answer in preparation">답변 정리 중</p>
+    </li>
+  </ol>
+</section>
+
+<section class="rv-body" id="park">
+  <div class="iv-who">
+    <h2 data-ko="박주원" data-en="Park Ju-won">박주원</h2>
+    <dl>
+      <dt data-ko="실제 직업" data-en="Occupation">실제 직업</dt><dd data-ko="아트 커뮤니케이터 · 학생 · 모델 · 인플루언서 · 목수 · 코미디언 등등" data-en="Art Communicator · Student · Model · Influencer · Carpenter · Comedian, etc.">아트 커뮤니케이터 · 학생 · 모델 · 인플루언서 · 목수 · 코미디언 등등</dd>
+      <dt data-ko="메스매스 뮤지엄에서의 역할" data-en="Role at Messmass Museum">메스매스 뮤지엄에서의 역할</dt><dd data-ko="뮤지엄 개관식 도슨트 퍼포먼스 · 시공 · 철거" data-en="Docent Performance at the Museum Opening Ceremony · Construction · Demolition">뮤지엄 개관식 도슨트 퍼포먼스 · 시공 · 철거</dd>
+    </dl>
+  </div>
+  <ol class="iv-list">
+    <li>
+      <p class="iv-q" data-ko="자기소개" data-en="Introduce yourself">자기소개</p>
+      <p class="iv-a" data-ko="저는 박주원이고 얼마 전에 졸업 심사를 봤는데, 아니다, 교수님으로부터 이별 통보를 받았어요. 이렇게 버림받고, 심사 때는 정체성이 정말 다양한 것 같다는 이야기를 들었는데, 그렇게 정말 다양한 직업들을 가지고 있습니다. 일단 학생, 모델, 인플루언서, 목수, 코미디언 등등이 있습니다. 시각 예술가는 약 50% 정도인 것 같습니다. 가끔 노가다도 뛰고요." data-en="I&#x27;m Park Ju-won. I recently had my graduation review, or rather, no, I got a breakup notice from my professor. So I was dumped, and at the review I was told that my identities seem really diverse, and I do have a truly wide range of jobs. To begin with: student, model, influencer, carpenter, comedian, and so on. I think visual artist makes up about 50%. Sometimes I do day labor on construction sites, too.">저는 박주원이고 얼마 전에 졸업 심사를 봤는데, 아니다, 교수님으로부터 이별 통보를 받았어요. 이렇게 버림받고, 심사 때는 정체성이 정말 다양한 것 같다는 이야기를 들었는데, 그렇게 정말 다양한 직업들을 가지고 있습니다. 일단 학생, 모델, 인플루언서, 목수, 코미디언 등등이 있습니다. 시각 예술가는 약 50% 정도인 것 같습니다. 가끔 노가다도 뛰고요.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="다양한 정체성을 어떻게 활용하고 계신가요?" data-en="How do you make use of those different identities?">다양한 정체성을 어떻게 활용하고 계신가요?</p>
+      <p class="iv-sp" data-ko="박주원" data-en="Park Ju-won">박주원</p>
+      <p class="iv-a" data-ko="저는 그걸 좀 섞는 걸 좋아하는 것 같은데, 영화 미술도 하거든요. 영화 미술 할 때 보통 미술 감독은 비주얼라이징에만 신경을 쓰는데, 저는 직접 현장에 투입돼서 세트장도 짓고, 원래 그 직업이 봐야 하는 것 이외의 것들을 좀 더 잘 볼 수 있는 것 같습니다. 동시에 그게 방해가 되기도 해요." data-en="I think I like mixing them. I also do film art direction. An art director on a film usually cares only about the visualizing, but I go straight onto the site and build the sets as well, and I think that lets me see things beyond what the job is originally supposed to look at. At the same time, that can get in the way.">저는 그걸 좀 섞는 걸 좋아하는 것 같은데, 영화 미술도 하거든요. 영화 미술 할 때 보통 미술 감독은 비주얼라이징에만 신경을 쓰는데, 저는 직접 현장에 투입돼서 세트장도 짓고, 원래 그 직업이 봐야 하는 것 이외의 것들을 좀 더 잘 볼 수 있는 것 같습니다. 동시에 그게 방해가 되기도 해요.</p>
+    </li>
+    <li>
+      <p class="iv-q" data-ko="어떻게 목공을 시작하게 되었는지." data-en="How did you start carpentry?">어떻게 목공을 시작하게 되었는지.</p>
+      <p class="iv-a" data-ko="스무 살 때 제가 서양화과에 다녔었는데, 제가 딱 다니기 시작했을 때 서양화과가 현대미술과로 바뀌었어요. 그러니까 사실상 서양화과였는데, 거기서 작업을 할 때 계속 저는 프레임이 필요했어요. 그런 걸 만들고 싶었거든요. 그래서 그때부터 나무를 좀 사서 목공을 했던 것 같습니다." data-en="When I was twenty I was in a Western Painting department, and just as I started, it was renamed the Department of Contemporary Art. So in effect it was Western Painting, but whenever I worked there I kept needing frames. That was what I wanted to make. So from then on I bought some wood and did carpentry, I think.">스무 살 때 제가 서양화과에 다녔었는데, 제가 딱 다니기 시작했을 때 서양화과가 현대미술과로 바뀌었어요. 그러니까 사실상 서양화과였는데, 거기서 작업을 할 때 계속 저는 프레임이 필요했어요. 그런 걸 만들고 싶었거든요. 그래서 그때부터 나무를 좀 사서 목공을 했던 것 같습니다.</p>
+    </li>
+    <li>
+      <p class="iv-q" data-ko="목수의 길." data-en="The path of a carpenter.">목수의 길.</p>
+      <ul class="iv-sub"><li data-ko="배움의 과정" data-en="The process of learning">배움의 과정</li><li data-ko="주로 목공으로 어떤 작업들을 해왔는지" data-en="What kinds of work have you mainly done in carpentry?">주로 목공으로 어떤 작업들을 해왔는지</li></ul>
+      <p class="iv-a" data-ko="본격적으로 시작한 거는 예종 2학년 때 목공 수업을 듣고 나서였던 것 같아요. 나무가 막 편해지던 거는, 제가 직업 훈련 학교를 또 다녔었습니다. 거기서 목공을 배우다가 다 이수를 하지 못하고 중간에 나왔지만, 그 시기쯤에 세트장도 짓고 하면서 목공이 익숙해졌던 것 같습니다." data-en="I think I started in earnest in my second year at K-Arts, after taking a carpentry class. As for when wood became comfortable to me, I also attended a vocational training school. I was learning carpentry there and left partway without completing the course, but around that time I was also building film sets, and I think that is when carpentry became familiar.">본격적으로 시작한 거는 예종 2학년 때 목공 수업을 듣고 나서였던 것 같아요. 나무가 막 편해지던 거는, 제가 직업 훈련 학교를 또 다녔었습니다. 거기서 목공을 배우다가 다 이수를 하지 못하고 중간에 나왔지만, 그 시기쯤에 세트장도 짓고 하면서 목공이 익숙해졌던 것 같습니다.</p>
+      <p class="iv-a" data-ko="저는 프레임 짜는 걸 굉장히 좋아했고요. 처음에는 그냥 단순한 육면체 프레임이었는데, 점점 목공 기술이 늘면서 각도가 생기고 길이도 달라지면서 어떤 구조물의 형상을 띠게 됐습니다. 그래서 그걸로 산에 랜드마크처럼 뭔가를 세우기도 하고, 새 형상을 만들기도 하고, 그런 작업을 했었고요. 얼마 전에는 송전탑을 만들었습니다." data-en="I really loved building frames. At first they were just simple box frames, but as my carpentry improved, angles appeared, the lengths began to vary, and they took on the shape of some kind of structure. So with those I put things up on a mountain like a landmark, made the shape of a bird, that sort of work. Not long ago I made a transmission tower.">저는 프레임 짜는 걸 굉장히 좋아했고요. 처음에는 그냥 단순한 육면체 프레임이었는데, 점점 목공 기술이 늘면서 각도가 생기고 길이도 달라지면서 어떤 구조물의 형상을 띠게 됐습니다. 그래서 그걸로 산에 랜드마크처럼 뭔가를 세우기도 하고, 새 형상을 만들기도 하고, 그런 작업을 했었고요. 얼마 전에는 송전탑을 만들었습니다.</p>
+    </li>
+    <li>
+      <p class="iv-q" data-ko="전시 시공에 대한 이야기." data-en="On building exhibitions.">전시 시공에 대한 이야기.</p>
+      <ul class="iv-sub"><li data-ko="가벽 설치 등 전시에 필요한 목공에 대하여" data-en="On the carpentry exhibitions need, such as building temporary walls">가벽 설치 등 전시에 필요한 목공에 대하여</li></ul>
+      <p class="iv-a" data-ko="보통 벽을 쳐 달라는 이야기를 많이 듣죠. 전시장에 들어갈 벽이다, 아니면 작업실에 가벽이 필요하다고 주문이 들어오는데, 전시장이든 작업실이든 야외 공간이든 간에 제가 만드는 건 항상 벽입니다. 다만 되게 특별한 사이즈나 두께가 필요할 때가 많아요. 예를 들면 벽 전체에 이만한 구멍을 뚫어서 거기에 모니터가 들어가게 해 주세요라든가, 그런 특별한 주문들이 전시하는 친구들이 부탁을 줄 때 많은 것 같습니다." data-en="Mostly I&#x27;m asked to put up walls. An order comes in for a wall for an exhibition space, or a temporary wall for a studio, but whether it&#x27;s an exhibition space, a studio or outdoors, what I make is always a wall. It&#x27;s just that they often need a very particular size or thickness. For example, cut a hole this big through the whole wall so a monitor can go in there. I think I get a lot of those special orders when friends who are making exhibitions ask me.">보통 벽을 쳐 달라는 이야기를 많이 듣죠. 전시장에 들어갈 벽이다, 아니면 작업실에 가벽이 필요하다고 주문이 들어오는데, 전시장이든 작업실이든 야외 공간이든 간에 제가 만드는 건 항상 벽입니다. 다만 되게 특별한 사이즈나 두께가 필요할 때가 많아요. 예를 들면 벽 전체에 이만한 구멍을 뚫어서 거기에 모니터가 들어가게 해 주세요라든가, 그런 특별한 주문들이 전시하는 친구들이 부탁을 줄 때 많은 것 같습니다.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="설계나 도면 같은 부분은 직접 하시나요?" data-en="Do you do the design and drawings yourself?">설계나 도면 같은 부분은 직접 하시나요?</p>
+      <p class="iv-sp" data-ko="박주원" data-en="Park Ju-won">박주원</p>
+      <p class="iv-a" data-ko="보통 제가 직접 합니다. 근데 이번 메스매스 전시 때는 지니 씨가 해 주셔서 아주 편안하게 했고요. 제가 원래 하던 작업 방식은 그렇게 치밀하지 않거든요. 대충 스케치업으로 세워 본 다음에 몇 개 필요하겠다 짐작해서 시키고, 저는 조금 부족하게 시키는 편입니다. 왜냐면 나무가 근처 목공방에 전화하면 바로 배달이 와요. 한 30분도 안 걸립니다. 남는 것보다는 아무래도 딱 맞는 게 좋기 때문에 살짝 부족하게 시켜서, 전화해서 바로바로 하는 거죠." data-en="Usually I do them myself. But for this Messmass exhibition Jini did them for me, so it was very comfortable. The way I normally work isn&#x27;t that meticulous. I roughly stand it up in SketchUp, guess how many pieces I&#x27;ll need and order them, and I tend to order slightly too little. Because if you call a nearby timber shop, the wood is delivered right away. It takes less than 30 minutes. An exact fit is better than leftovers, so I order a little short, then call and get more as I go.">보통 제가 직접 합니다. 근데 이번 메스매스 전시 때는 지니 씨가 해 주셔서 아주 편안하게 했고요. 제가 원래 하던 작업 방식은 그렇게 치밀하지 않거든요. 대충 스케치업으로 세워 본 다음에 몇 개 필요하겠다 짐작해서 시키고, 저는 조금 부족하게 시키는 편입니다. 왜냐면 나무가 근처 목공방에 전화하면 바로 배달이 와요. 한 30분도 안 걸립니다. 남는 것보다는 아무래도 딱 맞는 게 좋기 때문에 살짝 부족하게 시켜서, 전화해서 바로바로 하는 거죠.</p>
+      <p class="iv-a" data-ko="근데 재밌는 일화가 있었는데, 저번에 친구 작업실을 지어 주다가 석고보드가 진짜 애매하게 딱 한 장이 남은 거예요. 남은 이거를 잘게 잘라서 남은 벽에다가 붙이면 될 것 같긴 한데, 한두 장을 더 사자니 체력이 방전된 그런 상태였습니다. 그래서 진짜 잘게잘게 잘라서 퍼즐 조각 맞추듯이 벽을 채웠던 경험이 있는데, 그때 참 웃기고 재밌었어요." data-en="There&#x27;s a funny story, though. I was building a studio for a friend, and we ended up with exactly one awkward sheet of plasterboard left. It seemed I could cut it into small pieces and stick them on the remaining wall, but I was too drained to go and buy one or two more sheets. So I really did cut it up into tiny pieces and filled the wall like a jigsaw puzzle. That was really funny, and fun.">근데 재밌는 일화가 있었는데, 저번에 친구 작업실을 지어 주다가 석고보드가 진짜 애매하게 딱 한 장이 남은 거예요. 남은 이거를 잘게 잘라서 남은 벽에다가 붙이면 될 것 같긴 한데, 한두 장을 더 사자니 체력이 방전된 그런 상태였습니다. 그래서 진짜 잘게잘게 잘라서 퍼즐 조각 맞추듯이 벽을 채웠던 경험이 있는데, 그때 참 웃기고 재밌었어요.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="자기 직업으로 시공을 하시는 분들한테는 이게 일종의 하자이고 법적 싸움을 유발할 수 있는 일인데, 미술계 안에서는 어느 정도 협업의 테마로 이루어지는 거네요." data-en="For people who build for a living, this is a kind of defect, something that could start a legal fight, but within the art world it happens, to some degree, under the theme of collaboration.">자기 직업으로 시공을 하시는 분들한테는 이게 일종의 하자이고 법적 싸움을 유발할 수 있는 일인데, 미술계 안에서는 어느 정도 협업의 테마로 이루어지는 거네요.</p>
+      <p class="iv-sp" data-ko="박주원" data-en="Park Ju-won">박주원</p>
+      <p class="iv-a" data-ko="맞습니다. 아무래도 시간도 없고 돈도 없고, 그리고 그걸 퍼즐 조각으로 맞췄을 때 그 작업실 주인분이 좋아할 것 같았습니다." data-en="That&#x27;s right. There&#x27;s no time and no money, after all, and I thought the owner of that studio would like it when it was put together from puzzle pieces.">맞습니다. 아무래도 시간도 없고 돈도 없고, 그리고 그걸 퍼즐 조각으로 맞췄을 때 그 작업실 주인분이 좋아할 것 같았습니다.</p>
+      <ul class="iv-sub"><li data-ko="전시장 목공/시공은 일시적으로 설치되고 철거되는데 이에 대한 생각" data-en="Exhibition carpentry and construction go up temporarily and are then torn down. Your thoughts on this">전시장 목공/시공은 일시적으로 설치되고 철거되는데 이에 대한 생각</li></ul>
+      <p class="iv-a" data-ko="인스타에서 얼마 전에 봤는데, 일본에서 치이카와라는 캐릭터를 다 같이 들고 우리나라 박 터트리기 하듯이 막 때려 부수는 그런 문화가 있더라고요. 좋아하는 걸 다 같이 부수는 거에 쾌감을 얻는 문화였거든요." data-en="I saw this on Instagram recently. In Japan there&#x27;s this thing where everyone holds up a character called Chiikawa and smashes it to pieces, a bit like the way we burst a gourd open in Korea. It was a culture of getting pleasure from everyone breaking something they love together.">인스타에서 얼마 전에 봤는데, 일본에서 치이카와라는 캐릭터를 다 같이 들고 우리나라 박 터트리기 하듯이 막 때려 부수는 그런 문화가 있더라고요. 좋아하는 걸 다 같이 부수는 거에 쾌감을 얻는 문화였거든요.</p>
+      <p class="iv-a" data-ko="사실은 돈만 있으면 제가 철거하지 않습니다. 지게차 같은 거 불러 가지고 한 번에 부수거든요. 근데 좀 비싸요. 세트장 하나 부수는데 한 60, 70만 원 하는데, 근데 그럴 때 기분이 참 좋은 것 같습니다. 조금 좁게 보자면 거기에 나사못 같은 게 박혀 있잖아요. 그거 뺄 때 기분이 참 좋아요. 지을 때는 애착이 있으면서도 부술 때는 또 되게 시원하게 부수는 게, 제가 지었던 거에 대한 어떤 기분이 확 느껴집니다. 전시장이건 가벽이건 세트장이건 어쨌든 부수려고 만드는 거기 때문에, 부술 때 참 기분이 좋은 것 같습니다." data-en="Honestly, if there&#x27;s money, I don&#x27;t do the demolition myself. You call in something like a forklift and it smashes everything in one go. But it&#x27;s a bit expensive. It costs around 600,000 or 700,000 won to smash one set, but it feels really good when that happens. On a smaller scale, there are screws and things stuck in there, right? It feels really good to pull those out. You&#x27;re attached to it while you&#x27;re building it, and yet when you break it you break it with such relief, and I get this rush of feeling about the thing I built. Whether it&#x27;s an exhibition space, a temporary wall or a film set, it&#x27;s made to be broken in the end, so I think it feels really good to break it.">사실은 돈만 있으면 제가 철거하지 않습니다. 지게차 같은 거 불러 가지고 한 번에 부수거든요. 근데 좀 비싸요. 세트장 하나 부수는데 한 60, 70만 원 하는데, 근데 그럴 때 기분이 참 좋은 것 같습니다. 조금 좁게 보자면 거기에 나사못 같은 게 박혀 있잖아요. 그거 뺄 때 기분이 참 좋아요. 지을 때는 애착이 있으면서도 부술 때는 또 되게 시원하게 부수는 게, 제가 지었던 거에 대한 어떤 기분이 확 느껴집니다. 전시장이건 가벽이건 세트장이건 어쨌든 부수려고 만드는 거기 때문에, 부술 때 참 기분이 좋은 것 같습니다.</p>
+      <ul class="iv-sub"><li data-ko="미술‘노동자’로서 목수" data-en="The carpenter as an art ‘worker’">미술‘노동자’로서 목수</li></ul>
+      <p class="iv-a" data-ko="미술 작가들은 보통 다 돈을 벌 수 있는 어떤 직업이 있고 자기 작업은 따로 하는 느낌이잖아요. 근데 돈을 미술계에서 벌다 보면 살짝 어떤 괴리감 같은 것도 느껴지는 것 같습니다. 이걸 예술이라고 할 수 있나, 혹은 내가 이걸로 돈을 벌고 있는데 이거는 아예 내 작업이 아닌 건가 싶을 때도 있고, 막 헷갈립니다. 이거를 내 작업과 완전히 다르다고 생각하기도 어렵고, 그렇다고 동일시하기도 또 너무 다른 종류의 것이기 때문에, 그런 지점에서 고민이 많이 되는 것 같습니다." data-en="Artists usually have some job that earns them money and do their own work separately. But when you earn your money within the art world, you start to feel a slight sense of disconnect. Can I call this art? Or, I&#x27;m making money from this, so is it not my work at all? I get really confused. It&#x27;s hard to think of it as completely different from my own work, but it&#x27;s also too different in kind to treat as the same thing, so that&#x27;s a point I think about a lot.">미술 작가들은 보통 다 돈을 벌 수 있는 어떤 직업이 있고 자기 작업은 따로 하는 느낌이잖아요. 근데 돈을 미술계에서 벌다 보면 살짝 어떤 괴리감 같은 것도 느껴지는 것 같습니다. 이걸 예술이라고 할 수 있나, 혹은 내가 이걸로 돈을 벌고 있는데 이거는 아예 내 작업이 아닌 건가 싶을 때도 있고, 막 헷갈립니다. 이거를 내 작업과 완전히 다르다고 생각하기도 어렵고, 그렇다고 동일시하기도 또 너무 다른 종류의 것이기 때문에, 그런 지점에서 고민이 많이 되는 것 같습니다.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="메스매스 뮤지엄에 대해서는 자기 작업이라고 생각하셔도 돼요." data-en="As for Messmass Museum, you&#x27;re welcome to think of it as your own work.">메스매스 뮤지엄에 대해서는 자기 작업이라고 생각하셔도 돼요.</p>
+      <p class="iv-sp" data-ko="박주원" data-en="Park Ju-won">박주원</p>
+      <p class="iv-a" data-ko="알겠습니다. 굉장히 제가 애착을 가지고 있는 작업 중에 하나이기 때문에. 제가 또 도슨트." data-en="Got it. It&#x27;s one of the works I&#x27;m most attached to. And I was the docent, too.">알겠습니다. 굉장히 제가 애착을 가지고 있는 작업 중에 하나이기 때문에. 제가 또 도슨트.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="맞아, 맞아. 정말 영광입니다." data-en="Right, right. It&#x27;s truly an honor.">맞아, 맞아. 정말 영광입니다.</p>
+    </li>
+    <li>
+      <p class="iv-q" data-ko="메스매스 전시장 목공에서 어려웠던 점 혹은 신경 쓴 지점." data-en="What was difficult, or what you paid attention to, in the carpentry for the Messmass exhibition space.">메스매스 전시장 목공에서 어려웠던 점 혹은 신경 쓴 지점.</p>
+      <p class="iv-a" data-ko="사람이 지나갈 수 있는 통로를 아주 좁게 해 놓지 않았습니까? 근데 그게 설계도와 실제 몸이 느끼는 거랑 살짝 달랐습니다. 그래서 이거를 어떻게 조정을 할까 하다가, 시공을 같이 한 분이랑 직접 이렇게 서 가지고 해 봤거든요. 적당한 그 틈을 찾고 거기에 맞춰서 다시 설계도를 수정했었어요. 그때 아마 너무 넓었던 것 같아요. 실측을 치밀하게 해도, 이거는 기획한 분이 바랐던 그 좁은 느낌이 아닐 것 같은데 하는 생각이 들어서 그렇게 했었습니다." data-en="We made the passage people walk through very narrow, didn&#x27;t we? But the drawings and what the body actually feels were slightly different. I was wondering how to adjust it, so the person building it with me and I actually stood there and tried it out. We found the right gap and revised the drawings to match. I think it was probably too wide at that point. However precisely you measure, I felt it wouldn&#x27;t be the narrowness the person who planned it had hoped for, so that&#x27;s what I did.">사람이 지나갈 수 있는 통로를 아주 좁게 해 놓지 않았습니까? 근데 그게 설계도와 실제 몸이 느끼는 거랑 살짝 달랐습니다. 그래서 이거를 어떻게 조정을 할까 하다가, 시공을 같이 한 분이랑 직접 이렇게 서 가지고 해 봤거든요. 적당한 그 틈을 찾고 거기에 맞춰서 다시 설계도를 수정했었어요. 그때 아마 너무 넓었던 것 같아요. 실측을 치밀하게 해도, 이거는 기획한 분이 바랐던 그 좁은 느낌이 아닐 것 같은데 하는 생각이 들어서 그렇게 했었습니다.</p>
+      <p class="iv-a" data-ko="그리고 은근히 슬로프가 만들기 어렵습니다. 경사로가 되게 예민한 작업이더라고요. 제가 안철 씨랑 슬로프를 맨 처음 만들었는데, 벽처럼 조금 숭덩숭덩 해도 되지 않을까 싶어서 숭덩숭덩 했다가 중간이 살짝 떠 가지고, 막 다시 뜯었다 붙이고 이랬었어요. 보통은 콘크리트로 하는 작업을 목공으로 하다 보니 그렇습니다." data-en="And the slope is surprisingly hard to make. A ramp turns out to be really delicate work. An-cheol and I made the slope first of all, and I thought we could get away with being a bit rough, like with a wall, so we were rough, and the middle ended up slightly lifted, and we had to tear it off and put it back on again. That&#x27;s because we were doing in wood what is normally done in concrete.">그리고 은근히 슬로프가 만들기 어렵습니다. 경사로가 되게 예민한 작업이더라고요. 제가 안철 씨랑 슬로프를 맨 처음 만들었는데, 벽처럼 조금 숭덩숭덩 해도 되지 않을까 싶어서 숭덩숭덩 했다가 중간이 살짝 떠 가지고, 막 다시 뜯었다 붙이고 이랬었어요. 보통은 콘크리트로 하는 작업을 목공으로 하다 보니 그렇습니다.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="책상머리에서 기획을 하고 설계를 해도 물리적 환경에서는 그게 좀 달라지고, 그래서 임기응변을 또 해야 되고. 목수가 창작자적인 감각을 발휘해서 그걸 메꾸는 게 되게 재미있는 부분인 것 같아요." data-en="Even if you plan and design at a desk, it changes in the physical environment, so you have to improvise. I think it&#x27;s a really interesting part, how the carpenter fills that gap with a creator&#x27;s sensibility.">책상머리에서 기획을 하고 설계를 해도 물리적 환경에서는 그게 좀 달라지고, 그래서 임기응변을 또 해야 되고. 목수가 창작자적인 감각을 발휘해서 그걸 메꾸는 게 되게 재미있는 부분인 것 같아요.</p>
+      <p class="iv-sp" data-ko="박주원" data-en="Park Ju-won">박주원</p>
+      <p class="iv-a" data-ko="그렇습니다. 그게 첫 번째 질문이랑도 연결되는 것 같습니다. 제가 다양한 정체성을 가지는 것이 그런 부분에서 좀 긍정적인 역량을 발휘하지 않나, 그런 생각이 듭니다." data-en="Yes. I think that connects to the first question, too. Having several identities may be what lets me bring something positive to moments like that.">그렇습니다. 그게 첫 번째 질문이랑도 연결되는 것 같습니다. 제가 다양한 정체성을 가지는 것이 그런 부분에서 좀 긍정적인 역량을 발휘하지 않나, 그런 생각이 듭니다.</p>
+    </li>
+    <li>
+      <p class="iv-q" data-ko="협업에 대한 생각/ 목수로서 전시에 참여하며 느끼는 것들" data-en="Your thoughts on collaboration / what you feel when taking part in exhibitions as a carpenter">협업에 대한 생각/ 목수로서 전시에 참여하며 느끼는 것들</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="이번 전시에서 거의 봉사처럼 해 주셨는데, 어떤 게 협업이 되고 어떤 게 그냥 미술 노동이 되는지 그 경계에 대해서도 의견을 들어 보고 싶네요." data-en="You did this exhibition almost as volunteer work. I&#x27;d like to hear your thoughts on the boundary: what becomes collaboration, and what is simply art labor.">이번 전시에서 거의 봉사처럼 해 주셨는데, 어떤 게 협업이 되고 어떤 게 그냥 미술 노동이 되는지 그 경계에 대해서도 의견을 들어 보고 싶네요.</p>
+      <p class="iv-sp" data-ko="박주원" data-en="Park Ju-won">박주원</p>
+      <p class="iv-a" data-ko="저는 보통 굉장히 계산적으로 합니다. 얼마 전에도 미술 감독 페이를 줄 수 없다, 하지만 해 달라, 너밖에 할 수 없는 작업이다, 이런 얘기를 들었는데 보니까 진짜 제가 정말 잘할 만한 작업이더라고요. 그래서 고민을 하다가, 그러면 1번 이런 걸 해 달라, 2번 촬영을 해 달라, 이렇게 한 다섯 가지의 조건을 내걸고 능력 교환하듯이 했습니다." data-en="I&#x27;m usually very calculating about it. Not long ago, too, I was told: we can&#x27;t pay you an art director&#x27;s fee, but please do it, it&#x27;s work only you can do. And when I looked, it really was work I could do well. So I thought about it, and then I set out about five conditions, number one, do this for me, number two, shoot something for me, and we did it like an exchange of abilities.">저는 보통 굉장히 계산적으로 합니다. 얼마 전에도 미술 감독 페이를 줄 수 없다, 하지만 해 달라, 너밖에 할 수 없는 작업이다, 이런 얘기를 들었는데 보니까 진짜 제가 정말 잘할 만한 작업이더라고요. 그래서 고민을 하다가, 그러면 1번 이런 걸 해 달라, 2번 촬영을 해 달라, 이렇게 한 다섯 가지의 조건을 내걸고 능력 교환하듯이 했습니다.</p>
+      <p class="iv-a" data-ko="사실 어려워요. 품앗이라는 건 되게 애매하고, 도와 달라고 해서 도와줬는데 너는 나중에 안 도와주고, 이렇게 되기가 쉽습니다. 특히 예술대학교 1학년, 이제 막 들어온 사람들은 특히 그렇습니다. 하지만 그럴 때일수록 명확히 해야 한다는 점. 저처럼 번호를 매겨서, 원하는 상대방의 능력을 파악하고 정리를 해 보는 게 참 좋은 것 같습니다. 품앗이 문화 자체는 좋다고 생각해요. 꼭 필요한 문화입니다. 이걸 악용하는 사람이 있는 게 문제라서, 그것만 잘 해결을 한다면 좋은 것 같습니다." data-en="It&#x27;s hard, honestly. Trading help is a very vague thing, and it easily ends up as: you asked for help so I helped you, but then you don&#x27;t help me later. That&#x27;s especially true of first-years at art school, people who have just come in. But that&#x27;s exactly when you need to be clear. I think it&#x27;s really good to do what I do: number things, work out which of the other person&#x27;s abilities you want, and lay it all out. I think the culture of trading help is good in itself. It&#x27;s a culture we need. The problem is that some people abuse it, and if only that could be solved, I think it would be good.">사실 어려워요. 품앗이라는 건 되게 애매하고, 도와 달라고 해서 도와줬는데 너는 나중에 안 도와주고, 이렇게 되기가 쉽습니다. 특히 예술대학교 1학년, 이제 막 들어온 사람들은 특히 그렇습니다. 하지만 그럴 때일수록 명확히 해야 한다는 점. 저처럼 번호를 매겨서, 원하는 상대방의 능력을 파악하고 정리를 해 보는 게 참 좋은 것 같습니다. 품앗이 문화 자체는 좋다고 생각해요. 꼭 필요한 문화입니다. 이걸 악용하는 사람이 있는 게 문제라서, 그것만 잘 해결을 한다면 좋은 것 같습니다.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="돈을 안 받았는데도 내 작업같이 느껴지는 게 있고, 돈을 받고 했는데도 그냥 노동을 했다 하고 끝나는 경우가 있잖아요. 그 경계를 만드는 건 뭘까요?" data-en="Sometimes you aren&#x27;t paid and it still feels like your own work, and sometimes you are paid and it ends as just having done some labor. What creates that boundary?">돈을 안 받았는데도 내 작업같이 느껴지는 게 있고, 돈을 받고 했는데도 그냥 노동을 했다 하고 끝나는 경우가 있잖아요. 그 경계를 만드는 건 뭘까요?</p>
+      <p class="iv-sp" data-ko="박주원" data-en="Park Ju-won">박주원</p>
+      <p class="iv-a" data-ko="일단 받았다는 게 중요합니다. 돈이건 어떤 애착이건 간에 뭔가를 받았다는 게 저는 중요하고, 왜냐하면 그 사람과의 시너지니까." data-en="First of all, it matters that you received something. Whether it&#x27;s money or some kind of affection, having received something is important to me, because it&#x27;s about the synergy with that person.">일단 받았다는 게 중요합니다. 돈이건 어떤 애착이건 간에 뭔가를 받았다는 게 저는 중요하고, 왜냐하면 그 사람과의 시너지니까.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="애착이 생기려면 뭔가 오가는 게 있어야 된다는 말씀이신가요?" data-en="Do you mean that something has to go back and forth for attachment to form?">애착이 생기려면 뭔가 오가는 게 있어야 된다는 말씀이신가요?</p>
+      <p class="iv-sp" data-ko="박주원" data-en="Park Ju-won">박주원</p>
+      <p class="iv-a" data-ko="그런 것 같습니다. 근데 애착이 안 갔던 작업이 거의 없는 것 같아서 비교하기가 애매모호한데요. 처음에는 굉장히 애착이 가다가 마지막으로 갈수록 살짝 아쉬웠던 작업이 하나 있는데, 초반에는 컨셉 같은 건 되게 좋았어요. 근데 후반부로 갈수록 제가 생각하는 어떤 윤리적 기준을 되게 많이 벗어나고, 인간적인 그런 게 안 맞았던 경험이 있네요." data-en="I think so. But there&#x27;s hardly any work I haven&#x27;t felt attached to, so it&#x27;s hard to compare. There is one work that I was very attached to at first and that became a little disappointing toward the end. In the beginning, things like the concept were really good. But the further it went, the more it strayed from what I think of as ethical standards, and on a human level it just didn&#x27;t fit.">그런 것 같습니다. 근데 애착이 안 갔던 작업이 거의 없는 것 같아서 비교하기가 애매모호한데요. 처음에는 굉장히 애착이 가다가 마지막으로 갈수록 살짝 아쉬웠던 작업이 하나 있는데, 초반에는 컨셉 같은 건 되게 좋았어요. 근데 후반부로 갈수록 제가 생각하는 어떤 윤리적 기준을 되게 많이 벗어나고, 인간적인 그런 게 안 맞았던 경험이 있네요.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="그럼 협업하는 사람과의 관계에 달려있는걸까요?" data-en="Then does it depend on your relationship with the person you collaborate with?">그럼 협업하는 사람과의 관계에 달려있는걸까요?</p>
+      <p class="iv-sp" data-ko="박주원" data-en="Park Ju-won">박주원</p>
+      <p class="iv-a" data-ko="그냥 진짜 말 그대로 나와의 어떤 케미스트리, 시너지, 이런 것 같아요. 내가 아무리 희생해도 상관이 없는 그런 사람이 있는 것 같습니다. 저는 박정아 씨가 그런 사람이고요. 작업하는 사람한테 있어서는 굉장히 좋은 것 같아요, 내가 희생해 줄 수 있는 사람이 있는 게. 그런 친구들이 몇 명 있는데, 그런 친구들에게는 주고받는 거를 딱히 생각하지는 않습니다." data-en="It&#x27;s really just, quite literally, a certain chemistry with me, a synergy, that kind of thing. I think there are people for whom I don&#x27;t mind how much I sacrifice. Bahc Jung A is one of those people for me. I think it&#x27;s a really good thing for someone who makes work, to have people you can sacrifice for. I have a few friends like that, and with them I don&#x27;t particularly think about give and take.">그냥 진짜 말 그대로 나와의 어떤 케미스트리, 시너지, 이런 것 같아요. 내가 아무리 희생해도 상관이 없는 그런 사람이 있는 것 같습니다. 저는 박정아 씨가 그런 사람이고요. 작업하는 사람한테 있어서는 굉장히 좋은 것 같아요, 내가 희생해 줄 수 있는 사람이 있는 게. 그런 친구들이 몇 명 있는데, 그런 친구들에게는 주고받는 거를 딱히 생각하지는 않습니다.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="도록에 들어간다고 너무 좋게 만드시는 거 아니에요?" data-en="Aren&#x27;t you making this sound too nice because it&#x27;s going into the catalogue?">도록에 들어간다고 너무 좋게 만드시는 거 아니에요?</p>
+      <p class="iv-sp" data-ko="박주원" data-en="Park Ju-won">박주원</p>
+      <p class="iv-a" data-ko="아닙니다. 대신에 저도 도움이 필요하면 박정아 씨한테 바로 전화를 할 수가 있다는, 그런 관계." data-en="Not at all. In return, when I need help, I can call Bahc Jung A right away. It&#x27;s that kind of relationship.">아닙니다. 대신에 저도 도움이 필요하면 박정아 씨한테 바로 전화를 할 수가 있다는, 그런 관계.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="저는 주원 씨를 항상 부러워했던 지점이, 되게 다재다능하고 남한테 도움을 줄 수 있는 기술들이 많잖아요. 목공도 그렇고 영화 미술도 그렇고 운전도 잘하고. 저는 손을 써서 만드는 거를 진짜 하나도 못하고, 그나마 도울 수 있는 부분이라고 하면 사람들을 연결하거나, 공간이나 시간을 제공한다거나, 기획적인 생각을 좀 보태는 정도인 것 같은데. 그렇게 제가 가진 능력을 베풀면 소진되기만 하는 건 아니고 분명히 저도 얻어 가는 게 있더라고요." data-en="What I&#x27;ve always envied about you is that you&#x27;re so versatile and have so many skills you can help others with. Carpentry, film art direction, and you drive well, too. I really can&#x27;t make a single thing with my hands. The most I can help with is connecting people, offering space or time, or adding a few thoughts on planning. But when I share the abilities I have, it doesn&#x27;t only drain me. I definitely gain something from it, too.">저는 주원 씨를 항상 부러워했던 지점이, 되게 다재다능하고 남한테 도움을 줄 수 있는 기술들이 많잖아요. 목공도 그렇고 영화 미술도 그렇고 운전도 잘하고. 저는 손을 써서 만드는 거를 진짜 하나도 못하고, 그나마 도울 수 있는 부분이라고 하면 사람들을 연결하거나, 공간이나 시간을 제공한다거나, 기획적인 생각을 좀 보태는 정도인 것 같은데. 그렇게 제가 가진 능력을 베풀면 소진되기만 하는 건 아니고 분명히 저도 얻어 가는 게 있더라고요.</p>
+    </li>
+    <li>
+      <p class="iv-q" data-ko="메스매스 뮤지엄 건립에 참여한 소감" data-en="Your thoughts on taking part in building Messmass Museum">메스매스 뮤지엄 건립에 참여한 소감</p>
+      <p class="iv-a" data-ko="정말 즐거운 작업이었습니다. 특히 안에 흡연실도 구비가 되어 있었기 때문에 목수에게는 아주 최고의 환경이었고요. 같이 도움 주셨던 안철 씨&lt;small&gt;MessMass&lt;/small&gt;도 각도 절단기를 중간에 구매해 주시고, 기타 다른 장비들도 다 빌려주시고, 직접적으로 세우는 데 도움을 주셨고요. 기획자분도 도움 없이는 하지 못했다고 말씀을 하시겠지만, 저도 정말 도움 없이는 그걸 세우지 못했을 거라는 생각이고, 특히 후반부 작업은 제가 거의 안 했어요. 정아 씨랑 지니 씨도 참여를 했을 텐데, 페인트 칠(&lt;a href=&quot;#leecr&quot;&gt;이채린&lt;/a&gt;)하고 그런 거. 저도 아주 감사한 그런 작업이었습니다." data-en="It was a truly enjoyable job. There was even a smoking room inside, so for a carpenter it was the very best environment. An-cheol&lt;small&gt;MessMass&lt;/small&gt;, who helped alongside me, bought a miter saw partway through, lent us all sorts of other equipment, and helped directly with putting things up. The person who planned it would say it couldn&#x27;t have been done without help, but I also really think I couldn&#x27;t have built it without help, and I did almost none of the later work in particular. Jung A and Jini would have taken part as well, with the painting (&lt;a href=&quot;#leecr&quot;&gt;Lee Chae-rin&lt;/a&gt;) and so on. It was a job I&#x27;m very grateful for, too.">정말 즐거운 작업이었습니다. 특히 안에 흡연실도 구비가 되어 있었기 때문에 목수에게는 아주 최고의 환경이었고요. 같이 도움 주셨던 안철 씨<small>MessMass</small>도 각도 절단기를 중간에 구매해 주시고, 기타 다른 장비들도 다 빌려주시고, 직접적으로 세우는 데 도움을 주셨고요. 기획자분도 도움 없이는 하지 못했다고 말씀을 하시겠지만, 저도 정말 도움 없이는 그걸 세우지 못했을 거라는 생각이고, 특히 후반부 작업은 제가 거의 안 했어요. 정아 씨랑 지니 씨도 참여를 했을 텐데, 페인트 칠(<a href="#leecr">이채린</a>)하고 그런 거. 저도 아주 감사한 그런 작업이었습니다.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="신생 공간의 공간적 제약을 생각하면 아무리 목공 고수가 와도 마감을 못하는 지점들이 있잖아요. 흡연 구역도 그렇고, 화장실도 일부러 페인트 통이나 이런 잡동사니를 다 남겨 두고 그랬었는데, 능력적인 제약을 기획으로 우겨서 연출로 취급하는 것 같아서 저는 작업하면서 되게 재미있었던 것 같아요. 아파트 인테리어 시공이 아니라 작업적인 거니까 가능한 거고, 그런 부분에서는 전시장의 목공도 일종의 예술적인 작업이라고 느껴지는 부분들이 분명히 있거든요." data-en="Given the spatial limits of a new independent space, there are spots that even a master carpenter couldn&#x27;t finish properly. The smoking area was like that, and in the bathroom, too, we deliberately left the paint cans and all the clutter. It felt like insisting, through the planning, that a limit in our abilities was a directorial choice, and I found that really fun as I worked. It&#x27;s possible because it&#x27;s an artwork and not an apartment interior job, and in those moments I definitely feel that carpentry in an exhibition space is a kind of artistic work as well.">신생 공간의 공간적 제약을 생각하면 아무리 목공 고수가 와도 마감을 못하는 지점들이 있잖아요. 흡연 구역도 그렇고, 화장실도 일부러 페인트 통이나 이런 잡동사니를 다 남겨 두고 그랬었는데, 능력적인 제약을 기획으로 우겨서 연출로 취급하는 것 같아서 저는 작업하면서 되게 재미있었던 것 같아요. 아파트 인테리어 시공이 아니라 작업적인 거니까 가능한 거고, 그런 부분에서는 전시장의 목공도 일종의 예술적인 작업이라고 느껴지는 부분들이 분명히 있거든요.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="rv-body" id="leecr">
+  <div class="iv-who">
+    <h2 data-ko="이채린" data-en="Lee Chae-rin">이채린</h2>
+    <dl>
+      <dt data-ko="실제 직업" data-en="Occupation">실제 직업</dt><dd data-ko="감독" data-en="Director">감독</dd>
+      <dt data-ko="메스매스 뮤지엄에서의 역할" data-en="Role at Messmass Museum">메스매스 뮤지엄에서의 역할</dt><dd data-ko="페인터(화이트큐브를 위한 페인트칠을 함)" data-en="Painter (painted the walls for the white cube)">페인터(화이트큐브를 위한 페인트칠을 함)</dd>
+    </dl>
+  </div>
+  <ol class="iv-list">
+    <li>
+      <p class="iv-q" data-ko="페인트를 칠해서 페인터로 소개됐지만 실제 직업은 무엇인지." data-en="You were introduced as a painter because you painted the walls, but what is your actual job?">페인트를 칠해서 페인터로 소개됐지만 실제 직업은 무엇인지.</p>
+      <p class="iv-a" data-ko="페인팅 일을 하러 갔을 때는 그냥 백수였죠. 그래서 아르바이트도 하고 공부도 하고 이것저것 했던 프리랜서였습니다. 직업이랄 게 딱히 없었는데 이번 연도 초에 페인트 일도 하고 그랬네요. 돌이켜 보니 그렇습니다. 지금은 인턴이긴 하지만 문화예술 기획 쪽에서 일을 하고 있습니다." data-en="When I went to do the painting, I was simply out of work. So I was a freelancer, doing part-time jobs, studying, a bit of this and that. I didn’t really have anything you could call an occupation, and then at the start of this year I did some painting work too. Looking back, that’s how it was. Now I’m working in arts and culture planning, though as an intern.">페인팅 일을 하러 갔을 때는 그냥 백수였죠. 그래서 아르바이트도 하고 공부도 하고 이것저것 했던 프리랜서였습니다. 직업이랄 게 딱히 없었는데 이번 연도 초에 페인트 일도 하고 그랬네요. 돌이켜 보니 그렇습니다. 지금은 인턴이긴 하지만 문화예술 기획 쪽에서 일을 하고 있습니다.</p>
+    </li>
+    <li>
+      <p class="iv-q" data-ko="뮤지엄/미술관/화이트큐브에 대해 어떻게 생각하는지." data-en="What do you think of museums, art museums and the white cube?">뮤지엄/미술관/화이트큐브에 대해 어떻게 생각하는지.</p>
+      <p class="iv-a" data-ko="좀 복합적인 것 같긴 해요. 꼴 보기 싫을 때가 거의 대다수를 차지하고요. 저 흰 벽을 칠하는 데 얼마나 노동이 들어갔으며, 유지하는 데는 또 얼마나 들어갈까. 그런 것부터 시작해서 너무 고상한 척한다는 생각도 들고요. 근데 어쩔 때는 화이트 큐브에 들어갔을 때 되게 편한 느낌을 받기도 해서, 양가적인 감정을 갖게 되는 것 같습니다." data-en="I think it’s kind of complicated. The vast majority of the time I can’t stand the sight of it. How much labor went into painting that white wall, and how much more goes into maintaining it? It starts from there, and I also think it puts on such refined airs. But then sometimes, when I walk into a white cube, it feels really comfortable, so I think I end up with ambivalent feelings.">좀 복합적인 것 같긴 해요. 꼴 보기 싫을 때가 거의 대다수를 차지하고요. 저 흰 벽을 칠하는 데 얼마나 노동이 들어갔으며, 유지하는 데는 또 얼마나 들어갈까. 그런 것부터 시작해서 너무 고상한 척한다는 생각도 들고요. 근데 어쩔 때는 화이트 큐브에 들어갔을 때 되게 편한 느낌을 받기도 해서, 양가적인 감정을 갖게 되는 것 같습니다.</p>
+      <p class="iv-a" data-ko="예전에 갤러리 175에서 지킴이 겸 인턴을 한 적이 있는데요. 지금은 케이아트 스페이스로 바뀌었어요. 사무실에서 고개를 딱 들어서 보면 진짜 흰 벽이 딱 보여요. 전시가 있을 때는 거기가 채워져 있는데, 전시가 없을 때는 텅 비어 있거든요. 저는 거기를 보는 걸 되게 좋아했어요. 멍 때리다 보면 마치 흰 벽 너머에서 들려오는 것처럼 차 경적 소리라든가 사람들 소리도 가끔 들어오거든요. 그걸 들으면서 저 너머에는 또 재밌는 세상이 있구나, 그런 생각을 했던 적이 있어요. 명상적인 측면에서는 되게 좋았던 것 같아요. 출퇴근을 하면서 아무것도 없는 공간으로 들어가는 느낌이 되게 이상하다고 해야 되나요. 그런 경험이 있고요." data-en="I once worked as a gallery attendant and intern at Gallery 175. It has since become K-Art Space. When I looked up from the office, there was this really white wall right in front of me. During an exhibition it’s filled, but when there’s no exhibition it’s completely empty. I really liked looking at it. When I zoned out, I’d sometimes hear car horns or people’s voices, as if they were coming from beyond the white wall. Listening to that, I used to think, there’s another fun world over there. On the meditative side, I think it was really good. Commuting, and walking into a space with nothing in it, felt, how should I say, really strange. I’ve had that kind of experience.">예전에 갤러리 175에서 지킴이 겸 인턴을 한 적이 있는데요. 지금은 케이아트 스페이스로 바뀌었어요. 사무실에서 고개를 딱 들어서 보면 진짜 흰 벽이 딱 보여요. 전시가 있을 때는 거기가 채워져 있는데, 전시가 없을 때는 텅 비어 있거든요. 저는 거기를 보는 걸 되게 좋아했어요. 멍 때리다 보면 마치 흰 벽 너머에서 들려오는 것처럼 차 경적 소리라든가 사람들 소리도 가끔 들어오거든요. 그걸 들으면서 저 너머에는 또 재밌는 세상이 있구나, 그런 생각을 했던 적이 있어요. 명상적인 측면에서는 되게 좋았던 것 같아요. 출퇴근을 하면서 아무것도 없는 공간으로 들어가는 느낌이 되게 이상하다고 해야 되나요. 그런 경험이 있고요.</p>
+      <p class="iv-a" data-ko="화이트 큐브를 유지하는 게 정말 힘든 일인 건 너무나도 자명해요. 저도 졸업 전시를 할 때 가벽을 세워 봤는데 되게 고난이었죠. 그 방을 저 포함해서 세 명이 썼는데, 흰색을 만들려고 2주일 정도 잡고 만나서 칠하고, 아니면 각각 칠하고, 계속 그랬던 것 같아요. 지금은 좀 미화되긴 했지만 그때는 진짜 힘들었어요. 심지어 페인트를 칠하면 칠할수록 더 지저분해지는 거예요. 전문적인 지식이 있는 전문 페인터는 아니니까요." data-en="It’s only too obvious that maintaining a white cube is really hard work. I put up temporary walls for my graduation show too, and it was quite an ordeal. Three of us, including me, shared the room, and to get it white we set aside about two weeks, meeting up to paint, or painting separately, on and on. I’ve romanticized it a little by now, but at the time it was really hard. On top of that, the more we painted, the messier it got. We weren’t professional painters with specialist knowledge, after all.">화이트 큐브를 유지하는 게 정말 힘든 일인 건 너무나도 자명해요. 저도 졸업 전시를 할 때 가벽을 세워 봤는데 되게 고난이었죠. 그 방을 저 포함해서 세 명이 썼는데, 흰색을 만들려고 2주일 정도 잡고 만나서 칠하고, 아니면 각각 칠하고, 계속 그랬던 것 같아요. 지금은 좀 미화되긴 했지만 그때는 진짜 힘들었어요. 심지어 페인트를 칠하면 칠할수록 더 지저분해지는 거예요. 전문적인 지식이 있는 전문 페인터는 아니니까요.</p>
+      <p class="iv-a" data-ko="멀리서 사람이 봤을 때 좀 괜찮아 보일 수 있는 정도로 잡고서 화이트를 만들려고 했는데, 막상 칠하는 사람 입장에서는 제대로 안 칠해진 부분이 있으면 너무 마음이 안 좋아지고, 저거를 제대로 하고 싶고, 그런 마음이 너무 생기더라고요. 그런 마음과 타협해야 되는 걸 칠하면서 많이 느꼈던 것 같아요. 그 이후로는 미술관을 볼 때마다 “저거 잘 칠했네” 이러면서 볼 때도 있고, 저기에 얼마나 노동력이 들어갔을까 이렇게 보게 되는 지점도 생겼어요." data-en="We tried to make the white good enough that it would look fine to someone from a distance, but for the person doing the painting, any spot that isn’t properly painted really bothers you, and you want to do it right. That feeling gets so strong. I think I felt a lot, while painting, that I had to compromise with it. Since then, whenever I look at a museum, sometimes I go, “That’s well painted,” and I’ve also come to look and wonder how much labor went into it.">멀리서 사람이 봤을 때 좀 괜찮아 보일 수 있는 정도로 잡고서 화이트를 만들려고 했는데, 막상 칠하는 사람 입장에서는 제대로 안 칠해진 부분이 있으면 너무 마음이 안 좋아지고, 저거를 제대로 하고 싶고, 그런 마음이 너무 생기더라고요. 그런 마음과 타협해야 되는 걸 칠하면서 많이 느꼈던 것 같아요. 그 이후로는 미술관을 볼 때마다 “저거 잘 칠했네” 이러면서 볼 때도 있고, 저기에 얼마나 노동력이 들어갔을까 이렇게 보게 되는 지점도 생겼어요.</p>
+    </li>
+    <li>
+      <p class="iv-q" data-ko="그때 페인트질에 스트레스 받아서 했던 작업에 대해 조금 소개해 주실 수 있나요?" data-en="Could you tell us a little about the work you made back then, out of the stress of painting?">그때 페인트질에 스트레스 받아서 했던 작업에 대해 조금 소개해 주실 수 있나요?</p>
+      <p class="iv-a" data-ko="네, 당연하죠. 1분 30초짜리 작업인데, 무빙 이미지 수업을 들을 때 과제로 냈던 거예요." data-en="Yes, of course. It’s a work of a minute and a half that I submitted as an assignment for a moving image class.">네, 당연하죠. 1분 30초짜리 작업인데, 무빙 이미지 수업을 들을 때 과제로 냈던 거예요.</p>
+      <div class="iv-video"><iframe src="https://www.youtube-nocookie.com/embed/UFEWWKGBjlQ" title="이채린의 영상 작업" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="되게 트렌디하게, 엄청 옛날에 이미 백룸을 작업에 도입을 하셨군요." data-en="That’s really on trend. You’d already brought the Backrooms into your work ages ago.">되게 트렌디하게, 엄청 옛날에 이미 백룸을 작업에 도입을 하셨군요.</p>
+      <p class="iv-sp" data-ko="이채린" data-en="Lee Chae-rin">이채린</p>
+      <p class="iv-a" data-ko="24년도, 그때부터 백룸이 엄청 붐업이었잖아요. 그때 그걸 많이 봤어서 그 본 거를 바로 작업에 썼던 것 같아요. 블렌더 튜토리얼을 보면서 따라 하면서 공간을 만들었고요." data-en="In 2024, the Backrooms were hugely popular from around then. I’d been watching a lot of it, so I think I just put what I’d seen straight into the work. I built the space by following Blender tutorials.">24년도, 그때부터 백룸이 엄청 붐업이었잖아요. 그때 그걸 많이 봤어서 그 본 거를 바로 작업에 썼던 것 같아요. 블렌더 튜토리얼을 보면서 따라 하면서 공간을 만들었고요.</p>
+      <p class="iv-a" data-ko="작업을 걸기 위해서 흰 벽에 못질을 하기도 하고, 여러 가지를 가하잖아요. 그 벽을 다시 흰색으로 만들기 위해서는 복구해야 되고, 그게 되게 중요한 작업이잖아요. 근데 칠할 때 너무 힘드니까 갑자기 그런 생각이 들었어요. 내가 이걸 복구해도, 언젠가 또 전시를 할 때 이런 흰 벽을 또 만들고, 거기를 또 상처 내서 뭔가를 해 놓고, 그걸 또 복구하고. 이거의 계속 연속이라는 걸 그때 크게 느꼈어요. 마치 터미널처럼, 반복되는 이 공간에 들어오는 것 같은 느낌을 받았어요." data-en="To hang work, you hammer nails into a white wall and do all sorts of things to it. To make that wall white again you have to restore it, and that’s really important work. But painting was so hard that a thought suddenly came to me. Even if I restore this, someday when I have another exhibition I’ll make another white wall like this, wound it again to put something there, and restore it again. That’s when I really felt that this is one endless continuation. It felt like entering this space that repeats, like a terminal.">작업을 걸기 위해서 흰 벽에 못질을 하기도 하고, 여러 가지를 가하잖아요. 그 벽을 다시 흰색으로 만들기 위해서는 복구해야 되고, 그게 되게 중요한 작업이잖아요. 근데 칠할 때 너무 힘드니까 갑자기 그런 생각이 들었어요. 내가 이걸 복구해도, 언젠가 또 전시를 할 때 이런 흰 벽을 또 만들고, 거기를 또 상처 내서 뭔가를 해 놓고, 그걸 또 복구하고. 이거의 계속 연속이라는 걸 그때 크게 느꼈어요. 마치 터미널처럼, 반복되는 이 공간에 들어오는 것 같은 느낌을 받았어요.</p>
+      <p class="iv-a" data-ko="내가 작업을 계속한다면 이런 허무함과, 전시를 준비하면서 받는 많은 스트레스를 마주해야 되는구나, 여기를 계속 돌아올 수밖에 없구나. 이런 생각을 하면서 갑자기 그 작업을 했어요. 한 3일 걸렸나, 정말 짧게요. 스트레스를 해소하는 작업이었는데, 진정성에 관련해서도 생각이 많이 들어서 그런 키워드와 엮어서 했습니다. 그래서 흰 벽이 좀 강한 동력이 되었던 것 같아요. 흰 벽은 항상 압박을 주는 느낌이 있어요. 캔버스 앞에 딱 앉았을 때의 긴장감처럼요." data-en="If I keep making work, I’ll have to face this emptiness, and all the stress that comes with preparing an exhibition. I have no choice but to keep coming back here. Thinking that, I suddenly made the work. It took maybe three days, really short. It was a work to relieve the stress, but I was also thinking a lot about sincerity, so I tied it to keywords like that. So I think the white wall became quite a strong driving force. A white wall always feels like it’s putting pressure on me. Like the tension when you sit down in front of a canvas.">내가 작업을 계속한다면 이런 허무함과, 전시를 준비하면서 받는 많은 스트레스를 마주해야 되는구나, 여기를 계속 돌아올 수밖에 없구나. 이런 생각을 하면서 갑자기 그 작업을 했어요. 한 3일 걸렸나, 정말 짧게요. 스트레스를 해소하는 작업이었는데, 진정성에 관련해서도 생각이 많이 들어서 그런 키워드와 엮어서 했습니다. 그래서 흰 벽이 좀 강한 동력이 되었던 것 같아요. 흰 벽은 항상 압박을 주는 느낌이 있어요. 캔버스 앞에 딱 앉았을 때의 긴장감처럼요.</p>
+    </li>
+    <li>
+      <p class="iv-q" data-ko="백룸, 한국말로 백룸&lt;small&gt;白 + room&lt;/small&gt;이 화이트 큐브 아닌가요?" data-en="Backroom: in Korean, isn’t a “baek-room”&lt;small&gt;白 (baek, white) + room&lt;/small&gt;, a white room, a white cube?">백룸, 한국말로 백룸<small>白 + room</small>이 화이트 큐브 아닌가요?</p>
+      <p class="iv-sp" data-ko="이채린" data-en="Lee Chae-rin">이채린</p>
+      <p class="iv-a" data-ko="정말로, 정말로." data-en="Really, really.">정말로, 정말로.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="그리고 터미널을 얘기한 것도, 메스매스 뮤지엄에서 사운드를 잘 들어 보면 어떤 기차역 플랫폼을 얘기하는데, 다들 느끼는 건 비슷하구나. 내가 관객으로서든 작가로서든 종사자로서든." data-en="And your mention of a terminal, too. If you listen closely to the sound at Messmass Museum, it talks about a train station platform, and I thought, everyone feels something similar. Whether I’m there as a viewer, as an artist or as someone who works in the field.">그리고 터미널을 얘기한 것도, 메스매스 뮤지엄에서 사운드를 잘 들어 보면 어떤 기차역 플랫폼을 얘기하는데, 다들 느끼는 건 비슷하구나. 내가 관객으로서든 작가로서든 종사자로서든.</p>
+      <p class="iv-sp" data-ko="이채린" data-en="Lee Chae-rin">이채린</p>
+      <p class="iv-a" data-ko="비슷할 거라고 생각해요. 흰색은 철학적으로 볼 수 있는 지점도 있겠죠. 정말 아무것도 없는 공간일 수도 있는데, 완전 차 있는 공간일 수도 있고. 흰색 자체가 정신병리학적인, 약간 사이코패스의 색이잖아요." data-en="I think it would be similar. White can be looked at philosophically, too. It could be a space with truly nothing in it, or it could be a space that is completely full. White itself is psychopathological, kind of the color of a psychopath, isn’t it?">비슷할 거라고 생각해요. 흰색은 철학적으로 볼 수 있는 지점도 있겠죠. 정말 아무것도 없는 공간일 수도 있는데, 완전 차 있는 공간일 수도 있고. 흰색 자체가 정신병리학적인, 약간 사이코패스의 색이잖아요.</p>
+      <p class="iv-a" data-ko="〈아메리칸 사이코〉 보셨나요? 그 영화를 보면 왠지 모르게 화이트 큐브가 생각나요. 화이트 큐브가 나오진 않는데, 주인공이 가지는 태도와 정서가 화이트 큐브의 어떤 예민함과 강박적인 걸 떠올리게 하거든요. 머리 관리, 스킨케어 엄청 하고, 정장 딱 갖춰 입고 금융계 일을 하는, 자기 관리하는 멋있는 30대 남성으로 나오는데 결국 나중에는 미쳐요. 그가 가지는 메인 컬러가 흰색이긴 해요. 그래서 화이트 큐브 하면 그 영화가 떠오르기도 합니다." data-en="Have you seen American Psycho? For some reason that film makes me think of the white cube. No white cube appears in it, but the main character’s attitude and emotional state remind me of a certain sensitivity and compulsiveness in the white cube. He takes enormous care of his hair and skin, dresses in a sharp suit and works in finance. He’s presented as a cool, well-groomed man in his thirties, but in the end he goes mad. His main color is white. So when I think of the white cube, that film comes to mind.">〈아메리칸 사이코〉 보셨나요? 그 영화를 보면 왠지 모르게 화이트 큐브가 생각나요. 화이트 큐브가 나오진 않는데, 주인공이 가지는 태도와 정서가 화이트 큐브의 어떤 예민함과 강박적인 걸 떠올리게 하거든요. 머리 관리, 스킨케어 엄청 하고, 정장 딱 갖춰 입고 금융계 일을 하는, 자기 관리하는 멋있는 30대 남성으로 나오는데 결국 나중에는 미쳐요. 그가 가지는 메인 컬러가 흰색이긴 해요. 그래서 화이트 큐브 하면 그 영화가 떠오르기도 합니다.</p>
+    </li>
+    <li>
+      <p class="iv-q" data-ko="무엇이 화이트 큐브를 완성하는가?" data-en="What completes a white cube?">무엇이 화이트 큐브를 완성하는가?</p>
+      <p class="iv-a" data-ko="아무래도 노동이라고 생각해요. 저는 그렇게 볼 수밖에 없는 것 같아요. 메스매스 때도 그렇고 졸업 전시 때도 그렇고, 나무 합판의 내추럴한 색을 가리기 위해서 정말 들였던 시간과 일을 해야 되는 상황들을 마주하다 보니까, 노동 없이는 안 되는구나, 이거를 너무 잘 알게 됐어요. 그래서 화이트 큐브를 만든 사람이 있다, 이걸 생각하게 되는 것 같아요." data-en="I’d say labor, after all. I don’t think I can see it any other way. With Messmass, and with my graduation show, facing the time I really put in to cover the natural color of the plywood, and the situations where I had to work, I came to know only too well that it can’t be done without labor. So I find myself thinking, there is a person who made this white cube.">아무래도 노동이라고 생각해요. 저는 그렇게 볼 수밖에 없는 것 같아요. 메스매스 때도 그렇고 졸업 전시 때도 그렇고, 나무 합판의 내추럴한 색을 가리기 위해서 정말 들였던 시간과 일을 해야 되는 상황들을 마주하다 보니까, 노동 없이는 안 되는구나, 이거를 너무 잘 알게 됐어요. 그래서 화이트 큐브를 만든 사람이 있다, 이걸 생각하게 되는 것 같아요.</p>
+      <p class="iv-a" data-ko="근데 정말 불특정한 누군가일 텐데, 그 사람 자체에 대해서는 이상하게 궁금해지지 않는데요. 그래서 사실 이렇게 인터뷰를 하지만 내가 인터뷰를 할 만한 사람인가 하는 생각이 들어요. 칠하는 건 물론 힘든 일이지만, 이게 조명돼야 될 정도의 어떤 건 아닌 것 같기도 하고, 모르겠어요. 티가 나면 안 되는 게 맞는 느낌이긴 해요. 그래서 이렇게 인터뷰까지 한다고 했을 때 정아 작업이 신기했어요. 노동이 있고 사람이 있는데, 사람이 화이트 큐브를 완성하긴 한다." data-en="But it would be some unspecified person, and strangely I don’t get curious about that person themselves. So even as I do this interview, I wonder whether I’m someone who ought to be interviewed. Painting is hard work, of course, but maybe it isn’t something that needs a spotlight. I don’t know. It does feel right that it shouldn’t show. That’s why Jung A’s work struck me as unusual when I heard there would even be an interview. There is labor and there are people, and it is people who complete the white cube.">근데 정말 불특정한 누군가일 텐데, 그 사람 자체에 대해서는 이상하게 궁금해지지 않는데요. 그래서 사실 이렇게 인터뷰를 하지만 내가 인터뷰를 할 만한 사람인가 하는 생각이 들어요. 칠하는 건 물론 힘든 일이지만, 이게 조명돼야 될 정도의 어떤 건 아닌 것 같기도 하고, 모르겠어요. 티가 나면 안 되는 게 맞는 느낌이긴 해요. 그래서 이렇게 인터뷰까지 한다고 했을 때 정아 작업이 신기했어요. 노동이 있고 사람이 있는데, 사람이 화이트 큐브를 완성하긴 한다.</p>
+    </li>
+    <li>
+      <p class="iv-q" data-ko="화이트 큐브의 화이트란?" data-en="What is the white in the white cube?">화이트 큐브의 화이트란?</p>
+      <p class="iv-a" data-ko="흰색이 정신적인 뭔가를 자극하긴 해요. 명상하게 되기도 하고, 아니면 그냥 짜증 날 때도 있고, 거기를 막 더럽히고 싶을 때도 있고. 놀이공원만 가도 흰 벽에 막 낙서가 빼곡히 있잖아요. 그런 여러 욕구를 들게 하는 것 같긴 해요. 깨끗한 것처럼 보이지만 뭔가 더럽히고 싶은 욕심을 만들게 하는 화이트인 것 같아요. 그래서 미술관들은 거기를 가만히 놔두지 않고 자꾸 작업을 채워 넣으려고 하는 게 아닌가. 그리고 흰색이 작업 자체를 방해하지 않으니까요. 물론 화이트 큐브여서 방해되는 작업도 있죠. 근데 보편적으로 사람들이 흰색은 어떠한 성향이 없고 탈피되어 있고 탈색되어 있는, 그런 색으로 생각하는 경향이 있는 것 같네요." data-en="White does stimulate something mental. Sometimes it makes you meditative, sometimes it’s just irritating, and sometimes you want to dirty it. Even at an amusement park, white walls are packed with graffiti. I think it does bring out all those urges. It looks clean, but I think it’s a white that makes you want to dirty it. So maybe that’s why museums can’t leave it alone and keep trying to fill it with work. And white doesn’t get in the way of the work itself. Of course, there are also works that suffer because it’s a white cube. But in general, people seem to think of white as a color with no particular disposition, one that has shed everything and been bleached out.">흰색이 정신적인 뭔가를 자극하긴 해요. 명상하게 되기도 하고, 아니면 그냥 짜증 날 때도 있고, 거기를 막 더럽히고 싶을 때도 있고. 놀이공원만 가도 흰 벽에 막 낙서가 빼곡히 있잖아요. 그런 여러 욕구를 들게 하는 것 같긴 해요. 깨끗한 것처럼 보이지만 뭔가 더럽히고 싶은 욕심을 만들게 하는 화이트인 것 같아요. 그래서 미술관들은 거기를 가만히 놔두지 않고 자꾸 작업을 채워 넣으려고 하는 게 아닌가. 그리고 흰색이 작업 자체를 방해하지 않으니까요. 물론 화이트 큐브여서 방해되는 작업도 있죠. 근데 보편적으로 사람들이 흰색은 어떠한 성향이 없고 탈피되어 있고 탈색되어 있는, 그런 색으로 생각하는 경향이 있는 것 같네요.</p>
+    </li>
+    <li>
+      <p class="iv-q" data-ko="협업에 대한 생각" data-en="Your thoughts on collaboration">협업에 대한 생각</p>
+      <p class="iv-a" data-ko="저는 협업이라 생각을 못 했어요. 페인트를 칠하는 일이 협업이 될 수 있을 거라고는요." data-en="I hadn’t thought of it as collaboration. That painting walls could be a collaboration.">저는 협업이라 생각을 못 했어요. 페인트를 칠하는 일이 협업이 될 수 있을 거라고는요.</p>
+      <p class="iv-a" data-ko="영화과를 보면 기브 앤 테이크가 있잖아요. 근데 저는 미술 작업에서는 그러고 싶지 않았던 것 같아요. 하지만 미술 작업에서도 그런 게 분명히 존재하는 걸 봤고, 그래야 될 것 같은 느낌을 항상 받긴 한단 말이죠. 저는 미술 수업을 들으면서 조력자라는 키워드가 되게 좋았어요. 조력자라는 말은 같이 하는 느낌이 좀 더 강했고, 내가 할 수 있는 거에 대한 도움을 준다에 가까워서, 그런 거를 항상 지향하려고 했던 것 같아요." data-en="If you look at film departments, there’s give and take. But I don’t think I wanted to be like that in art. Still, I’ve seen that it clearly exists in art too, and I always do get the feeling that I should be that way. In art classes, I really liked the keyword “helper.” The word helper had a stronger sense of doing something together, and was closer to giving help with what I’m able to do, so I think that’s what I always tried to aim for.">영화과를 보면 기브 앤 테이크가 있잖아요. 근데 저는 미술 작업에서는 그러고 싶지 않았던 것 같아요. 하지만 미술 작업에서도 그런 게 분명히 존재하는 걸 봤고, 그래야 될 것 같은 느낌을 항상 받긴 한단 말이죠. 저는 미술 수업을 들으면서 조력자라는 키워드가 되게 좋았어요. 조력자라는 말은 같이 하는 느낌이 좀 더 강했고, 내가 할 수 있는 거에 대한 도움을 준다에 가까워서, 그런 거를 항상 지향하려고 했던 것 같아요.</p>
+      <p class="iv-a" data-ko="정아가 작업한다고 했을 때 좀 많이 힘들어 보였고, 잘 돼 가고 있지 않은 부분도 있다고 느꼈거든요. 정아는 계획대로 돼 가고 있는데 제가 그냥 그렇게 생각한 걸 수도 있어요. 그러면 내가 가서 할 수 있는 거라도 하면 되겠다, 이런 생각을 했고, 정아가 페인트칠을 하면 된다고 해서, 페인트칠이라면 나도 옛날에 해 본 적 있으니까 도와줄 수 있겠다, 이렇게 된 거죠. 가서 메가커피 헛개수, 아메리카노도 얻어먹고 짜장면도 얻어먹고. 좋았습니다." data-en="When Jung A was making the work, she looked like she was having quite a hard time, and I felt that some parts weren’t going well. It may be that everything was going to plan and I just thought so. So I thought, I could at least go and do whatever I can. Jung A said I could paint, and since I’d painted before, I figured I could help with that. That’s how it happened. I went and got treated to a Mega Coffee hovenia drink and an americano, and jajangmyeon too. It was good.">정아가 작업한다고 했을 때 좀 많이 힘들어 보였고, 잘 돼 가고 있지 않은 부분도 있다고 느꼈거든요. 정아는 계획대로 돼 가고 있는데 제가 그냥 그렇게 생각한 걸 수도 있어요. 그러면 내가 가서 할 수 있는 거라도 하면 되겠다, 이런 생각을 했고, 정아가 페인트칠을 하면 된다고 해서, 페인트칠이라면 나도 옛날에 해 본 적 있으니까 도와줄 수 있겠다, 이렇게 된 거죠. 가서 메가커피 헛개수, 아메리카노도 얻어먹고 짜장면도 얻어먹고. 좋았습니다.</p>
+    </li>
+    <li>
+      <p class="iv-q" data-ko="그래도 페이가 없었잖아요." data-en="Still, you weren’t paid.">그래도 페이가 없었잖아요.</p>
+      <p class="iv-a" data-ko="정아가 지원금을 받는다면, 그러니까 외부한테서 돈을 받으면 그렇게 운영을 해야 되잖아요. 그렇게 되면 받을 수 있죠. 근데 그게 아니고, 미술에서까지 돈 따지고 이렇게 할 이유가 있나 싶긴 해요. 저는 서로의 만족으로 하는 건데, 거기까지 따지면 너무 정이 없지 않나. 개인의 스케줄과 체력 정도만 고려가 된다면 도와주는 거는 당연히 자유롭게 할 수 있죠." data-en="If Jung A were getting a grant, I mean, if you receive money from outside, you have to run things that way. In that case I could be paid. But that’s not what this was, and I wonder whether there’s any reason to count money like that even in art. I do it for our mutual satisfaction, and counting even that seems too heartless. As long as each person’s schedule and stamina are taken into account, of course people can freely help out.">정아가 지원금을 받는다면, 그러니까 외부한테서 돈을 받으면 그렇게 운영을 해야 되잖아요. 그렇게 되면 받을 수 있죠. 근데 그게 아니고, 미술에서까지 돈 따지고 이렇게 할 이유가 있나 싶긴 해요. 저는 서로의 만족으로 하는 건데, 거기까지 따지면 너무 정이 없지 않나. 개인의 스케줄과 체력 정도만 고려가 된다면 도와주는 거는 당연히 자유롭게 할 수 있죠.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="정말 감동입니다. 이렇게 많은 사람들이 도와줬기 때문에 이 작업이 나왔다는 거를 대대적으로 명시하고 싶은 마음에, 협업자라는 타이틀로 소개하는 코너를 도록에 만들었지만, 말을 들어 보니 협업보다는 조력자가 그 은혜를 좀 더 잘 표현할 수 있는 단어였던 것 같아요. 조력자, 너무 좋은 것 같네요." data-en="I’m really moved. I wanted to state loud and clear that this work came about because so many people helped, so I made a section in the catalogue introducing them under the title of collaborators. But listening to you, I think “helper” was a word that could express that kindness better than “collaboration.” Helper. I really like it.">정말 감동입니다. 이렇게 많은 사람들이 도와줬기 때문에 이 작업이 나왔다는 거를 대대적으로 명시하고 싶은 마음에, 협업자라는 타이틀로 소개하는 코너를 도록에 만들었지만, 말을 들어 보니 협업보다는 조력자가 그 은혜를 좀 더 잘 표현할 수 있는 단어였던 것 같아요. 조력자, 너무 좋은 것 같네요.</p>
+    </li>
+    <li>
+      <p class="iv-q" data-ko="미술관을 만들어 본 소감." data-en="Your thoughts on having made a museum.">미술관을 만들어 본 소감.</p>
+      <p class="iv-a" data-ko="너무 영광이죠. 멋졌어요. 멋들어지게 모든 이들을 속이고, 진짜 너무 좋았어요. 일단 시도가 너무, 그리고 발상도 그렇고, 그런 재밌는 작업에 참여할 수 있게 해서 너무 감사하고요. 그 앞에서 리본 자르는 거 있잖아요. 그것도 해 보고, 그 형식을 다 갖추고 했다는 것 자체도 기억에 많이 남고요. 페인트 칠하는 것밖에 없긴 했는데 도움이 되었다고 하니 너무 감사하고, 미술관을 만들었다고 얘기해 주셔서 또 감사하기도 하네요. 미술관이라는 거대한 것은 저랑 거리가 있다고 생각했는데, 갑자기 내 안에 들어온 미술관, 약간 이렇게." data-en="It’s such an honor. It was great. You fooled everyone in style, and I really loved it. First of all the attempt was so, and the idea too, and I’m so grateful to have been able to take part in such a fun work. You know the ribbon cutting out front? I got to do that too, and the very fact that it was done with all the formalities stays with me. All I did was paint, but I’m so grateful to hear that it helped, and also grateful that you say I made a museum. I thought something as huge as a museum was far removed from me, but suddenly it’s a museum that has come inside me, kind of like that.">너무 영광이죠. 멋졌어요. 멋들어지게 모든 이들을 속이고, 진짜 너무 좋았어요. 일단 시도가 너무, 그리고 발상도 그렇고, 그런 재밌는 작업에 참여할 수 있게 해서 너무 감사하고요. 그 앞에서 리본 자르는 거 있잖아요. 그것도 해 보고, 그 형식을 다 갖추고 했다는 것 자체도 기억에 많이 남고요. 페인트 칠하는 것밖에 없긴 했는데 도움이 되었다고 하니 너무 감사하고, 미술관을 만들었다고 얘기해 주셔서 또 감사하기도 하네요. 미술관이라는 거대한 것은 저랑 거리가 있다고 생각했는데, 갑자기 내 안에 들어온 미술관, 약간 이렇게.</p>
+    </li>
+    <li>
+      <p class="iv-sp" data-ko="이채린" data-en="Lee Chae-rin">이채린</p>
+      <p class="iv-q" data-ko="정아는 지금 조금 시간이 지났는데 어떻게 보이시나요?" data-en="Now that a little time has passed, how does it look to you, Jung A?">정아는 지금 조금 시간이 지났는데 어떻게 보이시나요?</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="제가 봤을 때 메스매스는 좋은 전시였죠. 이 도록을 만드는 이유 중에 하나는, 이 좋은 전시를 어떻게든 기록하면 저만 좋으려고 하는 게 아니라, 제 뒤에 이런 거를 하고 싶어 하는 사람들이 분명히 있을 텐데 그 사람들한테 조금이라도 참고 자료가 됐으면 좋겠다는 마음이거든요. 그래서 메스매스 뮤지엄을 만들기 위해 구매하고 모았던 기물들을 어떻게 수급했고 그 가격은 어땠는지, 엑셀 시트도 만들어서 첨부하고 있고요." data-en="In my view, Messmass was a good exhibition. One of the reasons I’m making this catalogue is that recording this good exhibition somehow isn’t just for my own sake. There must be people coming after me who want to do something like this, and I hope it can be at least a little useful to them as a reference. So I’ve also made a spreadsheet of how I sourced the objects I bought and gathered to make Messmass Museum, and what they cost, and I’m including it.">제가 봤을 때 메스매스는 좋은 전시였죠. 이 도록을 만드는 이유 중에 하나는, 이 좋은 전시를 어떻게든 기록하면 저만 좋으려고 하는 게 아니라, 제 뒤에 이런 거를 하고 싶어 하는 사람들이 분명히 있을 텐데 그 사람들한테 조금이라도 참고 자료가 됐으면 좋겠다는 마음이거든요. 그래서 메스매스 뮤지엄을 만들기 위해 구매하고 모았던 기물들을 어떻게 수급했고 그 가격은 어땠는지, 엑셀 시트도 만들어서 첨부하고 있고요.</p>
+      <p class="iv-sp" data-ko="이채린" data-en="Lee Chae-rin">이채린</p>
+      <p class="iv-a" data-ko="너무 좋은데요. 그런 디테일한 사항들, 미술관을 꾸리기 위한 조건들이 보여져도 흥미로울 것 같아요." data-en="I love that. I think it would be interesting to show those details, the conditions for putting a museum together.">너무 좋은데요. 그런 디테일한 사항들, 미술관을 꾸리기 위한 조건들이 보여져도 흥미로울 것 같아요.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="은색 간지 나는 소화기랑 화살표 입간판이랑 음료 보관대, 이런 잡다한 기물들을 다 리스트업해 놓고 이것만 있으면 미술관 만들 수 있다, 이렇게 해 버리면 웃길 것 같다는 거죠." data-en="The stylish silver fire extinguisher, the arrow signboard, the drink storage shelf: I’d list all these odds and ends and say, with just these you can make a museum. I think that would be funny.">은색 간지 나는 소화기랑 화살표 입간판이랑 음료 보관대, 이런 잡다한 기물들을 다 리스트업해 놓고 이것만 있으면 미술관 만들 수 있다, 이렇게 해 버리면 웃길 것 같다는 거죠.</p>
+      <p class="iv-sp" data-ko="이채린" data-en="Lee Chae-rin">이채린</p>
+      <p class="iv-a" data-ko="너무 좋고, 미술관 만들기 워크숍 이런 거 해 줘도 재밌을 것 같아요." data-en="I love it. I think a how-to-make-a-museum workshop would be fun, too.">너무 좋고, 미술관 만들기 워크숍 이런 거 해 줘도 재밌을 것 같아요.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="rv-body" id="kimhs">
+  <div class="iv-who">
+    <h2 data-ko="김현승" data-en="Kim Hyeon-seung">김현승</h2>
+    <dl>
+      <dt data-ko="실제 직업" data-en="Occupation">실제 직업</dt><dd data-ko="&lt;a href=&quot;https://www.instagram.com/hdsf_lab&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;향동과학화조형연구소장&lt;/a&gt;" data-en="&lt;a href=&quot;https://www.instagram.com/hdsf_lab&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Director, Hyangdong Institute of Science and Plastic Arts&lt;/a&gt;"><a href="https://www.instagram.com/hdsf_lab" target="_blank" rel="noopener">향동과학화조형연구소장</a></dd>
+      <dt data-ko="메스매스 뮤지엄에서의 역할" data-en="Role at Messmass Museum">메스매스 뮤지엄에서의 역할</dt><dd data-ko="메이커 · 철거" data-en="Maker · Demolition">메이커 · 철거</dd>
+    </dl>
+  </div>
+  <ol class="iv-list">
+    <li>
+      <p class="iv-q" data-ko="향동과학화조형연구소란?" data-en="What is the Hyangdong Institute of Science and Plastic Arts?">향동과학화조형연구소란?</p>
+      <p class="iv-a" data-ko="고양시 향동에 위치한 저의 작업실입니다. 그 작업실은 공구들이 좀 많습니다. 그래서 공학적인 행동을 할 수가 있습니다. 그래서 과학화, 그리고 제가 전공이 조형 예술과입니다. 거기서 뭐 만들기 많이 하고, 또 제가 과학도 많이 좋아하고 조형도 하니까 &lt;a href=&quot;https://www.instagram.com/hdsf_lab&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;향동과학화조형연구소&lt;/a&gt;라는 이름을 붙였고요. 사업자는 안 냈습니다. 두 번째 질문 가시죠." data-en="It&#x27;s my studio, located in Hyangdong, Goyang. There are quite a lot of tools in that studio, so I can do engineering-like things there. Hence &quot;science.&quot; And my major is Plastic Arts. I make a lot of things there, and since I also really like science and I do sculptural work, I named it the &lt;a href=&quot;https://www.instagram.com/hdsf_lab&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Hyangdong Institute of Science and Plastic Arts&lt;/a&gt;. I haven&#x27;t registered it as a business. Let&#x27;s go to the second question.">고양시 향동에 위치한 저의 작업실입니다. 그 작업실은 공구들이 좀 많습니다. 그래서 공학적인 행동을 할 수가 있습니다. 그래서 과학화, 그리고 제가 전공이 조형 예술과입니다. 거기서 뭐 만들기 많이 하고, 또 제가 과학도 많이 좋아하고 조형도 하니까 <a href="https://www.instagram.com/hdsf_lab" target="_blank" rel="noopener">향동과학화조형연구소</a>라는 이름을 붙였고요. 사업자는 안 냈습니다. 두 번째 질문 가시죠.</p>
+    </li>
+    <li>
+      <p class="iv-q" data-ko="화살표 오브제 제작 과정" data-en="How the arrow objects were made">화살표 오브제 제작 과정</p>
+      <p class="iv-a" data-ko="화살표 오브제의 원본 제품이 있는 사이트에 들어가서, 그 원본 제품의 길이를 복붙을 해서 노트에 설계도를 그립니다. 그다음에 제미나이한테 해당 상품 페이지를 보내고, 몇 센티미터 두께의 알루미늄 사각 파이프를 주문하면 될 것 같으냐라고 물어봐서 스펙을 받아 봅니다. 그다음에 배송이 올 때까지 기다립니다. 그다음에 잘라서 만든 다음에 용접을 묻혀서 잘 갈아내고 도색을 합니다." data-en="I go to the site that has the original product for the arrow object, copy and paste the original product&#x27;s dimensions, and draw a plan in my notebook. Then I send the product page to Gemini, ask how many centimeters thick the square aluminum pipe I order should be, and get the specs. Then I wait for the delivery to arrive. Then I cut it, put it together, lay on the welds, grind them down well and paint it.">화살표 오브제의 원본 제품이 있는 사이트에 들어가서, 그 원본 제품의 길이를 복붙을 해서 노트에 설계도를 그립니다. 그다음에 제미나이한테 해당 상품 페이지를 보내고, 몇 센티미터 두께의 알루미늄 사각 파이프를 주문하면 될 것 같으냐라고 물어봐서 스펙을 받아 봅니다. 그다음에 배송이 올 때까지 기다립니다. 그다음에 잘라서 만든 다음에 용접을 묻혀서 잘 갈아내고 도색을 합니다.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="용접은 어떤 용접을 하시나요?" data-en="What kind of welding do you do?">용접은 어떤 용접을 하시나요?</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="알루미늄 미그 용접&lt;small&gt;Metal Inert Gas, 와이어를 녹여 붙이는 아크 용접&lt;/small&gt;으로 했습니다." data-en="I did it with aluminum MIG welding&lt;small&gt;Metal Inert Gas, wire-fed arc welding&lt;/small&gt;.">알루미늄 미그 용접<small>Metal Inert Gas, 와이어를 녹여 붙이는 아크 용접</small>으로 했습니다.</p>
+      <p class="iv-sp" data-ko="지니 킴" data-en="JINI KIM">지니 킴</p>
+      <p class="iv-a" data-ko="미그용접이 뭐예요?" data-en="What&#x27;s MIG welding?">미그용접이 뭐예요?</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="미그 용접이 제가 진짜 한 달 전만 해도 미그 용접 티그 용접&lt;small&gt;Tungsten Inert Gas, 텅스텐 전극을 쓰는 아크 용접&lt;/small&gt;의 진짜 정확한 약자까지 다 설명했었는데 지금은 제가 불법 용접 강의를 안 한 지 좀 오래돼서" data-en="MIG welding. Honestly, just a month ago I could explain even the exact abbreviations of MIG welding and TIG welding&lt;small&gt;Tungsten Inert Gas, tungsten-electrode welding&lt;/small&gt;, but it&#x27;s been a while since I last gave my illegal welding class, so…">미그 용접이 제가 진짜 한 달 전만 해도 미그 용접 티그 용접<small>Tungsten Inert Gas, 텅스텐 전극을 쓰는 아크 용접</small>의 진짜 정확한 약자까지 다 설명했었는데 지금은 제가 불법 용접 강의를 안 한 지 좀 오래돼서</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="뭔가 그런 디테일적인 부분 설명을 더 해 주실 게 있을까요?" data-en="Could you explain those kinds of details a bit more?">뭔가 그런 디테일적인 부분 설명을 더 해 주실 게 있을까요?</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="버튼을 누르면 알루미늄 얇은 선이 나오는 용접기가 있습니다. 그거를 이용해서 용접을 했고요. 알루미늄 용접을 할 때는 표면을 잘 깎아내서 쓰는 게 좋습니다. 알루미늄 표면에는 산화 피막이 있거든요. 용접되는 부분은 기본적으로 산소가 섞여들어가면 안 좋습니다. 그건 철도 마찬가지인데 금속은 산소에 굉장히 취약해요. 녹스는 게 산화되는 거잖아요. 그래서 산소보다 무거운 아르곤 가스를 같이 쏘아서 일시적으로 용접부를 덮어서 산소를 차단하는 방법도 있고, 여러 가지 방법이 있는데, 그렇기 때문에 알루미늄 표면에 기본적으로 있는 산화 피막을 갈아내고 용접을 하시면 확실히 용접 품질도 좋아지고, 비드&lt;small&gt;용접한 자리에 녹은 금속이 굳어 생긴 줄&lt;/small&gt;도 예쁘게 형성이 된다, 이렇게 말씀드릴 수가 있겠습니다." data-en="There&#x27;s a welder where a thin aluminum wire comes out when you press the button. I welded using that. When you weld aluminum, it&#x27;s good to grind the surface down well first. There&#x27;s an oxide film on the surface of aluminum, you see. Basically, it&#x27;s not good if oxygen gets mixed into the part being welded. The same goes for steel; metal is extremely vulnerable to oxygen. Rusting is oxidation, after all. So there&#x27;s the method of shooting argon gas, which is heavier than oxygen, along with it to temporarily cover the weld and block out the oxygen, and there are various other methods. That&#x27;s why, if you grind off the oxide film that&#x27;s on the surface of aluminum by default before you weld, the weld quality definitely gets better and the bead&lt;small&gt;the line of solidified weld metal&lt;/small&gt; forms nicely, too. That&#x27;s what I can tell you.">버튼을 누르면 알루미늄 얇은 선이 나오는 용접기가 있습니다. 그거를 이용해서 용접을 했고요. 알루미늄 용접을 할 때는 표면을 잘 깎아내서 쓰는 게 좋습니다. 알루미늄 표면에는 산화 피막이 있거든요. 용접되는 부분은 기본적으로 산소가 섞여들어가면 안 좋습니다. 그건 철도 마찬가지인데 금속은 산소에 굉장히 취약해요. 녹스는 게 산화되는 거잖아요. 그래서 산소보다 무거운 아르곤 가스를 같이 쏘아서 일시적으로 용접부를 덮어서 산소를 차단하는 방법도 있고, 여러 가지 방법이 있는데, 그렇기 때문에 알루미늄 표면에 기본적으로 있는 산화 피막을 갈아내고 용접을 하시면 확실히 용접 품질도 좋아지고, 비드<small>용접한 자리에 녹은 금속이 굳어 생긴 줄</small>도 예쁘게 형성이 된다, 이렇게 말씀드릴 수가 있겠습니다.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="그런 답변을 원했던 거예요." data-en="That&#x27;s the kind of answer I wanted.">그런 답변을 원했던 거예요.</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="이런 것들은 유튜브를 보시면 하루 만에 배울 수 있어요." data-en="You can learn this stuff in a day if you watch YouTube.">이런 것들은 유튜브를 보시면 하루 만에 배울 수 있어요.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="근데 용접기 배송이 하루보다 더 걸리잖아요." data-en="But the welder takes longer than a day to be delivered.">근데 용접기 배송이 하루보다 더 걸리잖아요.</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="쿠팡에 주문을 하시면 바로 다음 날 옵니다. 그리고 비쌀수록 빨리 옵니다." data-en="If you order on Coupang, it comes the very next day. And the more expensive it is, the faster it comes.">쿠팡에 주문을 하시면 바로 다음 날 옵니다. 그리고 비쌀수록 빨리 옵니다.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="쿠팡 요즘 문제 많은데" data-en="Coupang has a lot of problems these days.">쿠팡 요즘 문제 많은데</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="쿠팡이요? 네 배송이 좀 늦나요? 쿠팡에 생길 수 있는 문제는 새벽 배송이라고 그랬는데 새벽에 안 오는 게 문제가 되는 거예요." data-en="Coupang? Oh, are the deliveries a bit late? They said the problem that can come up with Coupang is dawn delivery, so the problem would be it not coming at dawn.">쿠팡이요? 네 배송이 좀 늦나요? 쿠팡에 생길 수 있는 문제는 새벽 배송이라고 그랬는데 새벽에 안 오는 게 문제가 되는 거예요.</p>
+      <p class="iv-sp" data-ko="지니 킴" data-en="JINI KIM">지니 킴</p>
+      <p class="iv-a" data-ko="저 배송이 더 늦나요? 여기까지만 살리겠습니다." data-en="Are the deliveries even later? Let&#x27;s keep it only up to here.">저 배송이 더 늦나요? 여기까지만 살리겠습니다.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="네 뒤로 가면은 이거 좀 문제가" data-en="Yes, if we go any further this could be a bit of a problem.">네 뒤로 가면은 이거 좀 문제가</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="근데 저는 요즘 쿠팡과 네이버 그다음에 11번가 g마켓 4개를 다 써봤는데요. 4개의 총평. 쿠팡은 좀… 뭔가 쓰면 마음이 좀 이상함. 네이버나 이런 데서 사면 ‘한 내일쯤 배송해 드릴게요~ ’ 이런 느낌인데, 쿠팡은 주문 버튼 누르자마자 바로 다음 날 그냥 얼굴 앞에 딱 갖다주니까, 주문한 물건이 잘못 산 걸까 봐 드는 걱정이 더 큰. 아 지금 자꾸 쓸데없는 거 적고 있는 것 같은데 이거" data-en="But these days I&#x27;ve used all four: Coupang, Naver, and then 11st and Gmarket. My overall review of the four. Coupang is a bit… when I use it I feel a bit strange. If you buy from somewhere like Naver, it feels like &quot;We&#x27;ll deliver it around tomorrow~,&quot; but with Coupang, the moment you press the order button it&#x27;s right there in front of your face the next day, so the worry that I might have bought the wrong thing is bigger. Ah, I think you keep writing down useless stuff.">근데 저는 요즘 쿠팡과 네이버 그다음에 11번가 g마켓 4개를 다 써봤는데요. 4개의 총평. 쿠팡은 좀… 뭔가 쓰면 마음이 좀 이상함. 네이버나 이런 데서 사면 ‘한 내일쯤 배송해 드릴게요~ ’ 이런 느낌인데, 쿠팡은 주문 버튼 누르자마자 바로 다음 날 그냥 얼굴 앞에 딱 갖다주니까, 주문한 물건이 잘못 산 걸까 봐 드는 걱정이 더 큰. 아 지금 자꾸 쓸데없는 거 적고 있는 것 같은데 이거</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="아니요 엄청 재밌는 좋은 이야기" data-en="No, it&#x27;s a really fun, good story.">아니요 엄청 재밌는 좋은 이야기</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="이거는 제가 불법 용접 강의할 때 또 약간 연습했다고 생각하고" data-en="I&#x27;ll think of this as having practiced a bit for when I give my illegal welding class.">이거는 제가 불법 용접 강의할 때 또 약간 연습했다고 생각하고</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="불법 용접 강의에 대해서 조금 더 설명해 주실 수 있을까요?" data-en="Could you explain a little more about the illegal welding class?">불법 용접 강의에 대해서 조금 더 설명해 주실 수 있을까요?</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="합법적으로 용접을 강의하는 방법은 없습니다. 왜냐하면 용접을 강의한다고 불법이 아니기 때문에, 사실은 불법으로 용접 강의하는 방법이 없다는 말인 거죠." data-en="There is no way to teach welding legally. Because teaching welding isn&#x27;t illegal, what I&#x27;m really saying is that there&#x27;s no way to teach welding illegally.">합법적으로 용접을 강의하는 방법은 없습니다. 왜냐하면 용접을 강의한다고 불법이 아니기 때문에, 사실은 불법으로 용접 강의하는 방법이 없다는 말인 거죠.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="어려워요." data-en="This is hard.">어려워요.</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="그렇죠 이렇게나 법이. 근데 제가 모르는 걸 수도 있어요." data-en="Right, that&#x27;s how the law is. But it could be that I just don&#x27;t know.">그렇죠 이렇게나 법이. 근데 제가 모르는 걸 수도 있어요.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="그러니까 불법 용접 강의를 하셨다는 건 어쨌거나 수강생이 있었다는 거고…" data-en="So if you gave an illegal welding class, that means there were students, at any rate…">그러니까 불법 용접 강의를 하셨다는 건 어쨌거나 수강생이 있었다는 거고…</p>
+      <p class="iv-sp" data-ko="지니 킴" data-en="JINI KIM">지니 킴</p>
+      <p class="iv-a" data-ko="근데 돈을 받으면 불법일 수도?" data-en="But if you take money, it might be illegal?">근데 돈을 받으면 불법일 수도?</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="그럼 누가 돈을 받고 용접을 가르칠 수 있죠?" data-en="Then who can take money and teach welding?">그럼 누가 돈을 받고 용접을 가르칠 수 있죠?</p>
+      <p class="iv-sp" data-ko="지니 킴" data-en="JINI KIM">지니 킴</p>
+      <p class="iv-a" data-ko="돈을 받으려면 용접이 문제가 아니라 강의가 문제일걸요. 개인 과외 교습도 신고를 하고 따로 세금을 내잖아요." data-en="If you want to take money, the issue is probably the teaching, not the welding. Even for private tutoring you have to register and pay taxes separately.">돈을 받으려면 용접이 문제가 아니라 강의가 문제일걸요. 개인 과외 교습도 신고를 하고 따로 세금을 내잖아요.</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="그러면 불법 충족됐습니다. 제가 불법인 이유는 용접을 가르쳐서가 아닙니다. 돈 받고 가르쳐서입니다. 근데 돈을 아직 받은 적이 없긴 해서 그러니까 지금 계획 중 지금 미수에 그쳤습니다." data-en="Then the illegality requirement is met. The reason I&#x27;m illegal isn&#x27;t that I taught welding. It&#x27;s that I taught it for money. But I haven&#x27;t actually received any money yet, so right now it&#x27;s in the planning stage, right now it&#x27;s only an attempt.">그러면 불법 충족됐습니다. 제가 불법인 이유는 용접을 가르쳐서가 아닙니다. 돈 받고 가르쳐서입니다. 근데 돈을 아직 받은 적이 없긴 해서 그러니까 지금 계획 중 지금 미수에 그쳤습니다.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="그럼 아직 그런 불법을 저지른 게 아니잖아요. 불법 용접 강의 아직 안 하신 거죠?" data-en="Then you haven&#x27;t actually committed that illegal act yet. You haven&#x27;t given the illegal welding class yet, have you?">그럼 아직 그런 불법을 저지른 게 아니잖아요. 불법 용접 강의 아직 안 하신 거죠?</p>
+      <p class="iv-sp" data-ko="지니 킴" data-en="JINI KIM">지니 킴</p>
+      <p class="iv-a" data-ko="무허가 용접강의라고 이름을 바꾸는 게." data-en="How about changing the name to &quot;unlicensed welding class&quot;?">무허가 용접강의라고 이름을 바꾸는 게.</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="무허가 용접 강의 좋아. 왜냐하면 아무도 허가 안 해." data-en="Unlicensed welding class, I like it. Because nobody gives licenses for it.">무허가 용접 강의 좋아. 왜냐하면 아무도 허가 안 해.</p>
+      <p class="iv-sp" data-ko="지니 킴" data-en="JINI KIM">지니 킴</p>
+      <p class="iv-a" data-ko="불법은 법을 어겨야 되는데 어길 법이 없으니까 무허가로…" data-en="To be illegal you have to break a law, but there&#x27;s no law to break, so, unlicensed…">불법은 법을 어겨야 되는데 어길 법이 없으니까 무허가로…</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="갑자기 법리적인 해석까지 들어가 버렸네요." data-en="Suddenly we&#x27;ve gone all the way into legal interpretation.">갑자기 법리적인 해석까지 들어가 버렸네요.</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="이ㅇ호 변호사 혹시 아시나요?" data-en="Do you happen to know the lawyer Lee ○-ho?">이ㅇ호 변호사 혹시 아시나요?</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="아니요. 누구죠?" data-en="No. Who&#x27;s that?">아니요. 누구죠?</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="저도 사실 잘 모르겠다." data-en="I don&#x27;t really know either, actually.">저도 사실 잘 모르겠다.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="근데 왜 언급을…" data-en="Then why bring them up…">근데 왜 언급을…</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="최근에 술 취해서 잠깐 본 릴스에서 어떤 변호사가 주머니에 손 꽂고 나와 가지고 이렇게 하면 절대 구속된다! 1번, 주소지가 불분명하다. 그러면 조금이라도 죄를 지으면 바로 구속이 된다. 그래서 주소지를 확실히 해놓는 게 좋다. 2번, 도망가면 무조건 구속된다. 그럼 얘는 도망갈 수 있다 판단돼서 구속됨. 이런 거 말하고 구속 안 되는 법. 근데 이미 죄를 저지르고 그걸로 진정서가 들어갔다는 전제인 거라서 그냥 &amp;lt;베터 콜 사울&amp;gt;&lt;small&gt;미국 변호사 드라마 Better Call Saul, 2015~2022&lt;/small&gt; 한국판이야. 그렇게 그게 경찰에 구속 안 되는 법이잖아. 여기까지 왔구나." data-en="In a reel I watched for a moment recently when I was drunk, some lawyer comes out with their hands in their pockets and goes, do this and you&#x27;ll definitely be detained! Number one, your address is unclear. Then if you commit even a small offense you get detained right away. So it&#x27;s good to have your address clearly settled. Number two, if you run away you&#x27;ll be detained no matter what. Then you&#x27;re judged a flight risk, and detained. They say things like that, and how not to get detained. But it presumes you&#x27;ve already committed a crime and a complaint has gone in over it, so it&#x27;s basically the Korean version of Better Call Saul&lt;small&gt;US TV drama about a lawyer, 2015–2022&lt;/small&gt;. That&#x27;s how it is, that&#x27;s how not to get detained by the police. So this is how far we&#x27;ve come.">최근에 술 취해서 잠깐 본 릴스에서 어떤 변호사가 주머니에 손 꽂고 나와 가지고 이렇게 하면 절대 구속된다! 1번, 주소지가 불분명하다. 그러면 조금이라도 죄를 지으면 바로 구속이 된다. 그래서 주소지를 확실히 해놓는 게 좋다. 2번, 도망가면 무조건 구속된다. 그럼 얘는 도망갈 수 있다 판단돼서 구속됨. 이런 거 말하고 구속 안 되는 법. 근데 이미 죄를 저지르고 그걸로 진정서가 들어갔다는 전제인 거라서 그냥 &lt;베터 콜 사울&gt;<small>미국 변호사 드라마 Better Call Saul, 2015~2022</small> 한국판이야. 그렇게 그게 경찰에 구속 안 되는 법이잖아. 여기까지 왔구나.</p>
+      <p class="iv-sp" data-ko="지니 킴" data-en="JINI KIM">지니 킴</p>
+      <p class="iv-a" data-ko="건축과에서 법 배우는데" data-en="We study law in the architecture department.">건축과에서 법 배우는데</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="진짜요? 조형예술과는 법을 안 가르쳐줘요." data-en="Really? The Plastic Arts department doesn&#x27;t teach us law.">진짜요? 조형예술과는 법을 안 가르쳐줘요.</p>
+      <p class="iv-sp" data-ko="지니 킴" data-en="JINI KIM">지니 킴</p>
+      <p class="iv-a" data-ko="왜냐하면 건축과는 잘못 지으면 소송 당하니까요. 애초에 그리고 건물 지을 때 법규를 다 해석한 다음에 거기에 지을 수 있는…" data-en="That&#x27;s because in architecture you get sued if you build something wrong. And in the first place, when you put up a building, you interpret all the regulations and then, what can be built there…">왜냐하면 건축과는 잘못 지으면 소송 당하니까요. 애초에 그리고 건물 지을 때 법규를 다 해석한 다음에 거기에 지을 수 있는…</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="맞아요. 저희 그래서 메스매스 뮤지엄 건립할 때도 경사로나 이런 규정들을 다 아는 상태에서 그걸 안 지킨 거예요." data-en="That&#x27;s right. So when we were building Messmass Museum, too, we didn&#x27;t follow the regulations on things like the ramp, fully knowing what they were.">맞아요. 저희 그래서 메스매스 뮤지엄 건립할 때도 경사로나 이런 규정들을 다 아는 상태에서 그걸 안 지킨 거예요.</p>
+      <p class="iv-sp" data-ko="지니 킴" data-en="JINI KIM">지니 킴</p>
+      <p class="iv-a" data-ko="근데 사실 안 지켜도 상관없긴 해요." data-en="But actually it doesn&#x27;t matter if you don&#x27;t follow them.">근데 사실 안 지켜도 상관없긴 해요.</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="근데 생각해 보면 법을 안 어겼네요. 합법 용접 강의를 했었다고 좀 수정해 주시면 감사하겠습니다." data-en="Come to think of it, I didn&#x27;t break the law. I&#x27;d appreciate it if you could correct it to say I gave a legal welding class.">근데 생각해 보면 법을 안 어겼네요. 합법 용접 강의를 했었다고 좀 수정해 주시면 감사하겠습니다.</p>
+    </li>
+    <li>
+      <p class="iv-q" data-ko="단가 책정에 대하여.(시중가 22만원이 비싼게 아님.)" data-en="On setting the unit price. (The market price of 220,000 won is not expensive.)">단가 책정에 대하여.(시중가 22만원이 비싼게 아님.)</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="엄청 싸게 해 주셨잖아요. 큰 거 하나 작은 거 하나 두 개를 6만 원에 해 주셨는데, 시중가로는 22만 원이었고요. 그 시중가 22만 원이 비싼 게 아니라는 말을 남겨 주셨잖아요." data-en="You did it for us so cheaply. You made two, one big and one small, for 60,000 won, when the market price was 220,000 won. And you left us the remark that the market price of 220,000 won isn&#x27;t expensive.">엄청 싸게 해 주셨잖아요. 큰 거 하나 작은 거 하나 두 개를 6만 원에 해 주셨는데, 시중가로는 22만 원이었고요. 그 시중가 22만 원이 비싼 게 아니라는 말을 남겨 주셨잖아요.</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="사실 별로 그렇게 기분이 좋지 않았어요. 평소 같았으면 22만 원을 쓸 일을 6만 원으로 줄였다라는 것은 엄청난 성취거든요. 근데 그건 작동하는 기계에 한해서만. 이것을 과연 작동하는 기계의 범주에 넣어야 하나. 이 화살표 표지판이 작동하는 것은 사람들을 그 방향으로 가게 만드는 거잖아요, 굳이 따지자면. 22만 원 내고 사람들을 두 번 ‘ㄱ’자로 꺾게 만든다? 엄청난 일이긴 하지만 제가 생각하는 작동과 좀 다르다는 생각이 들었어요. 직선 운동을 하려고 하는 사람을 물리적으로 밀쳐서 꺾는 기계였다면 저는 조금 더 성취감을 느끼지 않았을까. 하지만 아쉽게도 그냥 화살표였기 때문에." data-en="Actually, I didn&#x27;t feel all that good about it. Normally, cutting something that would cost 220,000 won down to 60,000 won is a tremendous achievement. But that&#x27;s only for machines that operate. Should this be put in the category of machines that operate? What it means for this arrow sign to operate is that it makes people go in that direction, if you really want to argue it. You pay 220,000 won and make people turn twice, in an &quot;ㄱ&quot; shape? That is a tremendous thing, but it felt a bit different from the operating I have in mind. If it had been a machine that physically shoves a person trying to move in a straight line and makes them turn, wouldn&#x27;t I have felt a bit more of a sense of achievement? But unfortunately, it was just an arrow.">사실 별로 그렇게 기분이 좋지 않았어요. 평소 같았으면 22만 원을 쓸 일을 6만 원으로 줄였다라는 것은 엄청난 성취거든요. 근데 그건 작동하는 기계에 한해서만. 이것을 과연 작동하는 기계의 범주에 넣어야 하나. 이 화살표 표지판이 작동하는 것은 사람들을 그 방향으로 가게 만드는 거잖아요, 굳이 따지자면. 22만 원 내고 사람들을 두 번 ‘ㄱ’자로 꺾게 만든다? 엄청난 일이긴 하지만 제가 생각하는 작동과 좀 다르다는 생각이 들었어요. 직선 운동을 하려고 하는 사람을 물리적으로 밀쳐서 꺾는 기계였다면 저는 조금 더 성취감을 느끼지 않았을까. 하지만 아쉽게도 그냥 화살표였기 때문에.</p>
+      <p class="iv-sp" data-ko="지니 킴" data-en="JINI KIM">지니 킴</p>
+      <p class="iv-a" data-ko="그러니까 사람들한테 직접적으로 작용을 가하는, ‘움직이는 기계’였으면 즐거웠을 거란 말씀이신가요?" data-en="So you mean it would have been enjoyable if it had been a &quot;moving machine&quot; that acts directly on people?">그러니까 사람들한테 직접적으로 작용을 가하는, ‘움직이는 기계’였으면 즐거웠을 거란 말씀이신가요?</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="그러면 조금 더, 사람을 어떻게 밀칠까, 약간 이렇게 밀칠까, 아니면 이렇게 밀칠까. 이런 느낌" data-en="Then it&#x27;d be a bit more like, how should I shove people, should I shove them like this, or should I shove them like this. That kind of feeling.">그러면 조금 더, 사람을 어떻게 밀칠까, 약간 이렇게 밀칠까, 아니면 이렇게 밀칠까. 이런 느낌</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="이렇게 밀칠까 저렇게 밀칠까 하는 저 손의 움직임은 어떻게 인터뷰에 담을 수가 없잖아요." data-en="That hand movement, shove them like this or shove them like that, there&#x27;s no way to put it in the interview.">이렇게 밀칠까 저렇게 밀칠까 하는 저 손의 움직임은 어떻게 인터뷰에 담을 수가 없잖아요.</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="잘 묘사해 주시면 좋을 것 같습니다." data-en="It&#x27;d be great if you could describe it well.">잘 묘사해 주시면 좋을 것 같습니다.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="성취감 얘기를 하셨는데, 저번에 AMU 디자이너 최정화 씨도 인터뷰에서 비슷한 얘기를 했거든요. 인건비라는 금전적인 부분의 문제도 있지만, 디자이너로서의 자기 능력을 발휘한다기 보다는 이미 틀이 다 나와 있는 일이어서 성취감을 느낄 수 없는 일이었다고요." data-en="You mentioned a sense of achievement, and in an earlier interview, Choi Jeong-hwa, the AMU designer, said something similar. There was the financial side of labor costs, but also that, rather than being able to use one&#x27;s own abilities as a designer, it was work where the framework was already all set, so there was no sense of achievement to be felt.">성취감 얘기를 하셨는데, 저번에 AMU 디자이너 최정화 씨도 인터뷰에서 비슷한 얘기를 했거든요. 인건비라는 금전적인 부분의 문제도 있지만, 디자이너로서의 자기 능력을 발휘한다기 보다는 이미 틀이 다 나와 있는 일이어서 성취감을 느낄 수 없는 일이었다고요.</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="근데 뭐 저는 돈을 받았기 때문에. 불만보다는, 재미있는 작업으로서 재미있게 참여하려면 그런 참여를 만드는 일 그 자체에 꽤 큰 에너지가 들어가서, 그런 게 굉장히 중요한 장르들이 분명히 있는 것 같긴 해요. 영화나 연극만 하더라도 당연히 많은 인력들이 필요하고. 그 사람들이 어떤 형식으로 들어와서 참여해 있는지 자체가, 이게 과연 작업의 성격일까 아니면 어떤 일의 영역인가 되게 모호한데 굉장히 중요한 것 같다는 생각을 하게 됐습니다. 근데 그 이유가 무엇이든 상관없는 것 같아요, 성립만 된다면. 압도적인 금전적 이유, 그런 경우도 있고, 아니면 그냥 아는 친한 형이다, 이런 여러 가지 방식이 있는 것 같은데, 근데 협업이 성립이 됐다, 누군가의 감정적 수지가 맞다 아니다, 이게 진짜 정말 어려운 일인 것 같더라는 생각입니다." data-en="Well, in my case, I did get paid. More than a complaint, if you want people to take part and have fun with it as a fun piece of work, quite a lot of energy goes into the very act of creating that kind of participation, and I do think there are clearly genres where that is extremely important. Film and theater alone obviously need a lot of people. And the very form in which those people come in and take part, is that the character of the artwork or is it the domain of a job? It&#x27;s really ambiguous, but I&#x27;ve come to think it&#x27;s very important. But I think it doesn&#x27;t matter what the reason is, as long as it comes together. There are cases with an overwhelming financial reason, or it&#x27;s simply an older guy you&#x27;re close to, there seem to be various ways like that. But whether the collaboration has come together, whether someone&#x27;s emotional balance sheet adds up or not, I think that&#x27;s a truly, really difficult thing.">근데 뭐 저는 돈을 받았기 때문에. 불만보다는, 재미있는 작업으로서 재미있게 참여하려면 그런 참여를 만드는 일 그 자체에 꽤 큰 에너지가 들어가서, 그런 게 굉장히 중요한 장르들이 분명히 있는 것 같긴 해요. 영화나 연극만 하더라도 당연히 많은 인력들이 필요하고. 그 사람들이 어떤 형식으로 들어와서 참여해 있는지 자체가, 이게 과연 작업의 성격일까 아니면 어떤 일의 영역인가 되게 모호한데 굉장히 중요한 것 같다는 생각을 하게 됐습니다. 근데 그 이유가 무엇이든 상관없는 것 같아요, 성립만 된다면. 압도적인 금전적 이유, 그런 경우도 있고, 아니면 그냥 아는 친한 형이다, 이런 여러 가지 방식이 있는 것 같은데, 근데 협업이 성립이 됐다, 누군가의 감정적 수지가 맞다 아니다, 이게 진짜 정말 어려운 일인 것 같더라는 생각입니다.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="6만 원은 거의 재료비에 불과했잖아요. 인건비를 안 받은 거나 다름이 없는데 어떻게 이렇게 선뜻 도와줄 수 있었는지." data-en="The 60,000 won was hardly more than the cost of materials. It&#x27;s as good as not being paid for your labor at all, so how were you able to help us so readily?">6만 원은 거의 재료비에 불과했잖아요. 인건비를 안 받은 거나 다름이 없는데 어떻게 이렇게 선뜻 도와줄 수 있었는지.</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="깐부잖아. 그러니까 친구라서 쉬운 거죠." data-en="We&#x27;re kkanbu, aren&#x27;t we. I mean, it&#x27;s easy because we&#x27;re friends.">깐부잖아. 그러니까 친구라서 쉬운 거죠.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="최근에 저랑 지니 씨가 어떤 강연에서 표를 봤는데, 예술계의 협업을 우정과 비교하는 걸 봤거든요." data-en="Recently Jini and I saw a chart in some lecture, and it compared collaboration in the art world to friendship.">최근에 저랑 지니 씨가 어떤 강연에서 표를 봤는데, 예술계의 협업을 우정과 비교하는 걸 봤거든요.</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="예술가 협업에서 우정이 좀 가미가 된 관계에서는, 놀랍게도 어려운 일일수록 단가가 줄어듭니다. 이거 진짜 이상한 현상인데. 난이도가 낮아서 불만을 토로하는 경우가 있거든. 근데 이게 난이도라는 말로 표현이 안 되고, 제 생각에는 어떤 역할이 지금 필요하다라고 해서 누군가를 떠올려서 그 사람에게 연락까지 하기까지의 과정, 이게 진짜 너무 복합적인. 만들기를 할 수 있는 사람, 혹은 디자인을 할 수 있는 사람이 주변에 몇 명 정도 있을 때 그중에 하필 이 사람. 그게 진짜 너무 절묘한 선택이고, 생각보다 약간 삼국지 같은." data-en="In relationships where a bit of friendship is mixed into artists&#x27; collaboration, surprisingly, the harder the job, the lower the rate goes. This is a really strange phenomenon. There are cases where people complain because the difficulty is low. But the word difficulty doesn&#x27;t capture it. I think the process from deciding that a certain role is needed right now, to thinking of someone, to actually contacting that person, that is really so complex. When there are a few people around you who can make things, or who can design, why this person, of all of them? That&#x27;s really such an exquisite choice, and more than you&#x27;d think, it&#x27;s a bit like Romance of the Three Kingdoms.">예술가 협업에서 우정이 좀 가미가 된 관계에서는, 놀랍게도 어려운 일일수록 단가가 줄어듭니다. 이거 진짜 이상한 현상인데. 난이도가 낮아서 불만을 토로하는 경우가 있거든. 근데 이게 난이도라는 말로 표현이 안 되고, 제 생각에는 어떤 역할이 지금 필요하다라고 해서 누군가를 떠올려서 그 사람에게 연락까지 하기까지의 과정, 이게 진짜 너무 복합적인. 만들기를 할 수 있는 사람, 혹은 디자인을 할 수 있는 사람이 주변에 몇 명 정도 있을 때 그중에 하필 이 사람. 그게 진짜 너무 절묘한 선택이고, 생각보다 약간 삼국지 같은.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="삼국지 같다는 게 무슨 뜻이죠?" data-en="What do you mean by like Romance of the Three Kingdoms?">삼국지 같다는 게 무슨 뜻이죠?</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="삼국지(게임)에도 다양한 지략가가 나오잖아요. 물론 그 상황에서 가용할 수 있는 가장 지능 스탯이 높은 애를 데리고 온다가 기본 원칙이지만, 그 안에서도 고르는 게 있다면 되게 미세한 옵션으로 껴 있는 다양한 성격들인 것 같습니다. 그게 좀 고려하기 너무 어렵고, 되게 절묘하고, 약간 좀 기술이 필요한 것 같은데 진짜 너무 어렵다." data-en="In Romance of the Three Kingdoms (the game), too, all kinds of strategists appear. Of course the basic principle is to bring the one with the highest intelligence stat you can use in that situation, but if there&#x27;s still choosing to be done within that, I think it&#x27;s the various personalities tucked in as really subtle options. That&#x27;s very hard to take into account, and really exquisite, and it seems to take a bit of skill, but it&#x27;s really so hard.">삼국지(게임)에도 다양한 지략가가 나오잖아요. 물론 그 상황에서 가용할 수 있는 가장 지능 스탯이 높은 애를 데리고 온다가 기본 원칙이지만, 그 안에서도 고르는 게 있다면 되게 미세한 옵션으로 껴 있는 다양한 성격들인 것 같습니다. 그게 좀 고려하기 너무 어렵고, 되게 절묘하고, 약간 좀 기술이 필요한 것 같은데 진짜 너무 어렵다.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="저희가 인터뷰에 담는 내용이 그런 협업과 우정과 착취와 이런 관계들을 어떻게 조정하고 어떻게 정의 내리는지에 대한 탐구도 좀 담고 있거든요. 그래서 뭔가 그런 경험 같은 거를 좀 공유해 주실 수 있나요?" data-en="What we&#x27;re putting into these interviews also includes an exploration of how people adjust and define relationships like collaboration, friendship and exploitation. So could you share some of those experiences?">저희가 인터뷰에 담는 내용이 그런 협업과 우정과 착취와 이런 관계들을 어떻게 조정하고 어떻게 정의 내리는지에 대한 탐구도 좀 담고 있거든요. 그래서 뭔가 그런 경험 같은 거를 좀 공유해 주실 수 있나요?</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="&amp;lt;DIY Grand Prix&amp;gt;(2024)를 하고 나서, 선생님들이 했던 질문들 중에 기획자냐 작가냐라는 질문을 처음 들었을 때 자세한 뜻을 좀 모르고 넘어간 게 있었는데, 요즘 드는 생각은 제작이나 기획, 혹은 인력 관련 코디네이팅으로 불리는 업무가 실제로 존재하더라. 그런 업무가 너무나 다양한 분야에 다양한 형태로 있었다는 거고 그 기획을 말하는 것 같다는 생각을 했어요." data-en="After I did &amp;lt;DIY Grand Prix&amp;gt; (2024), among the questions my teachers asked was whether I was a planner or an artist. When I first heard that question, I let it pass without really knowing what exactly it meant, but what I think these days is that work called production or planning, or coordinating people, actually exists. That work existed in so many forms in so many different fields, and I came to think that was the kind of planning they meant.">&lt;DIY Grand Prix&gt;(2024)를 하고 나서, 선생님들이 했던 질문들 중에 기획자냐 작가냐라는 질문을 처음 들었을 때 자세한 뜻을 좀 모르고 넘어간 게 있었는데, 요즘 드는 생각은 제작이나 기획, 혹은 인력 관련 코디네이팅으로 불리는 업무가 실제로 존재하더라. 그런 업무가 너무나 다양한 분야에 다양한 형태로 있었다는 거고 그 기획을 말하는 것 같다는 생각을 했어요.</p>
+      <div class="iv-video" style="aspect-ratio:16/9"><iframe src="https://www.youtube-nocookie.com/embed/ftE9i9DbFQU" title="DIY Grand Prix, 2024" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+      <p class="iv-a" data-ko="왜냐하면 레이싱을 했을 때 제가 이상한 직책 같은 걸 만들어서 어떤 역할을 친구에게 부탁을 했었는데 아무도 그 역할을 수행해 주지 않았어요. 예를 들면 혹시라도 경비 아저씨들이 이 행사 진행을 제지하시면 대화로 해결할 수 있게 도움을 주는 역할이 있었는데, 그 명칭이 무려 보안과장이었어요. 근데 그 역할을 맡은 친구는 그냥 재미있게 놀고 카레 먹고 있었어요. 그리고 경비실에서는 아무런 제지도 하지 않았어요." data-en="Because when I did the race, I invented these strange job titles and asked friends to take on certain roles, but nobody carried out those roles. For example, there was a role to help us resolve things through conversation in case the security guards tried to stop the event, and its title was no less than Chief of Security. But the friend who took on that role was just having fun and eating curry. And the security office didn&#x27;t try to stop us at all.">왜냐하면 레이싱을 했을 때 제가 이상한 직책 같은 걸 만들어서 어떤 역할을 친구에게 부탁을 했었는데 아무도 그 역할을 수행해 주지 않았어요. 예를 들면 혹시라도 경비 아저씨들이 이 행사 진행을 제지하시면 대화로 해결할 수 있게 도움을 주는 역할이 있었는데, 그 명칭이 무려 보안과장이었어요. 근데 그 역할을 맡은 친구는 그냥 재미있게 놀고 카레 먹고 있었어요. 그리고 경비실에서는 아무런 제지도 하지 않았어요.</p>
+      <p class="iv-a" data-ko="그 역할을 내가 미리 정해서 그 친구를 참여하게 만드는 게 작가적 선택이라고 생각하고 했는데, 정확히는 인력 코디네이터가 하는 일을 한 것이고 그게 적중하지 않았다. 그래서 그 친구는 다른 곳에 신경을 쓰러 갔다." data-en="I thought that deciding that role in advance and getting that friend to participate was an artistic choice, and that&#x27;s why I did it, but to be exact, I was doing the job of a personnel coordinator, and it didn&#x27;t hit the mark. So that friend went off to pay attention to something else.">그 역할을 내가 미리 정해서 그 친구를 참여하게 만드는 게 작가적 선택이라고 생각하고 했는데, 정확히는 인력 코디네이터가 하는 일을 한 것이고 그게 적중하지 않았다. 그래서 그 친구는 다른 곳에 신경을 쓰러 갔다.</p>
+      <p class="iv-a" data-ko="근데 그 친구에게 만약에 피해를 줬다면 이건 완전히 다른 얘기가 되는 거잖아요. 그 친구 같은 경우는 역할 수행에 어떠한 어려움을 겪었지만 누군가 그 부분을 계속 신경을 써주고 있게 되는거죠. 근데 이제 그렇게 돼야 더 좋았을까라는 생각은 아니지만, 이게 단순한 게 아니구나. 재밌는 말장난 직책을 만들어서 부르면 재밌겠지라고 생각을 했는데, 사실은 현장에서 실제로 그 직책이 필요한가가 더 중요하고, 그 친구가 어떤 식으로 이 이벤트에 참여할 지를 비슷하게 예측해 내는 게 되게 중요한 일이더라라는 생각이었습니다." data-en="But if that had caused harm to the friend, this would be a completely different story. In that friend&#x27;s case, they had some difficulty carrying out the role, but someone ends up continuing to pay attention to that part. It&#x27;s not that I think it would have been better if it had gone that way, but I realized this isn&#x27;t a simple thing. I thought it&#x27;d be fun to make up joke titles and call people by them, but what actually matters more is whether that position is really needed on site, and it&#x27;s really important to be able to predict more or less how that friend will take part in this event. That was my thinking.">근데 그 친구에게 만약에 피해를 줬다면 이건 완전히 다른 얘기가 되는 거잖아요. 그 친구 같은 경우는 역할 수행에 어떠한 어려움을 겪었지만 누군가 그 부분을 계속 신경을 써주고 있게 되는거죠. 근데 이제 그렇게 돼야 더 좋았을까라는 생각은 아니지만, 이게 단순한 게 아니구나. 재밌는 말장난 직책을 만들어서 부르면 재밌겠지라고 생각을 했는데, 사실은 현장에서 실제로 그 직책이 필요한가가 더 중요하고, 그 친구가 어떤 식으로 이 이벤트에 참여할 지를 비슷하게 예측해 내는 게 되게 중요한 일이더라라는 생각이었습니다.</p>
+      <p class="iv-a" data-ko="대형 작업을 했던 다른 작가 선생님의 경우 연극 작업자와 협업을 했는데 애초에 연극계 인물이라면 협업이나 이런 시스템을 어떻게 하는 노하우가 있었을 것이다라고 생각이 되고, 그러니까 그곳에서 어떤 대규모 인력 조율 같은 것들은 실제로 작가의 선택으로서 그 모든 선택까지 하나하나 다 이렇게 들어간 것은 아니었을 수도 있겠다라는 추정을 하고 있는데. 그러니까 그 정도로 세분화되어있고 되게 큰 역할을 하는 사람이 있다는 거는 꽤 많은 사람들이 그 행사를 실현하기 위해서 이런저런 방식으로 협업을 했다라는 거죠. 그런 걸 보면서 진짜 작업과 제작적인 업무를 분리해야 되는 걸까 아니면 어느 정도 이거를 붙여가는 게 나에게 맞는 방식일까 이런 고민을 하게 됐습니다." data-en="In the case of another artist, a senior of mine who did a large-scale work, they collaborated with a theater practitioner, and I figure that someone from the theater world would have had the know-how for running collaborations and systems like that in the first place. So I&#x27;m guessing that, for things like coordinating a large number of people there, it may not have been the case that every single one of those choices was made as the artist&#x27;s choice. So the fact that it&#x27;s that finely divided, and that there&#x27;s someone playing a really big role, means that quite a lot of people collaborated in this way and that to make that event happen. Seeing things like that, I began to wonder whether I really have to separate the artwork from the production work, or whether keeping them together to some degree is the way that suits me.">대형 작업을 했던 다른 작가 선생님의 경우 연극 작업자와 협업을 했는데 애초에 연극계 인물이라면 협업이나 이런 시스템을 어떻게 하는 노하우가 있었을 것이다라고 생각이 되고, 그러니까 그곳에서 어떤 대규모 인력 조율 같은 것들은 실제로 작가의 선택으로서 그 모든 선택까지 하나하나 다 이렇게 들어간 것은 아니었을 수도 있겠다라는 추정을 하고 있는데. 그러니까 그 정도로 세분화되어있고 되게 큰 역할을 하는 사람이 있다는 거는 꽤 많은 사람들이 그 행사를 실현하기 위해서 이런저런 방식으로 협업을 했다라는 거죠. 그런 걸 보면서 진짜 작업과 제작적인 업무를 분리해야 되는 걸까 아니면 어느 정도 이거를 붙여가는 게 나에게 맞는 방식일까 이런 고민을 하게 됐습니다.</p>
+      <p class="iv-a" data-ko="근데 너무 작업적인 게 치우치면 동료들이 살짝 상처를 받고, 그 이후로 같이 작업 안 하게 된 친구도 있었고. 사실 그런 동료들이 몇 명 떠오르긴 하는데, 이게 내가 뭔가 잘못을 했나 아니면 내가 어쨌나 생각해보면, 제 추측입니다만, 협업을 했을 때 계속 또 같이 하게 되는 동료가 있다면 협업 과정에서 의도치 않게 어떤 재미를 느꼈거나, 그 친구에게 실제로 도움이 되는 어떤 경험을 했다고 적어도 그 친구가 판단을 했거나, 이런 거 같습니다. 근데 너무 어렵다. 그래서 저는 혼자 힘으로 작업을 할 수 있으면 너무 좋을 것 같습니다." data-en="But if it leans too much toward the artwork, colleagues get a little hurt, and there was also a friend I stopped working with after that. A few colleagues like that do come to mind, and when I think about whether I did something wrong or what it was I did, this is just my guess, but if there&#x27;s a colleague you keep collaborating with again, then they unexpectedly found some kind of fun in the process of collaborating, or at least that friend judged that they&#x27;d had an experience that was actually helpful to them. I think it&#x27;s something like that. But it&#x27;s so hard. So I think it&#x27;d be really great if I could make work entirely on my own.">근데 너무 작업적인 게 치우치면 동료들이 살짝 상처를 받고, 그 이후로 같이 작업 안 하게 된 친구도 있었고. 사실 그런 동료들이 몇 명 떠오르긴 하는데, 이게 내가 뭔가 잘못을 했나 아니면 내가 어쨌나 생각해보면, 제 추측입니다만, 협업을 했을 때 계속 또 같이 하게 되는 동료가 있다면 협업 과정에서 의도치 않게 어떤 재미를 느꼈거나, 그 친구에게 실제로 도움이 되는 어떤 경험을 했다고 적어도 그 친구가 판단을 했거나, 이런 거 같습니다. 근데 너무 어렵다. 그래서 저는 혼자 힘으로 작업을 할 수 있으면 너무 좋을 것 같습니다.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="근데 그런 부분을 협업으로 구할 수도 있잖아요? 협업과정 자체나 사람들 사이에서의 관계를 조율해줄 수 있는 협업자를. 그리고 내가 이런 거 다 정하고 그대로 진행이 되는 것만이 굳이 잘 됐다고는 할 수 없는 것 같아요. 저는 그 레이싱에 참여하고 그 경험을 해 봤으니까 아는 거지만, 오히려 거기서 좀 어긋나고 원래 계획과 미끄러지는 지점들이 되게 재미있었던 거거든요. 레이싱을 하는데 차 하나가 중간에 퍼져 가지고 아귀다툼을 하면서 생기는 그런 드라마들도 되게 재미있었고, 카레도 생각보다 너무 맛있게 잘 끓여졌고." data-en="But you can also find that part through collaboration, can&#x27;t you? Someone who can mediate the collaborative process itself or the relationships between people. And I don&#x27;t think things can only be said to have gone well when I decide everything and it all proceeds exactly that way. I know because I took part in that race and experienced it, but if anything, the points where things went a bit wrong and slipped from the original plan were what was really fun. One car broke down in the middle of the race, and the drama that came out of everyone squabbling over it was really fun, too, and the curry turned out far more delicious than I expected.">근데 그런 부분을 협업으로 구할 수도 있잖아요? 협업과정 자체나 사람들 사이에서의 관계를 조율해줄 수 있는 협업자를. 그리고 내가 이런 거 다 정하고 그대로 진행이 되는 것만이 굳이 잘 됐다고는 할 수 없는 것 같아요. 저는 그 레이싱에 참여하고 그 경험을 해 봤으니까 아는 거지만, 오히려 거기서 좀 어긋나고 원래 계획과 미끄러지는 지점들이 되게 재미있었던 거거든요. 레이싱을 하는데 차 하나가 중간에 퍼져 가지고 아귀다툼을 하면서 생기는 그런 드라마들도 되게 재미있었고, 카레도 생각보다 너무 맛있게 잘 끓여졌고.</p>
+    </li>
+    <li>
+      <p class="iv-q" data-ko="메이커라는 역할." data-en="The role of the maker.">메이커라는 역할.</p>
+      <ul class="iv-sub"><li data-ko="스스로를 메이커로 명명한 계기, 이유." data-en="What led you to call yourself a maker, and why.">스스로를 메이커로 명명한 계기, 이유.</li></ul>
+      <p class="iv-a" data-ko="글쎄요. 작업적인 깊이나 맥락이 개인적으로 조금 더 강한 경우가 아니라고 생각을 할 때는 메이커를 쓰고, 좀 더 내 작업의 레이어가 굉장히 많이 들어갔다 그러면 작가라고 넣는 것 같기는 하죠. 제작이나 소품, 이런 식으로 넣는 것도 나쁘지 않긴 한데, 소품도 만들고 기계도 만들고 무대의 어떤 역할을 하는 경우도 있고, 복합적으로 다 묶어서 그냥 메이커로 넣게 되죠. 그렇게 크레딧에 넣어 달라고 하면 보통 다 이해를 은근히 잘해 주시고, 기관에서도 그냥 넣어 줬어요. 모호한 표현인 거에 비해서 소통 오류가 아직은 별로 안 나서 그냥 쓰는 것 같고." data-en="Well. When I think it&#x27;s not a case where the depth or context of the work is that strong for me personally, I use maker, and when a lot of layers of my own work have gone in, I think I put artist. Putting it as production or props isn&#x27;t bad either, but sometimes I make props, and machines, and play some role on stage, so I end up bundling it all together and just putting maker. When I ask for it to be credited that way, people are usually surprisingly understanding, and institutions have just put it in, too. For such an ambiguous expression, it hasn&#x27;t caused much miscommunication yet, so I think I just use it.">글쎄요. 작업적인 깊이나 맥락이 개인적으로 조금 더 강한 경우가 아니라고 생각을 할 때는 메이커를 쓰고, 좀 더 내 작업의 레이어가 굉장히 많이 들어갔다 그러면 작가라고 넣는 것 같기는 하죠. 제작이나 소품, 이런 식으로 넣는 것도 나쁘지 않긴 한데, 소품도 만들고 기계도 만들고 무대의 어떤 역할을 하는 경우도 있고, 복합적으로 다 묶어서 그냥 메이커로 넣게 되죠. 그렇게 크레딧에 넣어 달라고 하면 보통 다 이해를 은근히 잘해 주시고, 기관에서도 그냥 넣어 줬어요. 모호한 표현인 거에 비해서 소통 오류가 아직은 별로 안 나서 그냥 쓰는 것 같고.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="저 이 메이커라는 명명이 되게 적확한 표현 같아서 되게 좋았거든요." data-en="I really liked this name, maker, because it seems like such a precise expression.">저 이 메이커라는 명명이 되게 적확한 표현 같아서 되게 좋았거든요.</p>
+      <ul class="iv-sub"><li data-ko="전시, 연극 등 각종 예술분야에 필요한 메이커로 참여하며 느끼는것들." data-en="What you feel when taking part as a maker in exhibitions, theater and other fields of art.">전시, 연극 등 각종 예술분야에 필요한 메이커로 참여하며 느끼는것들.</li></ul>
+      <p class="iv-a" data-ko="기술적으로 좀 정진을 많이 해야겠다라는 생각을 했습니다. 메이커 역할로서 잘하는 방법은 사실 기술적 정진밖에 없어요. 근데 작가적으로 많이 진행을 한 이야기들, 그 맥락을 가지고 다른 사람 작업에 들어간다고 했을 때는, 단순히 기술의 증진만이 작업에 도움이 되는 방법은 아니고 좀 더 복합적인 대화 방식을 찾아야겠죠. 그런데 메이커는 그렇게 작업적으로 깊은 대화가 필수는 아닐 수도 있겠다. 기술적으로 뛰어나면 일단 해결되는 게 많다면 그건 저는 메이커의 자리라고 생각을 합니다. 기술만으로 ‘딸깍’ 해결이 안 되고 조금 더 작업적으로 계산을 좀 해야 된다, 그러면 그때는 단순 메이커라고 하기 좀 어려울 것 같습니다." data-en="I thought, I really need to work hard at improving technically. The only way to do well in the role of maker is, in fact, technical improvement. But when it comes to stories I&#x27;ve developed a lot as an artist, and going into someone else&#x27;s work with that context, technical improvement alone isn&#x27;t what helps the work, and I&#x27;d have to find a more complex way of having a conversation. But for a maker, maybe that kind of deep conversation about the work isn&#x27;t essential. If being technically excellent solves a lot of things in the first place, I think that is the maker&#x27;s place. If it can&#x27;t be solved with a &quot;click&quot; through technique alone, and you have to do a bit more calculating in terms of the work, then at that point I think it&#x27;s hard to call it simply a maker.">기술적으로 좀 정진을 많이 해야겠다라는 생각을 했습니다. 메이커 역할로서 잘하는 방법은 사실 기술적 정진밖에 없어요. 근데 작가적으로 많이 진행을 한 이야기들, 그 맥락을 가지고 다른 사람 작업에 들어간다고 했을 때는, 단순히 기술의 증진만이 작업에 도움이 되는 방법은 아니고 좀 더 복합적인 대화 방식을 찾아야겠죠. 그런데 메이커는 그렇게 작업적으로 깊은 대화가 필수는 아닐 수도 있겠다. 기술적으로 뛰어나면 일단 해결되는 게 많다면 그건 저는 메이커의 자리라고 생각을 합니다. 기술만으로 ‘딸깍’ 해결이 안 되고 조금 더 작업적으로 계산을 좀 해야 된다, 그러면 그때는 단순 메이커라고 하기 좀 어려울 것 같습니다.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="가끔씩 협업을 요청하는 분들이 어떤 장치를 상상하고서, 어떻게 만드는지는 모르지만 이런 기능을 구현해 줬으면 좋겠다라고 외주를 맡기는 것들 있잖아요. 거기서 직접 설계를 하는 거는 단순히 외주를 받아서 뚝딱뚝딱 만든다기보다는, 스스로 구상도 해야 되고 창의력도 들어가고 작가적인 참여가 분명히 있잖아요." data-en="Sometimes the people who ask you to collaborate imagine some device and, without knowing how it&#x27;s made, commission you, saying they&#x27;d like this kind of function realized. When you do the design yourself there, rather than simply taking a commission and knocking it together, you have to come up with the idea yourself, creativity goes in, and there&#x27;s clearly participation as an artist.">가끔씩 협업을 요청하는 분들이 어떤 장치를 상상하고서, 어떻게 만드는지는 모르지만 이런 기능을 구현해 줬으면 좋겠다라고 외주를 맡기는 것들 있잖아요. 거기서 직접 설계를 하는 거는 단순히 외주를 받아서 뚝딱뚝딱 만든다기보다는, 스스로 구상도 해야 되고 창의력도 들어가고 작가적인 참여가 분명히 있잖아요.</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="근데 사실 그런 일을 전문적으로 해주는 업체가 있어요. 기계 설계 솔루션 뭐 이런 이름을 달고 있는 업체들이요. 공학 현장에서 전용라인이나 기성장비로 안 되는 상황에서 새로운 사출부품이나 유압 공압 시스템을 설계해주는 업체들이 있더라구요. 제가 알기로는 문래동에 가서, 어떤 무대 장치가 필요한데 유압이나 공압 시스템을 써야 된다, 그거 잘하시는 업체 사장님 혹시 아시냐, 이런 식으로 해서 그 안에서도 전문 분야가 있는데, 그분들이 하는 게 사실상 공학으로 따지면 솔루션이기 때문에 작업의 영역에서의 창의력과는 다른 능력을 요할 때가 더 많다. 근데 작업적인 요구를 더 짙게 요구할 때가 있는데, 그럴수록 흥미롭긴 하죠. 이건 사실 단순 기술만의 문제는 아니다, 기술이 높다고 해결되는 것은 아니다라면, 그거는 사실 중간에 있는 거고 흥미롭다는 생각이 드는 거." data-en="But actually, there are companies that do that kind of thing professionally. Companies with names like &quot;machine design solutions&quot; or something. Apparently there are companies that design new injection-molded parts or hydraulic and pneumatic systems for engineering sites, in situations where a dedicated line or off-the-shelf equipment won&#x27;t do. As far as I know, you go to Mullae-dong and say, I need a certain stage device and it has to use a hydraulic or pneumatic system, do you happen to know the owner of a shop that&#x27;s good at that? That&#x27;s how it goes, and even within that there are specialized fields. What they do is, in engineering terms, effectively a solution, so more often than not it calls for a different ability from creativity in the realm of artwork. But there are times when the demands of the artwork are stronger, and the more so, the more interesting it gets. If this isn&#x27;t actually just a matter of technique, if it&#x27;s not something that gets solved because the technique is advanced, then it&#x27;s really somewhere in between, and I find that interesting.">근데 사실 그런 일을 전문적으로 해주는 업체가 있어요. 기계 설계 솔루션 뭐 이런 이름을 달고 있는 업체들이요. 공학 현장에서 전용라인이나 기성장비로 안 되는 상황에서 새로운 사출부품이나 유압 공압 시스템을 설계해주는 업체들이 있더라구요. 제가 알기로는 문래동에 가서, 어떤 무대 장치가 필요한데 유압이나 공압 시스템을 써야 된다, 그거 잘하시는 업체 사장님 혹시 아시냐, 이런 식으로 해서 그 안에서도 전문 분야가 있는데, 그분들이 하는 게 사실상 공학으로 따지면 솔루션이기 때문에 작업의 영역에서의 창의력과는 다른 능력을 요할 때가 더 많다. 근데 작업적인 요구를 더 짙게 요구할 때가 있는데, 그럴수록 흥미롭긴 하죠. 이건 사실 단순 기술만의 문제는 아니다, 기술이 높다고 해결되는 것은 아니다라면, 그거는 사실 중간에 있는 거고 흥미롭다는 생각이 드는 거.</p>
+      <ul class="iv-sub"><li data-ko="기억에 남는 작업." data-en="A memorable project.">기억에 남는 작업.</li></ul>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="메이커로 참여한 작업이 그렇게 많지 않긴 한데, 기억에 남는 작업이라면 저는, 글쎄요. 기억이 안 나는데." data-en="I haven&#x27;t taken part in that many works as a maker, but as for a memorable one, well. I can&#x27;t remember.">메이커로 참여한 작업이 그렇게 많지 않긴 한데, 기억에 남는 작업이라면 저는, 글쎄요. 기억이 안 나는데.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="그럼 기억이 안 납니다로 넘어갈까요?" data-en="Then shall we move on with &quot;I don&#x27;t remember&quot;?">그럼 기억이 안 납니다로 넘어갈까요?</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="기억이 안 납니다로 넘어가겠습니다. 설명하기 귀찮으실 거 아닙니까?" data-en="Let&#x27;s move on with &quot;I don&#x27;t remember.&quot; It&#x27;s a hassle to explain, isn&#x27;t it?">기억이 안 납니다로 넘어가겠습니다. 설명하기 귀찮으실 거 아닙니까?</p>
+    </li>
+    <li>
+      <p class="iv-q" data-ko="평소 예술계 협업에 대해 어떻게 생각하는지." data-en="How do you usually think about collaboration in the art world?">평소 예술계 협업에 대해 어떻게 생각하는지.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="김소배씨는 평소 예술계 협업에 대해 어떻게 생각하시나요? 영화 작업을 하잖아요." data-en="So-bae, how do you usually think about collaboration in the art world? You work in film.">김소배씨는 평소 예술계 협업에 대해 어떻게 생각하시나요? 영화 작업을 하잖아요.</p>
+      <p class="iv-sp" data-ko="김소배" data-en="Kim So-bae">김소배</p>
+      <p class="iv-a" data-ko="너무 어려운 문제인 것 같은데, 그래도 마음이 통하는 사람을 만나면 형식적인 걸 뛰어넘고서라도 예상치 못한 좋은 시너지가 날 때도 있는 것 같고. 근데 또 누군가를 소모하려고 하면 너무 소모되기도 쉽고. 그래서 저는 아무튼 양심 있게 해야 되지 않나. 누구 이용해 먹으려는 생각 말고, 진짜 서로 통해 가지고 이렇게 해야 된다고 생각합니다. 뻔한 말이지만" data-en="I think it&#x27;s a really difficult question, but still, when you meet someone you connect with, sometimes an unexpectedly good synergy comes out that goes beyond formalities. But then, if you try to use someone up, it&#x27;s also very easy for them to get used up. So at any rate, I think we have to do it with a conscience. Not with the idea of taking advantage of someone; I think you have to really connect with each other and do it like that. It&#x27;s an obvious thing to say, though.">너무 어려운 문제인 것 같은데, 그래도 마음이 통하는 사람을 만나면 형식적인 걸 뛰어넘고서라도 예상치 못한 좋은 시너지가 날 때도 있는 것 같고. 근데 또 누군가를 소모하려고 하면 너무 소모되기도 쉽고. 그래서 저는 아무튼 양심 있게 해야 되지 않나. 누구 이용해 먹으려는 생각 말고, 진짜 서로 통해 가지고 이렇게 해야 된다고 생각합니다. 뻔한 말이지만</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="어떻게 통할 수 있나요?" data-en="How can you connect?">어떻게 통할 수 있나요?</p>
+      <p class="iv-sp" data-ko="김소배" data-en="Kim So-bae">김소배</p>
+      <p class="iv-a" data-ko="뭔가 이제 서로의 작업을 좀 보여 보면 이렇게 막 느껴지는 게 있잖아요." data-en="When you show each other your work, there&#x27;s something you really feel, you know.">뭔가 이제 서로의 작업을 좀 보여 보면 이렇게 막 느껴지는 게 있잖아요.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="그런 경험 있으셨나요?" data-en="Have you had that kind of experience?">그런 경험 있으셨나요?</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="서로의 작업을 보면서…" data-en="Looking at each other&#x27;s work…">서로의 작업을 보면서…</p>
+      <p class="iv-sp" data-ko="김소배" data-en="Kim So-bae">김소배</p>
+      <p class="iv-a" data-ko="아니면 그 사람이 어떤 사람인지 알게 되면" data-en="Or when you get to know what kind of person they are.">아니면 그 사람이 어떤 사람인지 알게 되면</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="그런 적 있으셨나요?" data-en="Have you ever had that?">그런 적 있으셨나요?</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="근데 확실히 이런 게 있다. 협업 능력주의." data-en="But there is definitely this. Collaborative meritocracy.">근데 확실히 이런 게 있다. 협업 능력주의.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="무능력자랑은 하지 않는다?" data-en="You don&#x27;t work with the incompetent?">무능력자랑은 하지 않는다?</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="능력주의 싫지만, ‘협업 능력’이 있는 사람 가끔 보게 되면 부럽다. 대화를 잘하는 사람이 있고 못하는 사람이 있는 건 당연한데, 어떤 사람은 “그럼 내가 대화하고 올게”, 이러고 진짜 뭔가를 해 오는 해결사 같은 사람들이 가끔 살다 보면 있는데, 진짜 너무 부러운 것 같아요. 저는 가끔 그냥 노가리만 까다 오는 경우도 많고." data-en="I hate meritocracy, but when I occasionally see people with &quot;collaborative ability,&quot; I&#x27;m envious. It&#x27;s natural that some people are good at conversation and some aren&#x27;t, but once in a while in life there are these fixer types who say, &quot;Then I&#x27;ll go talk to them,&quot; and really come back with something done, and I think I&#x27;m truly so envious. I often just go and shoot the breeze and come back.">능력주의 싫지만, ‘협업 능력’이 있는 사람 가끔 보게 되면 부럽다. 대화를 잘하는 사람이 있고 못하는 사람이 있는 건 당연한데, 어떤 사람은 “그럼 내가 대화하고 올게”, 이러고 진짜 뭔가를 해 오는 해결사 같은 사람들이 가끔 살다 보면 있는데, 진짜 너무 부러운 것 같아요. 저는 가끔 그냥 노가리만 까다 오는 경우도 많고.</p>
+      <p class="iv-sp" data-ko="김소배" data-en="Kim So-bae">김소배</p>
+      <p class="iv-a" data-ko="근데 정말 진심이 통하면 뭔가 기적적인 일이 좀 발생하는 게 아닐까요?" data-en="But when sincerity really gets through, doesn&#x27;t something kind of miraculous happen?">근데 정말 진심이 통하면 뭔가 기적적인 일이 좀 발생하는 게 아닐까요?</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="서로 무슨 얘기를 하는지 알아야 대화인데, 어떤 경우는 진짜 둘이 노력하는데 안 된 경우도 있잖아요. 근데 웬만한 사람이랑 대화를 잘하는 사람이 있어요. 얼마큼 안 맞아도 일은 할 수 있는 사람들이 가끔 보여서, 아쉽지만 능력주의가 너무 가혹할 때가 많지만, 이 ‘협업 능력’ 자체에 있어서는 사실은 능력주의가 어쩔 수 없이 작용할 때가 있다." data-en="It&#x27;s only a conversation if you know what each other is talking about, but there are cases where the two really try and it still doesn&#x27;t work. But there are people who can talk well with pretty much anyone. Once in a while I see people who can get the job done however badly they match, so, regrettably, although meritocracy is often far too harsh, when it comes to this &quot;collaborative ability&quot; itself, there are times when meritocracy inevitably comes into play.">서로 무슨 얘기를 하는지 알아야 대화인데, 어떤 경우는 진짜 둘이 노력하는데 안 된 경우도 있잖아요. 근데 웬만한 사람이랑 대화를 잘하는 사람이 있어요. 얼마큼 안 맞아도 일은 할 수 있는 사람들이 가끔 보여서, 아쉽지만 능력주의가 너무 가혹할 때가 많지만, 이 ‘협업 능력’ 자체에 있어서는 사실은 능력주의가 어쩔 수 없이 작용할 때가 있다.</p>
+      <p class="iv-sp" data-ko="김소배" data-en="Kim So-bae">김소배</p>
+      <p class="iv-a" data-ko="저희 학교도 입학하면 첫날에, 주제를 받아서 만든 작품을 몇 시간이 걸리든 강당에서 다 같이 상영하거든요. 사실 그걸 보면 그 사람의 작업적 역량이라든지 뭐를 추구하는지 좀 답이 나오잖아요. 그게 그 사람의 전부는 당연히 아니고 수많은 작품 중에 그냥 한 작품일 뿐인데, 거기서부터 협업 제안이나 태도가 달라지는 경우도 있고, 오히려 협업에 어려움을 겪는 친구도 있고요. 그런 능력주의가 사실 어쩔 수 없는 거긴 하지만." data-en="At my school, too, on the first day after you enter, everyone watches the works they&#x27;ve made on a given theme together in the auditorium, however many hours it takes. When you see that, you actually get some sense of that person&#x27;s ability in their work and what they&#x27;re after. Of course that&#x27;s not all there is to that person, and it&#x27;s just one work out of so many, but from there, offers to collaborate and people&#x27;s attitudes change, and some friends have a hard time collaborating. That kind of meritocracy is something that can&#x27;t really be helped, though.">저희 학교도 입학하면 첫날에, 주제를 받아서 만든 작품을 몇 시간이 걸리든 강당에서 다 같이 상영하거든요. 사실 그걸 보면 그 사람의 작업적 역량이라든지 뭐를 추구하는지 좀 답이 나오잖아요. 그게 그 사람의 전부는 당연히 아니고 수많은 작품 중에 그냥 한 작품일 뿐인데, 거기서부터 협업 제안이나 태도가 달라지는 경우도 있고, 오히려 협업에 어려움을 겪는 친구도 있고요. 그런 능력주의가 사실 어쩔 수 없는 거긴 하지만.</p>
+    </li>
+    <li>
+      <p class="iv-q" data-ko="메스매스 뮤지엄 건립에 참여한 소감" data-en="Your thoughts on taking part in building Messmass Museum">메스매스 뮤지엄 건립에 참여한 소감</p>
+      <p class="iv-a" data-ko="저는 즐거웠습니다. 근데 좀 너무 멀어서 가기 힘들었네요." data-en="I enjoyed it. But it was a bit too far, so it was hard to get there.">저는 즐거웠습니다. 근데 좀 너무 멀어서 가기 힘들었네요.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="그때 현장에 오셔서 주옥 같은 명언들을 몇 개 남기셨는데요. 화살표를 설치하시면서, 되게 연극에서 배우가 독백하듯이 쭈그려서 선 정리를 하면서, 기금 없는 전시는 왜 항상 이런 식으로 굴러가는 것 같다고." data-en="When you came to the site back then, you left us a few gems. While you were installing the arrows, crouched down tidying the cables, like an actor delivering a monologue in a play, you said that exhibitions without funding always seem to go this way.">그때 현장에 오셔서 주옥 같은 명언들을 몇 개 남기셨는데요. 화살표를 설치하시면서, 되게 연극에서 배우가 독백하듯이 쭈그려서 선 정리를 하면서, 기금 없는 전시는 왜 항상 이런 식으로 굴러가는 것 같다고.</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="기금이라는 게 발명이 되고, 누군가가 기금을 받아서 전시를 하게 되고 공연을 하게 되고, 이렇게 되다가 기금이 있고 없고의 상황에 따라서 프로덕션이나 작업하는 방식들이 어쩔 수 없이 고착화될 수밖에 없는 게 있고, 약간 유형화가 됐는데, 그 상황에서 기금 없음만으로도 어떤 카테고리처럼 보일 수 있어서. 기금 없는 작업에 어떤 태도가 있는 것 같은데, 기금 없음만이 그 성격이 되면 안 되겠다. 좀 더 깊은 기금 없음에 대한 탐구, 그리고 왜 기금 없음을 우리가 바로 알아차릴 수 있다거나 그것의 존재를 강하게 느끼는지에 대한 생각. 얼마 전에 마테리알에 실린 글(11호_지금, ‘기금없이 전시하기’와 독립 _이수민 )도 마찬가지고, 그전에 이경미 평론가가 쓴 글에 기금에 대한 얘기가 나왔었고, 그걸 보고 제가 그런 말을 했었던 것 같아요." data-en="Once this thing called funding was invented, and someone gets funding and puts on an exhibition or a performance, then depending on whether there is funding or not, the production and the ways of working inevitably become fixed, and it&#x27;s turned into types of a sort. In that situation, having no funding can by itself look like some kind of category. There does seem to be a certain attitude in work without funding, but having no funding shouldn&#x27;t be the only thing that defines its character. A deeper exploration of having no funding, and thinking about why we can recognize it right away or feel its presence so strongly. It&#x27;s the same with the piece that ran in Ma-te-ri-al not long ago (issue 11, on &quot;exhibiting without funding&quot; and independence now, by Lee Su-min), and before that, funding came up in a piece written by the critic Lee Kyung-mi, and I think I said that after reading it.">기금이라는 게 발명이 되고, 누군가가 기금을 받아서 전시를 하게 되고 공연을 하게 되고, 이렇게 되다가 기금이 있고 없고의 상황에 따라서 프로덕션이나 작업하는 방식들이 어쩔 수 없이 고착화될 수밖에 없는 게 있고, 약간 유형화가 됐는데, 그 상황에서 기금 없음만으로도 어떤 카테고리처럼 보일 수 있어서. 기금 없는 작업에 어떤 태도가 있는 것 같은데, 기금 없음만이 그 성격이 되면 안 되겠다. 좀 더 깊은 기금 없음에 대한 탐구, 그리고 왜 기금 없음을 우리가 바로 알아차릴 수 있다거나 그것의 존재를 강하게 느끼는지에 대한 생각. 얼마 전에 마테리알에 실린 글(11호_지금, ‘기금없이 전시하기’와 독립 _이수민 )도 마찬가지고, 그전에 이경미 평론가가 쓴 글에 기금에 대한 얘기가 나왔었고, 그걸 보고 제가 그런 말을 했었던 것 같아요.</p>
+      <p class="iv-a" data-ko="기금 없음 혹은 기금 있음의 그 태도가 확확 다르고. 전시에서 갑자기 뭐 하나 필요해 가지고 쿠팡에서 사려고 했을 때 마음가짐이랑, 그게 아닌 상황에서 의자가 하나 없다, 이 상황이 좀 다르다. 근데 그게 전시하는 사람 혹은 보는 사람한테 또 어떻게 영향이 좀 될까." data-en="The attitudes of having no funding or having funding are completely different. Your state of mind when you suddenly need something for an exhibition and go to buy it on Coupang is a bit different from when you&#x27;re one chair short and not in that situation. And how does that in turn affect the person making the exhibition, or the person seeing it?">기금 없음 혹은 기금 있음의 그 태도가 확확 다르고. 전시에서 갑자기 뭐 하나 필요해 가지고 쿠팡에서 사려고 했을 때 마음가짐이랑, 그게 아닌 상황에서 의자가 하나 없다, 이 상황이 좀 다르다. 근데 그게 전시하는 사람 혹은 보는 사람한테 또 어떻게 영향이 좀 될까.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="기금 있음과 기금 없음, 두 가지의 전형적인 전시가 있다고 했을 때 어떤 게 더 쿨하다고 느끼세요?" data-en="If there are two typical kinds of exhibition, with funding and without funding, which do you feel is cooler?">기금 있음과 기금 없음, 두 가지의 전형적인 전시가 있다고 했을 때 어떤 게 더 쿨하다고 느끼세요?</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="기금 있고 없고는 시작인 것 같은데, 거기서 그 상황을 어떻게 받아들였는지에서 쿨한 레벨을 나눌 수 있을 것 같다라는 거죠. 근데 진짜 뭐가 정답인지 모르겠어요. 기금 없는데도 나 이런거 했어, 이게 쿨인가, 아니면 기금 있는데 나 그냥 했어, 이게 쿨인가." data-en="I think whether there&#x27;s funding or not is the starting point, and you could divide the levels of cool by how they took that situation. But I really don&#x27;t know what the right answer is. &quot;I did this even without funding,&quot; is that cool, or &quot;I had funding and I just did it,&quot; is that cool?">기금 있고 없고는 시작인 것 같은데, 거기서 그 상황을 어떻게 받아들였는지에서 쿨한 레벨을 나눌 수 있을 것 같다라는 거죠. 근데 진짜 뭐가 정답인지 모르겠어요. 기금 없는데도 나 이런거 했어, 이게 쿨인가, 아니면 기금 있는데 나 그냥 했어, 이게 쿨인가.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="연연하지 않고 그냥 신경 안 쓰고, 일단 내가 하려던 거 보여준다, 이런 느낌이 제일 그나마." data-en="Not dwelling on it, just not caring, first of all showing what I was going to do, that kind of feeling seems the best, if anything.">연연하지 않고 그냥 신경 안 쓰고, 일단 내가 하려던 거 보여준다, 이런 느낌이 제일 그나마.</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="엄청 루즈한 정답에 가까운 말을 말하라면 작업에 집중하시면 되죠. 사실 너무 떼려야 뗄 수 없는 순간들이 많이 와서. 차라리 페인팅이다 그러면 그림이라는 영역 안에서의 선택들로 분리해서 볼 수 있을 것 같은데, 너무 많은 선택들이 다 작업의 선택으로 보여지는 영역이라면, 이거 그냥 완전 쿨하게 대인배처럼 무시할 수 있는 거 맞나 싶습니다." data-en="If you want me to say something close to a really loose right answer, just focus on the work. But so many moments come when the two really can&#x27;t be separated. If it were painting, say, I think you could look at it separately, as choices within the realm of the picture, but if it&#x27;s a realm where too many choices all look like choices of the work, I wonder whether you really can just ignore this, completely cool, like a bigger person.">엄청 루즈한 정답에 가까운 말을 말하라면 작업에 집중하시면 되죠. 사실 너무 떼려야 뗄 수 없는 순간들이 많이 와서. 차라리 페인팅이다 그러면 그림이라는 영역 안에서의 선택들로 분리해서 볼 수 있을 것 같은데, 너무 많은 선택들이 다 작업의 선택으로 보여지는 영역이라면, 이거 그냥 완전 쿨하게 대인배처럼 무시할 수 있는 거 맞나 싶습니다.</p>
+    </li>
+    <li>
+      <p class="iv-q" data-ko="어디까지가 설치인지" data-en="How far does installation extend?">어디까지가 설치인지</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="또 한 가지 명언 중에 하나가, 어디까지가 의도된 설치인지 모르겠다라는 얘기를 하셨어요." data-en="Another of your gems was that you couldn&#x27;t tell how far the intended installation went.">또 한 가지 명언 중에 하나가, 어디까지가 의도된 설치인지 모르겠다라는 얘기를 하셨어요.</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="그건 근데 진짜 극찬이었던. 벽은 주원 씨가 한 게 확실한데, 천장과 벽의 마감 퀄리티 차이를 느낄 수가 없어요. 그렇게 가능성이 열리면서, 모든 공간이 다 조작된 공간인가, 다 손길이 들어간 공간인가라고 하면서, 공간적으로 어떤 환상을 주는 그걸 한 건가라는." data-en="That was really the highest praise. The walls were definitely done by Ju-won, but I couldn&#x27;t feel any difference in finish quality between the ceiling and the walls. That opened up the possibility, and I thought, is the whole space a manipulated space, has every part of it been touched by someone&#x27;s hand, and is that what they did, giving a kind of illusion spatially?">그건 근데 진짜 극찬이었던. 벽은 주원 씨가 한 게 확실한데, 천장과 벽의 마감 퀄리티 차이를 느낄 수가 없어요. 그렇게 가능성이 열리면서, 모든 공간이 다 조작된 공간인가, 다 손길이 들어간 공간인가라고 하면서, 공간적으로 어떤 환상을 주는 그걸 한 건가라는.</p>
+      <p class="iv-sp" data-ko="지니 킴" data-en="JINI KIM">지니 킴</p>
+      <p class="iv-a" data-ko="보통 전시 같은 걸 보면 그 이음새가 되게 명확해 가지고 어디까지가 허구인지가 명확하게 구분이 되면서, 가상 세계와 현실 세계를 떼어서 들어갔다 나왔다 하는 경험이 생기는데, 메스매스는 그냥." data-en="Usually when you see an exhibition, the seams are really clear, so how far the fiction goes is clearly distinguished, and you get the experience of going in and out of a virtual world and the real world as separate things, but Messmass just…">보통 전시 같은 걸 보면 그 이음새가 되게 명확해 가지고 어디까지가 허구인지가 명확하게 구분이 되면서, 가상 세계와 현실 세계를 떼어서 들어갔다 나왔다 하는 경험이 생기는데, 메스매스는 그냥.</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="사실상 한국 건축 자재들의 총체적 난국. ‘건축 자재로 흔히 쓰이는 물건들이 와서 결합이 되어 있음’인데, 메스매스 운영하시는 분들이 내 DIY로 천장 시공해 보겠다라는 그 마인드가 이 전시 설치의 기제와 분리할 수 없는 것이 실제로 되어 버린, 이 점이 재미있었던 것 같습니다." data-en="In effect, a total shambles of Korean building materials. It&#x27;s &quot;objects commonly used as building materials have come and been combined,&quot; but the mindset of the people who run Messmass, &quot;I&#x27;m going to DIY this ceiling,&quot; actually became inseparable from the mechanism of this exhibition&#x27;s installation, and I think that was what was fun.">사실상 한국 건축 자재들의 총체적 난국. ‘건축 자재로 흔히 쓰이는 물건들이 와서 결합이 되어 있음’인데, 메스매스 운영하시는 분들이 내 DIY로 천장 시공해 보겠다라는 그 마인드가 이 전시 설치의 기제와 분리할 수 없는 것이 실제로 되어 버린, 이 점이 재미있었던 것 같습니다.</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="한편으로는 그 옛날 신생 공간의 향수 같은 걸 느끼게 하는 부분도 있었거든요. 원래는 작업실로 쓰다가 작업실 일부를 직접 벽 공사를 해서 막고 아티스트 런 스페이스를 운영하는 거니까. 애초에 처음 그 화이트 큐브를 만들기 위한 공사를 DIY로 했기 때문에 별 차이가 있을 수가 없었던 것 같다는 생각." data-en="On the other hand, there was also something that gave you a kind of nostalgia for the new independent spaces of the old days. Because it was originally used as a studio, and they walled off part of the studio themselves and run an artist-run space there. I think there couldn&#x27;t have been much difference, since the work to make that white cube was DIY in the first place.">한편으로는 그 옛날 신생 공간의 향수 같은 걸 느끼게 하는 부분도 있었거든요. 원래는 작업실로 쓰다가 작업실 일부를 직접 벽 공사를 해서 막고 아티스트 런 스페이스를 운영하는 거니까. 애초에 처음 그 화이트 큐브를 만들기 위한 공사를 DIY로 했기 때문에 별 차이가 있을 수가 없었던 것 같다는 생각.</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="특히 전시의 주제와 그런 부분들이 섞이면서 어느 정도 환상을 생각하게 됐었다. 또 당연하게도 기금 없는 공간이기 때문에 이음새를 찾을 수 없음이 되는 거잖아요. 공간에게 기금이 없는 거랑 그 장소에서 전시를 하는 작가에게 기금이 없는 거랑 어떻게 다른 일이지, 이런 생각도 저는 듭니다. 답은 모르겠습니다." data-en="Especially as the theme of the exhibition and those aspects mixed together, I came to think of illusion to some degree. And naturally, because it&#x27;s a space without funding, it becomes &quot;no seams can be found.&quot; How is a space having no funding different from the artist exhibiting in that place having no funding? I have that thought, too. I don&#x27;t know the answer.">특히 전시의 주제와 그런 부분들이 섞이면서 어느 정도 환상을 생각하게 됐었다. 또 당연하게도 기금 없는 공간이기 때문에 이음새를 찾을 수 없음이 되는 거잖아요. 공간에게 기금이 없는 거랑 그 장소에서 전시를 하는 작가에게 기금이 없는 거랑 어떻게 다른 일이지, 이런 생각도 저는 듭니다. 답은 모르겠습니다.</p>
+      <p class="iv-sp" data-ko="지니 킴" data-en="JINI KIM">지니 킴</p>
+      <p class="iv-a" data-ko="근데 저 명언 하나 더 생각나는데. 박정아 한 명을 키우려면 온 마을이 필요하다." data-en="But I just remembered one more of your gems. It takes a whole village to raise one Bahc Jung A.">근데 저 명언 하나 더 생각나는데. 박정아 한 명을 키우려면 온 마을이 필요하다.</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="박정아 전시라 그랬는데, 이거는 누구고, 이거는 누구고, 이거는 누구 어디서 가져온 거, 이렇게 다 얘기가 되면서. 박정아 한 사람이 전시를 하려면 근데 그거는 이제 뭔가 그냥 나온 말이어서" data-en="They said it was a Bahc Jung A exhibition, but it came out like, this is by so-and-so, this is by so-and-so, and this was brought from somewhere by so-and-so. For one person, Bahc Jung A, to have an exhibition… but that was just something that slipped out, so…">박정아 전시라 그랬는데, 이거는 누구고, 이거는 누구고, 이거는 누구 어디서 가져온 거, 이렇게 다 얘기가 되면서. 박정아 한 사람이 전시를 하려면 근데 그거는 이제 뭔가 그냥 나온 말이어서</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="그렇게 수습하시는 건가요?" data-en="Is that how you&#x27;re patching it up?">그렇게 수습하시는 건가요?</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="수습해야 되는지? 그 정도는 악담으로도 분류하지 않아서 수습하지 않고, 넋두리예요. 왜냐하면 악담을 하려면" data-en="Do I need to patch it up? I don&#x27;t even class that as malicious talk, so I won&#x27;t patch it up. It&#x27;s just grumbling. Because to speak with malice…">수습해야 되는지? 그 정도는 악담으로도 분류하지 않아서 수습하지 않고, 넋두리예요. 왜냐하면 악담을 하려면</p>
+      <p class="iv-sp" data-ko="박정아" data-en="Bahc Jung A">박정아</p>
+      <p class="iv-a" data-ko="그럼 여기서 인터뷰를 끝마치도록 할게요." data-en="Then we&#x27;ll end the interview here.">그럼 여기서 인터뷰를 끝마치도록 할게요.</p>
+      <p class="iv-sp" data-ko="지니 킴" data-en="JINI KIM">지니 킴</p>
+      <p class="iv-a" data-ko="악의가 있어야지 악담을 하는 건데 그 악의를 가질 만큼의 성의는 없다." data-en="You need malice to speak with malice, but there isn&#x27;t enough care even to hold that malice.">악의가 있어야지 악담을 하는 건데 그 악의를 가질 만큼의 성의는 없다.</p>
+      <p class="iv-sp" data-ko="김현승" data-en="Kim Hyeon-seung">김현승</p>
+      <p class="iv-a" data-ko="악의는 있는데 그 말에 무게가 없어. 제가 별로 그렇게 중요한 인물이 아니기 때문에 악담 성립이 안 돼." data-en="There is malice, but the words carry no weight. I&#x27;m not that important a person, so it doesn&#x27;t even count as malicious talk.">악의는 있는데 그 말에 무게가 없어. 제가 별로 그렇게 중요한 인물이 아니기 때문에 악담 성립이 안 돼.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="rv-body" id="messmass">
+  <div class="iv-who">
+    <h2 data-ko="메스매스" data-en="Messmass">메스매스</h2>
+    <dl>
+      <dt data-ko="실제 정체" data-en="True Identity">실제 정체</dt><dd data-ko="고안철 · 진예리 · 김정민이 운영하는 도봉구의 독립예술공간" data-en="An independent art space in Dobong-gu run by Ko An-cheol · Jin Ye-ri · Kim Jeong-min">고안철 · 진예리 · 김정민이 운영하는 도봉구의 독립예술공간</dd>
+      <dt data-ko="메스매스 뮤지엄에서의 역할" data-en="Role at Messmass Museum">메스매스 뮤지엄에서의 역할</dt><dd data-ko="주최 · 주관 · 공간제공 · 홍보 디자인 · F&amp;amp;B · 운송 · 설치 · 홍보 · 리뷰 지원" data-en="Host · Organizer · Venue · Promotional Design · F&amp;amp;B · Transport · Installation · Promotion · Review Support">주최 · 주관 · 공간제공 · 홍보 디자인 · F&amp;B · 운송 · 설치 · 홍보 · 리뷰 지원</dd>
+    </dl>
+  </div>
+  <ol class="iv-list">
+    <li>
+      <p class="iv-q" data-ko="요즘의 미술공간이란?" data-en="What is an art space today?">요즘의 미술공간이란?</p>
+      <ul class="iv-sub">
+        <li data-ko="2010년대의 공간과 2020년대의 공간의 차이" data-en="The difference between spaces of the 2010s and the 2020s">2010년대의 공간과 2020년대의 공간의 차이</li>
+        <li data-ko="공간 운영자로서 느끼는 요즘의 전시공간. 트렌드?" data-en="Exhibition spaces today, as felt by someone who runs one. Trends?">공간 운영자로서 느끼는 요즘의 전시공간. 트렌드?</li>
+        <li data-ko="전시공간과 DIY정신 - 기금의 낙수효과 -&amp;gt; 품앗이가 어려워짐" data-en="Exhibition spaces and the DIY spirit - the trickle-down effect of grants -&amp;gt; helping one another has become harder">전시공간과 DIY정신 - 기금의 낙수효과 -&gt; 품앗이가 어려워짐</li>
+      </ul>
+      <p class="iv-a wait" data-ko="답변 정리 중" data-en="Answer in preparation">답변 정리 중</p>
+    </li>
+    <li>
+      <p class="iv-q" data-ko="메스매스" data-en="Messmass">메스매스</p>
+      <ul class="iv-sub">
+        <li data-ko="메스매스 소개 / 경력단절작가" data-en="Introducing Messmass / artists with interrupted careers">메스매스 소개 / 경력단절작가</li>
+        <li data-ko="공간의 정체성을 스스로 어떻게 정의하고 있는지" data-en="How do you define the identity of the space yourselves?">공간의 정체성을 스스로 어떻게 정의하고 있는지</li>
+        <li data-ko="케이터링" data-en="Catering">케이터링</li>
+        <li data-ko="작업실과 연결된 전시공간이라는 지리적 입지- 오히려 실험을 할 수 있는? 여기서 할수있는 전시" data-en="Its location as an exhibition space connected to a studio - does that in fact allow for experiments? Exhibitions that can be done here">작업실과 연결된 전시공간이라는 지리적 입지- 오히려 실험을 할 수 있는? 여기서 할수있는 전시</li>
+      </ul>
+      <p class="iv-a wait" data-ko="답변 정리 중" data-en="Answer in preparation">답변 정리 중</p>
+    </li>
+    <li>
+      <p class="iv-q" data-ko="앞으로의 운영계획, 공간의 지속가능성" data-en="Your plans for running the space, and its sustainability">앞으로의 운영계획, 공간의 지속가능성</p>
+      <p class="iv-a wait" data-ko="답변 정리 중" data-en="Answer in preparation">답변 정리 중</p>
+    </li>
+    <li>
+      <p class="iv-q" data-ko="메스매스 뮤지엄 전시에 만족하는지?" data-en="Are you satisfied with the Messmass Museum exhibition?">메스매스 뮤지엄 전시에 만족하는지?</p>
+      <p class="iv-a wait" data-ko="답변 정리 중" data-en="Answer in preparation">답변 정리 중</p>
+    </li>
+    <li>
+      <p class="iv-q" data-ko="팝업의 유행? 팝업식 전시, 억지바이럴?" data-en="The pop-up trend? Pop-up style exhibitions, forced virality?">팝업의 유행? 팝업식 전시, 억지바이럴?</p>
+      <p class="iv-a wait" data-ko="답변 정리 중" data-en="Answer in preparation">답변 정리 중</p>
+    </li>
+  </ol>
+</section>
+</article>
+
+<div class="rv-back"><a href="MMMA_res.html#interview" data-ko="연구 · 아카이브로 돌아가기" data-en="Back to Research · Archive">연구 · 아카이브로 돌아가기</a></div>
+</main>
+
+<footer>
+  <div class="footer-logo">
+    <img src="MMMAimg/logo-white.png" alt="MESSMASS Museum of Art">
+  </div>
+  <p class="footer-addr" data-ko="서울시 도봉구 도봉로169나길 32 메스매스 뮤지엄&lt;br&gt;대표전화 010-3165-5880 · bahcjunga@gmail.com" data-en="Messmass Museum, 32 Dobongro 169na-gil, Dobong-gu, Seoul, Korea&lt;br&gt;Tel. 010-3165-5880 · bahcjunga@gmail.com">서울시 도봉구 도봉로169나길 32 메스매스 뮤지엄<br>대표전화 010-3165-5880 · bahcjunga@gmail.com</p>
+  <ul class="footer-links">
+    <li><a href="MMMA_info.html" data-ko="미술관 소개" data-en="About">미술관 소개</a></li>
+    <li><a href="https://www.instagram.com/messmass2025/p/DVBBO25kraU/" target="_blank" rel="noopener" data-ko="보도자료" data-en="Press">보도자료</a></li>
+    <li><a href="MMMA_notice.html#faq" data-ko="자주 묻는 질문" data-en="FAQ">자주 묻는 질문</a></li>
+  </ul>
+  <p class="footer-sns"><a href="https://www.instagram.com/messmass2025" target="_blank" rel="noopener" data-ko="인스타그램" data-en="Instagram">인스타그램</a></p>
+  <div class="footer-bottom">
+    <div class="footer-legal">
+      <p><strong data-ko="개인정보처리방침" data-en="Privacy Policy">개인정보처리방침</strong> · <span data-ko="이용약관" data-en="Terms of Use">이용약관</span></p>
+      <p>© 2026 Messmass Museum of Art. All rights reserved.</p>
+    </div>
+    <details class="footer-family">
+      <summary><span data-ko="패밀리 사이트" data-en="Family Sites">패밀리 사이트</span></summary>
+      <ul>
+        <li><a href="https://www.instagram.com/messmass2025" target="_blank" rel="noopener" data-ko="독립예술공간 메스매스" data-en="Independent Art Space Messmass">독립예술공간 메스매스</a></li>
+      </ul>
+    </details>
+  </div>
+</footer>
+<script>
+let currentLang = 'ko';
+function setLang(lang) {
+  currentLang = lang;
+  document.documentElement.lang = lang;
+  try{localStorage.setItem('mmma-lang',lang);}catch(e){}
+  document.querySelectorAll('.lang-btn').forEach((btn, i) => {
+    btn.classList.toggle('active', i % 2 === (lang === 'ko' ? 0 : 1));
+  });
+  document.querySelectorAll('[data-ko][data-en]').forEach(el => {
+    const val = el.getAttribute('data-' + lang);
+    if (val !== null) el.innerHTML = val;
+  });
+}
+function showFloor(id, btn) {
+  document.querySelectorAll('.floor-content').forEach(el => el.classList.remove('active'));
+  document.querySelectorAll('.floor-btn').forEach(el => el.classList.remove('active'));
+  document.getElementById('floor-' + id).classList.add('active');
+  btn.classList.add('active');
+}
+document.getElementById('hamburger').addEventListener('click', () => {
+  const open = document.getElementById('mobileMenu').classList.toggle('open');
+  document.getElementById('hamburger').classList.toggle('open', open);
+  document.body.style.overflow = open ? 'hidden' : '';
+});
+function closeMobileMenu() {
+  document.getElementById('mobileMenu').classList.remove('open');
+  document.getElementById('hamburger').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+document.querySelectorAll('[data-slider]').forEach(sl=>{
+  const track=sl.querySelector('.slides');
+  const slides=[...track.children];
+  const n=slides.length;
+  const dots=sl.querySelector('.sl-dots');
+  const count=sl.querySelector('.sl-count');
+  if(n<2){sl.classList.add('single');return;}
+  slides.forEach((_,i)=>{
+    const b=document.createElement('button');
+    b.type='button';b.setAttribute('aria-label',(i+1)+' / '+n);
+    b.addEventListener('click',()=>track.scrollTo({left:i*track.clientWidth}));
+    dots.appendChild(b);
+  });
+  const update=()=>{
+    const i=Math.max(0,Math.min(n-1,Math.round(track.scrollLeft/track.clientWidth)));
+    [...dots.children].forEach((d,k)=>d.classList.toggle('on',k===i));
+    count.textContent=(i+1)+' / '+n;
+  };
+  const go=d=>{
+    const i=Math.round(track.scrollLeft/track.clientWidth)+d;
+    track.scrollTo({left:((i%n)+n)%n*track.clientWidth});
+  };
+  sl.querySelector('.prev').addEventListener('click',()=>go(-1));
+  sl.querySelector('.next').addEventListener('click',()=>go(1));
+  track.addEventListener('scroll',()=>requestAnimationFrame(update),{passive:true});
+  track.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();go(-1);}if(e.key==='ArrowRight'){e.preventDefault();go(1);}});
+  window.addEventListener('resize',update);
+  update();
+});
+
+/* 선택한 언어를 다른 페이지에서도 유지 */
+(function(){
+  let saved=null;
+  try{saved=localStorage.getItem('mmma-lang');}catch(e){}
+  if(saved==='en') setLang('en');
+})();
+</script>
+</body>
+</html>
